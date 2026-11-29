@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-29T08:59:42.027Z",
+  "updated": "2026-11-29T10:00:06.278Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-390",
+      "id": "k-aftonbladet-409",
       "sources": 5,
       "latest": "2026-11-28T11:47:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/b54a3864-c9f4-425f-91a1-df2811f52b87.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-464",
+          "id": "dn-483",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Tysk polis misstänker terrorförberedelser mot synagoga i Sverige",
@@ -19,7 +19,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-402",
+          "id": "expressen-421",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Källor: Tysk polis utreder terrorplaner i Malmö",
@@ -29,7 +29,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-390",
+          "id": "aftonbladet-409",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Uppgifter: Misstänks ha planerat terrordåd i Malmö",
@@ -42,7 +42,7 @@
           ]
         },
         {
-          "id": "svt-inrikes-388",
+          "id": "svt-inrikes-407",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Uppgifter: Misstänkta terrorplaner i Malmö",
@@ -52,7 +52,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-260",
+          "id": "ekot-278",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Säpo om misstänkta terrorplaner: ”Känner till uppgifterna”",
@@ -64,14 +64,14 @@
       ]
     },
     {
-      "id": "k-dn-110",
+      "id": "k-dn-128",
       "sources": 4,
       "latest": "2026-11-28T19:57:19.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.43/0.65/a889fcd6647c425d1b5805590a10d4b1810c719f7b431ea137be8a166204ec6b",
       "versions": [
         {
-          "id": "svt-sport-261",
+          "id": "svt-sport-279",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Svensk trippel i sprinten i Ruka",
@@ -81,7 +81,7 @@
           "paywall": false
         },
         {
-          "id": "svd-259",
+          "id": "svd-277",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Svahn vinner sprintpremiären – svensk trippel",
@@ -91,7 +91,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-230",
+          "id": "nsk-248",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Två raka svenska tripplar: ”En magisk start”",
@@ -104,7 +104,7 @@
           ]
         },
         {
-          "id": "dn-110",
+          "id": "dn-128",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Två raka svenska tripplar: ”Magisk start”",
@@ -116,14 +116,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-380",
+      "id": "k-aftonbladet-398",
       "sources": 4,
       "latest": "2026-11-28T05:36:51.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/3e3875f2-5eea-40b4-8e76-6a74b523faa8.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-381",
+          "id": "ekot-399",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Åtta döda efter helikopterkrasch i Peru",
@@ -133,7 +133,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-380",
+          "id": "aftonbladet-398",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Åtta döda i helikopterkrasch",
@@ -143,7 +143,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-354",
+          "id": "expressen-372",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Helikopterkrasch",
@@ -153,7 +153,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-345",
+          "id": "svt-utrikes-363",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Åtta döda i helikopterkrasch i Peru",
@@ -165,14 +165,53 @@
       ]
     },
     {
-      "id": "k-dn-6",
+      "id": "k-aftonbladet-6",
+      "sources": 3,
+      "latest": "2026-11-29T09:43:07.000Z",
+      "category": "Världen",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
+      "versions": [
+        {
+          "id": "svt-utrikes-197",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Netanyahu föreslår Eisenkot som premiärminister",
+          "summary": "Benjamin Netanyahu föreslår att han och oppositionsledaren Gadi Eisenkot turas om premiärministerposten.",
+          "link": "https://www.svt.se/nyheter/utrikes/netanyahu-foreslar-eisenkot-som-premiarminister",
+          "date": "2026-11-28T16:28:37.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-179",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Netanyahus förslag: Dela på posten som premiärminister",
+          "summary": "Israels premiärminister Benjamin Netanyahu föreslår en nationell samlingsregering och säger att han kan tänka sig att låta oppositionsledaren Gadi Eisenkot bli premiärminister först men att posten ska rotera mellan partierna.",
+          "link": "https://www.sverigesradio.se/artikel/9352233",
+          "date": "2026-11-28T16:58:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-6",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Nu gör de upp om makten i Israel",
+          "summary": "Israels avgående premiärminister Benjamin Netanyahu har nu satt sig i möte med rivalen Gadi Eisenkot…",
+          "link": "https://www.aftonbladet.se/nyheter/a/8P6662/nu-gor-de-upp-om-makten-i-israel?utm_medium=rss",
+          "date": "2026-11-29T09:43:07.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-25",
       "sources": 3,
       "latest": "2026-11-29T08:31:17.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80420",
       "versions": [
         {
-          "id": "svd-48",
+          "id": "svd-66",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Beach boys-sångaren död",
@@ -182,7 +221,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-18",
+          "id": "expressen-36",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Beach Boys-sångaren Mike Love är död",
@@ -192,7 +231,7 @@
           "paywall": false
         },
         {
-          "id": "dn-6",
+          "id": "dn-25",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Beach Boys sångare och medgrundare död",
@@ -204,56 +243,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-170",
-      "sources": 3,
-      "latest": "2026-11-28T16:58:00.000Z",
-      "category": "Världen",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
-      "versions": [
-        {
-          "id": "svt-utrikes-179",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Netanyahu föreslår Eisenkot som premiärminister",
-          "summary": "Benjamin Netanyahu föreslår att han och oppositionsledaren Gadi Eisenkot turas om premiärministerposten.",
-          "link": "https://www.svt.se/nyheter/utrikes/netanyahu-foreslar-eisenkot-som-premiarminister",
-          "date": "2026-11-28T16:28:37.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-170",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Netanyahus drag: Roterande ledare i Israel",
-          "summary": "Benjamin Netanyahu vill se ett roterande styre i Israel, där han och den politiske motståndaren Gadi…",
-          "link": "https://www.aftonbladet.se/nyheter/a/lME18o/netanyahus-drag-roterande-ledare-i-israel?utm_medium=rss",
-          "date": "2026-11-28T16:47:11.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "ekot-161",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Netanyahus förslag: Dela på posten som premiärminister",
-          "summary": "Israels premiärminister Benjamin Netanyahu föreslår en nationell samlingsregering och säger att han kan tänka sig att låta oppositionsledaren Gadi Eisenkot bli premiärminister först men att posten ska rotera mellan partierna.",
-          "link": "https://www.sverigesradio.se/artikel/9352233",
-          "date": "2026-11-28T16:58:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-511",
+      "id": "k-aftonbladet-530",
       "sources": 3,
       "latest": "2026-11-27T18:33:19.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b6c280c3-cb67-3f38-8aaa-954af37d2730?format=auto&w=1000&s=5b643d922b5070c42a31382817fb818bc19c4542",
       "versions": [
         {
-          "id": "aftonbladet-511",
+          "id": "aftonbladet-530",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ledare för svältsekt dömd för över hundra dråp",
@@ -263,7 +260,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-491",
+          "id": "ekot-510",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Sektledaren döms igen – uppmanade till svält",
@@ -273,7 +270,7 @@
           "paywall": false
         },
         {
-          "id": "dn-462",
+          "id": "dn-481",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Kenyansk sektledare dömd för ytterligare 123 dödsfall",
@@ -285,14 +282,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-568",
+      "id": "k-aftonbladet-587",
       "sources": 3,
       "latest": "2026-11-27T15:17:14.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/ef2feaac-f666-3612-810d-5ff6bb0b93c8?format=auto&w=1000&s=d17fad4ac560608f882508443a413101420625d6",
       "versions": [
         {
-          "id": "aftonbladet-568",
+          "id": "aftonbladet-587",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "M, KD, L och C överens – så ska budgeten hanteras",
@@ -307,7 +304,7 @@
           ]
         },
         {
-          "id": "expressen-562",
+          "id": "expressen-581",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "M, KD, L och C överens om ny klimatpolitik",
@@ -317,7 +314,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-532",
+          "id": "svt-inrikes-551",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "M, L och KD presenterar gemensam budget",
@@ -329,53 +326,75 @@
       ]
     },
     {
-      "id": "k-ekot-585",
-      "sources": 3,
-      "latest": "2026-11-27T13:17:00.000Z",
-      "category": "Ekonomi",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.58/0.53/5741d22ab61da731aacf637cbcd56bb59b80612713263b7719cd565da8d1af0c",
+      "id": "k-dn-292",
+      "sources": 2,
+      "latest": "2026-11-29T09:56:20.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/df3c8bb0-1368-44bf-ae7a-8fb9f78fdd12.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "svt-ekonomi-590",
-          "source": "SVT Ekonomi",
-          "color": "#1a1a1a",
-          "title": "Norskt flygbolag i konkurs",
-          "summary": "Det norska långdistansbolaget Norse Atlantic har på fredagen skickat in sin konkursansökan, uppger bolaget i ett pressmeddelande. Alla flygningar ställs in med omedelbar verkan.",
-          "link": "https://www.svt.se/nyheter/ekonomi/norskt-flygbolag-i-konkurs",
-          "date": "2026-11-27T13:05:40.000Z",
-          "paywall": false
+          "id": "dn-292",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Johan Esk: Han är mästaren och maskinen – nu drömmer jag om hans mirakel",
+          "summary": "Olof Lundh är sportjournalistikens mästare och maskin. Nu drömmer jag om att människan Olof Lundh får det mirakel han behöver.",
+          "link": "https://www.dn.se/sport/johan-esk-han-ar-mastaren-och-maskinen-nu-drommer-jag-om-hans-mirakel/",
+          "date": "2026-11-28T10:28:04.000Z",
+          "paywall": true
         },
         {
-          "id": "expressen-589",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Flygbolaget Norse ansöker om konkurs",
-          "summary": "Krisande flygbolaget har ställt in",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=5b77e282-f0c9-4b9a-92c2-5caaabad46bd",
-          "date": "2026-11-27T13:08:21.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-585",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Norskt flygbolag ansöker om konkurs",
-          "summary": "Norse Atlantic Airways ansöker om konkurs, uppger det norska flygbolaget i ett pressmeddelande. Norse flyger bland annat mellan Stockholm och Bangkok. Flygbolaget har under fredagen ställt in flera avgångar men på deras hemsida går det fortfarande att köpa biljetter.",
-          "link": "https://www.sverigesradio.se/artikel/9351732",
-          "date": "2026-11-27T13:17:00.000Z",
-          "paywall": false
+          "id": "svd-2",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Jag hoppas Olof får sitt mirakel",
+          "summary": "Olof Lundh är allvarligt sjuk. Han har berört många fler än de som älskar fotboll.",
+          "link": "https://www.svd.se/a/lMEARG/olof-lundh-allvarligt-sjuk-jag-hoppas-att-han-far-sitt-mirakel?utm_medium=rss",
+          "date": "2026-11-29T09:56:20.000Z",
+          "paywall": true
         }
       ]
     },
     {
-      "id": "k-aftonbladet-11",
+      "id": "k-aftonbladet-13",
+      "sources": 2,
+      "latest": "2026-11-29T09:26:02.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
+      "versions": [
+        {
+          "id": "expressen-14",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Kvinna död på hotell",
+          "summary": "Fem gripna på olika håll i Stockholm",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=eaa7a3cd-536b-42a0-8871-a5c685eb0531",
+          "date": "2026-11-29T09:25:42.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-13",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Kvinna hittad död på hotell – fem gripna",
+          "summary": "En kvinna har hittats död på ett hotell i centrala Stockholm under natten mot söndagen.",
+          "link": "https://www.aftonbladet.se/nyheter/a/4E11q9/kvinna-hittad-dod-pa-hotell-fem-gripna?utm_medium=rss",
+          "date": "2026-11-29T09:26:02.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-29",
       "sources": 2,
       "latest": "2026-11-29T08:25:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/959955cd-72bd-3a5a-9696-56d90946ccf3?format=auto&w=1000&s=565953d602f6b2b7c8cdf666ad8ddd6c535c65b0",
       "versions": [
         {
-          "id": "aftonbladet-11",
+          "id": "aftonbladet-29",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Magdalena Andersson: Bättre grogrund med oss",
@@ -385,7 +404,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-7",
+          "id": "expressen-26",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Anderssons ord till C",
@@ -397,14 +416,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-131",
+      "id": "k-aftonbladet-149",
       "sources": 2,
       "latest": "2026-11-29T06:18:59.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/5b1548b1-a3c5-3088-8c51-b7901c39e34f?format=auto&w=1000&s=ad833ef206529700257e8aaac1d7da9e6c65aa12",
       "versions": [
         {
-          "id": "aftonbladet-131",
+          "id": "aftonbladet-149",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Parkarbetare hittade stor amfetamingömma",
@@ -414,7 +433,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-33",
+          "id": "expressen-51",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Parkarbetare hittade stor amfetamingömma i Malmö",
@@ -426,14 +445,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-61",
+      "id": "k-aftonbladet-79",
       "sources": 2,
       "latest": "2026-11-29T06:10:51.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/18d24a28-943c-38b8-ac64-78299c689a11?format=auto&w=1000&s=3e346d1d8d794cd39a9184e8dc0d3ed8c88bcbef",
       "versions": [
         {
-          "id": "aftonbladet-61",
+          "id": "aftonbladet-79",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Vill konfiskera turistboenden – och ge till spanjorer",
@@ -448,7 +467,7 @@
           ]
         },
         {
-          "id": "expressen-34",
+          "id": "expressen-52",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Spanien går till val – akut bostadskris",
@@ -460,43 +479,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-35",
-      "sources": 2,
-      "latest": "2026-11-29T06:04:33.000Z",
-      "category": "Sverige",
-      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80424",
-      "versions": [
-        {
-          "id": "svd-36",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "20-tal bilar i brand i Örebro",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80424&utm_medium=rss",
-          "date": "2026-11-29T06:01:13.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-35",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "20-tal bilar förstörda i brand",
-          "summary": "Ett 20-tal bilar brann i samband med att en garagelänga fattade eld i Örebro…",
-          "link": "https://www.aftonbladet.se/nyheter/a/Qrmov4/20-tal-bilar-forstorda-i-brand?utm_medium=rss",
-          "date": "2026-11-29T06:04:33.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-117",
+      "id": "k-ekot-135",
       "sources": 2,
       "latest": "2026-11-29T05:56:16.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/72d66102-4d89-4102-9246-8ab2e5f99c41.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-117",
+          "id": "ekot-135",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Militärexpert: Saab-radar får viktig roll i Ukrainas försvar",
@@ -506,7 +496,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-42",
+          "id": "expressen-60",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Saab säljer radarsystemet Giraffe 1X till Ukraina",
@@ -518,14 +508,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-53",
+      "id": "k-aftonbladet-71",
       "sources": 2,
       "latest": "2026-11-29T05:30:10.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-430",
+          "id": "expressen-449",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Elisabeth Thand Ringqvist avgår om det blir nej",
@@ -535,7 +525,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-53",
+          "id": "aftonbladet-71",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Thand Ringqvist avgår vid förlust",
@@ -552,14 +542,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-86",
+      "id": "k-aftonbladet-104",
       "sources": 2,
       "latest": "2026-11-29T04:19:40.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/52833ef5-442e-3bc1-a2ae-a252754b4224?format=auto&w=1000&s=dd34c1b4418037ce047decc7d5f6f64d20e8add8",
       "versions": [
         {
-          "id": "aftonbladet-86",
+          "id": "aftonbladet-104",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "WHO-chefen vädjar: Stoppa sanktionerna mot Kuba",
@@ -572,7 +562,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-71",
+          "id": "svt-utrikes-89",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "WHO-chefens uppmaning: Lyft sanktioner mot Kuba",
@@ -584,14 +574,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-87",
+      "id": "k-aftonbladet-105",
       "sources": 2,
       "latest": "2026-11-29T02:28:27.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/5f7c6990-8e99-3acd-bee2-643e1e5fcbd3?format=auto&w=746&s=1a0ad46460d1eb51f7259182cc413d542d5282d9",
       "versions": [
         {
-          "id": "aftonbladet-87",
+          "id": "aftonbladet-105",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Bondi-hjälte får tapperhetsutmärkelse",
@@ -604,7 +594,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-81",
+          "id": "svt-utrikes-99",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Bondi Beach-hjälte får tapperhetsutmärkelse efter insatsen i Sydney",
@@ -616,14 +606,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-83",
+      "id": "k-aftonbladet-101",
       "sources": 2,
       "latest": "2026-11-29T01:46:34.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/5a670a5b-4b3b-4daf-9470-b6529ec840ff.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-522",
+          "id": "expressen-541",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Är det Putins nya fanclub som talar?",
@@ -633,7 +623,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-83",
+          "id": "aftonbladet-101",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ukrainsk ilska: Byt ut Kushner och Witkoff",
@@ -645,14 +635,14 @@
       ]
     },
     {
-      "id": "k-dn-149",
+      "id": "k-dn-167",
       "sources": 2,
       "latest": "2026-11-28T17:29:17.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/170f6637f7e6e2997c463967983dcff14d149ed64e7fd44f169eec1ab5d69ad8",
       "versions": [
         {
-          "id": "svt-sport-154",
+          "id": "svt-sport-172",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Krisen fortsätter – United krossat på hemmaplan",
@@ -662,7 +652,7 @@
           "paywall": false
         },
         {
-          "id": "dn-149",
+          "id": "dn-167",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Krisen fortsätter – Manchester United förnedrat igen",
@@ -674,14 +664,14 @@
       ]
     },
     {
-      "id": "k-expressen-203",
+      "id": "k-expressen-221",
       "sources": 2,
       "latest": "2026-11-28T17:01:09.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/bfa3cf4a-5a82-40b8-90a7-e2f736a65f4f.jpeg?crop=1174%2C660%2Cx592%2Cy183",
       "versions": [
         {
-          "id": "expressen-203",
+          "id": "expressen-221",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Jimmie Åkessons besked: ”Vi är inte dörrmatta”",
@@ -691,7 +681,7 @@
           "paywall": false
         },
         {
-          "id": "svd-158",
+          "id": "svd-176",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Jimmie Åkesson: SD är ingen dörrmatta",
@@ -703,14 +693,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-174",
+      "id": "k-aftonbladet-192",
       "sources": 2,
       "latest": "2026-11-28T16:38:17.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/7f34f6b2-fae1-30f8-a631-22f218dc8b93?format=auto&w=1000&s=d8239d9a4de2944ec8bf843cf846131869071ab8",
       "versions": [
         {
-          "id": "aftonbladet-174",
+          "id": "aftonbladet-192",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Varningen: Tyska judar kan flytta om AFD får makt",
@@ -720,7 +710,7 @@
           "paywall": false
         },
         {
-          "id": "svd-175",
+          "id": "svd-193",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Varnar: Tyska judar kan flytta om AFD får makt",
@@ -732,14 +722,14 @@
       ]
     },
     {
-      "id": "k-dn-197",
+      "id": "k-dn-215",
       "sources": 2,
       "latest": "2026-11-28T15:35:21.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/a7cab5309a244687b9fc0e81fe71c61abaed9179223609e121ff09560c3db152",
       "versions": [
         {
-          "id": "svt-sport-245",
+          "id": "svt-sport-263",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Sverige vann säsongens första världscupstafett",
@@ -749,7 +739,7 @@
           "paywall": false
         },
         {
-          "id": "dn-197",
+          "id": "dn-215",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Tar tredje raka stafettsegern: ”En fin tradition”",
@@ -761,14 +751,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-204",
+      "id": "k-aftonbladet-222",
       "sources": 2,
       "latest": "2026-11-28T15:11:27.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.72/0.5/288bfca7c0b559aca37db402b61034967efca894ef35b0f95bdb215eec744997",
       "versions": [
         {
-          "id": "svt-utrikes-236",
+          "id": "svt-utrikes-254",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Våldsamma protester i Albaniens huvudstad – flera skadade",
@@ -778,7 +768,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-204",
+          "id": "aftonbladet-222",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Våldsamma protester i Albanien: Avgå!",
@@ -790,14 +780,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-208",
+      "id": "k-aftonbladet-226",
       "sources": 2,
       "latest": "2026-11-28T14:38:53.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/090a4ed3-5fe4-42ca-a7f1-55351fb20284.jpeg?crop=1276%2C719%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-225",
+          "id": "expressen-243",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Skolexplosion – elever döda",
@@ -807,7 +797,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-208",
+          "id": "aftonbladet-226",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Minst tio döda i explosion vid skola",
@@ -819,14 +809,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-210",
+      "id": "k-aftonbladet-228",
       "sources": 2,
       "latest": "2026-11-28T14:32:58.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/93959a62-b806-39ff-9ccc-b9f4c74d6da8?format=auto&w=1000&s=91fa7000d0c070e06ce642ab8fb57131620e4d63",
       "versions": [
         {
-          "id": "aftonbladet-210",
+          "id": "aftonbladet-228",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Argentina nekas oljestopp vid Falklandsöarna",
@@ -836,7 +826,7 @@
           "paywall": false
         },
         {
-          "id": "svd-211",
+          "id": "svd-229",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Grönt ljus för brittisk-israelisk olja",
@@ -848,14 +838,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-276",
+      "id": "k-aftonbladet-294",
       "sources": 2,
       "latest": "2026-11-28T10:28:38.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/7aab73e0-d52d-3a6f-84eb-cee2156b3cc1?format=auto&w=1000&s=5944494074a18fb63eaa72c974d97ee6b316d0c8",
       "versions": [
         {
-          "id": "aftonbladet-276",
+          "id": "aftonbladet-294",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Bil körde in i fasad – tre till sjukhus",
@@ -865,7 +855,7 @@
           "paywall": false
         },
         {
-          "id": "svd-273",
+          "id": "svd-291",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Bil körde in i fasad – tre personer skadade",
@@ -877,47 +867,14 @@
       ]
     },
     {
-      "id": "k-dn-274",
-      "sources": 2,
-      "latest": "2026-11-28T10:28:04.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/0e125375-05ad-316a-97f4-c7d9279c2783?format=auto&w=1000&s=00995dc81a3a2bee802e014803e3a72d7f29f142",
-      "versions": [
-        {
-          "id": "svd-303",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Olof Lundh allvarligt sjuk: Behöver ett mirakel",
-          "summary": "TV4-profilen Olof Lundh har drabbats av en allvarlig sjukdom som påverkar hjärnans funktion.",
-          "link": "https://www.svd.se/a/VxqRjp/olof-lundh-allvarligt-sjuk-behover-ett-mirakel?utm_medium=rss",
-          "date": "2026-11-28T08:56:55.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "dn-274",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Johan Esk: Han är mästaren och maskinen – nu drömmer jag om hans mirakel",
-          "summary": "Olof Lundh är sportjournalistikens mästare och maskin. Nu drömmer jag om att människan Olof Lundh får det mirakel han behöver.",
-          "link": "https://www.dn.se/sport/johan-esk-han-ar-mastaren-och-maskinen-nu-drommer-jag-om-hans-mirakel/",
-          "date": "2026-11-28T10:28:04.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-305",
+      "id": "k-aftonbladet-323",
       "sources": 2,
       "latest": "2026-11-28T10:03:28.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/9077c9d0-9987-35d4-a0ef-b4bbcff1e8d3?format=auto&w=1000&s=34dd0b22eb2ccb4d8981fb08dd07e305f1811077",
       "versions": [
         {
-          "id": "aftonbladet-305",
+          "id": "aftonbladet-323",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ville bli sjukskriven – förklarades död",
@@ -927,7 +884,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-281",
+          "id": "expressen-299",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Gick till läkare – fick dödsbevis",
@@ -939,14 +896,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-312",
+      "id": "k-aftonbladet-330",
       "sources": 2,
       "latest": "2026-11-28T08:18:49.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/ed5464d7-e0b4-4623-8cdb-72d7044a72b1.jpeg?crop=2557%2C1436%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-322",
+          "id": "expressen-340",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Paarup-Petersen: Jag har kallats fascistkramare",
@@ -956,7 +913,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-312",
+          "id": "aftonbladet-330",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "C-topp: Kallas förrädare och fascistkramare",
@@ -968,14 +925,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-323",
+      "id": "k-aftonbladet-341",
       "sources": 2,
       "latest": "2026-11-28T07:40:35.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-328",
+          "id": "expressen-346",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Knivskuren på bar",
@@ -985,7 +942,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-323",
+          "id": "aftonbladet-341",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Man knivskuren på bar – misstänkt mordförsök",
@@ -997,14 +954,14 @@
       ]
     },
     {
-      "id": "k-dn-423",
+      "id": "k-dn-442",
       "sources": 2,
       "latest": "2026-11-27T20:42:54.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.2/0.52/11cdaba9640a8f7d3d15aaa8d236d2bf59e8062f19fbe817141a8e41bd1fa5d0",
       "versions": [
         {
-          "id": "svt-sport-432",
+          "id": "svt-sport-451",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Sverige vann måstematchen mot Ungern i VM-kvalet",
@@ -1014,7 +971,7 @@
           "paywall": false
         },
         {
-          "id": "dn-423",
+          "id": "dn-442",
           "source": "DN",
           "color": "#0f4c81",
           "title": "VM-drömmen lever för Sverige – efter rysare",
@@ -1026,14 +983,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-528",
+      "id": "k-aftonbladet-547",
       "sources": 2,
       "latest": "2026-11-27T17:49:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/f9f3f3ce-742d-392b-a0a9-6b6cd31e3c1d?format=auto&w=1000&s=e6ee5773cbfeee7e91abef16a21ced6f0d9d48ac",
       "versions": [
         {
-          "id": "aftonbladet-528",
+          "id": "aftonbladet-547",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "M, KD och L vill ha sänkt bränsleskatt",
@@ -1048,7 +1005,7 @@
           ]
         },
         {
-          "id": "ekot-478",
+          "id": "ekot-497",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "MP lägger fram egen budget – hoppas på gemensam framöver",
@@ -1060,14 +1017,14 @@
       ]
     },
     {
-      "id": "k-dn-529",
+      "id": "k-dn-548",
       "sources": 2,
       "latest": "2026-11-27T15:31:47.000Z",
       "category": "Sport",
       "image": "https://static.bonniernews.se/ba/d8e5e477-ab03-443f-97cf-47b776ccc041.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-529",
+          "id": "dn-548",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Tysk stjärna avstängd för dopningsbrott – stöttas av svenska lagkamrater: ”För hårt straff”",
@@ -1077,7 +1034,7 @@
           "paywall": true
         },
         {
-          "id": "svt-sport-526",
+          "id": "svt-sport-545",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Blomqvist och Bennison lider med Freigang: ”Kommer saknas”",
@@ -1085,35 +1042,6 @@
           "link": "https://www.svt.se/sport/fotboll/blomqvist-och-bennison-lider-med-freigang-kommer-saknas",
           "date": "2026-11-27T15:31:47.000Z",
           "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-581",
-      "sources": 2,
-      "latest": "2026-11-27T14:53:03.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/bdca90c0-1820-467e-8075-5ccc2171e922.jpeg?io=1&width=1000",
-      "versions": [
-        {
-          "id": "dn-581",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Tusentals verk brann upp – nu kan Grafikens hus få nytt hem",
-          "summary": "När Grafikens hus i Mariefred brann ned för tolv år sedan gick en samling med tusentals verk upp i rök. Nu kan verksamheten ha hittat hem – i Skärholmen centrum. – Jag är glad att det här är en helt annan arkitektur, så att det händer något nytt på riktigt, säger museichefen Nina Beckmann.",
-          "link": "https://www.dn.se/kultur/tusentals-verk-brann-upp-nu-kan-grafikens-hus-fa-nytt-hem/",
-          "date": "2026-11-27T13:19:49.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svd-536",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Tolv år efter branden: Grafikens hus får nytt hem",
-          "summary": "Tolv år efter den ödesdigra branden i Mariefred får Grafikens hus ett nytt hem i Skärholmen i…",
-          "link": "https://www.svd.se/a/g3WadB/tolv-ar-efter-branden-grafikens-hus-far-nytt-hem?utm_medium=rss",
-          "date": "2026-11-27T14:53:03.000Z",
-          "paywall": true
         }
       ]
     }
