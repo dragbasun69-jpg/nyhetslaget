@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30T10:34:06.323Z",
+  "updated": "2026-11-30T12:14:52.295Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-419",
+      "id": "k-aftonbladet-452",
       "sources": 5,
       "latest": "2026-11-29T17:49:56.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/910ffb95-f8b0-357c-89e5-6968b7b9d5b5?format=auto&w=1000&s=6d4114d532a9f7bb0787975832c1c20c620e085d",
       "versions": [
         {
-          "id": "aftonbladet-419",
+          "id": "aftonbladet-452",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Thand Ringqvist avgår vid förlust",
@@ -24,7 +24,7 @@
           ]
         },
         {
-          "id": "expressen-264",
+          "id": "expressen-297",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "C röstar ja till Ulf Kristersson",
@@ -34,7 +34,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-259",
+          "id": "ekot-292",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Centerpartiets förtroenderåd röstar ja till Kristersson",
@@ -44,7 +44,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-236",
+          "id": "nsk-269",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Centerpartiet röstar ja till Kristersson",
@@ -57,7 +57,7 @@
           ]
         },
         {
-          "id": "svt-inrikes-231",
+          "id": "svt-inrikes-264",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Centerpartiet säger ja till Ulf Kristersson (M)",
@@ -69,14 +69,66 @@
       ]
     },
     {
-      "id": "k-aftonbladet-176",
+      "id": "k-aftonbladet-394",
+      "sources": 4,
+      "latest": "2026-11-30T11:06:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/7aab73e0-d52d-3a6f-84eb-cee2156b3cc1?format=auto&w=1000&s=5944494074a18fb63eaa72c974d97ee6b316d0c8",
+      "versions": [
+        {
+          "id": "aftonbladet-394",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Kvinna hittad död på hotell – fem gripna",
+          "summary": "En kvinna har hittats död på ett hotell i centrala Stockholm under natten mot söndagen.",
+          "link": "https://www.aftonbladet.se/nyheter/a/4E11q9/kvinna-hittad-dod-pa-hotell-fem-gripna?utm_medium=rss",
+          "date": "2026-11-29T09:26:02.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "expressen-360",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Kvinna hittad död på hotell i Stockholm – fem gripna",
+          "summary": "En kvinna har hittats död på hotell i centrala Stockholm under söndagsnatten och polisen misstänker mord. Fem personer är gripna som misstänkta. – Förhör pågår med de gripna, säger Carina Skagerlind, presstalesperson för Stockholmspolisen.",
+          "link": "https://www.expressen.se/nyheter/sverige/kvinna-hittad-dod-pa-hotell-i-stockholm-fem-gripna/",
+          "date": "2026-11-29T11:45:02.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-35",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Fem anhålls efter misstänkt hotellmord",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80488&utm_medium=rss",
+          "date": "2026-11-30T10:30:15.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-18",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Nya uppgifter om kvinnan som hittades död på hotell",
+          "summary": "Fyra män och en kvinna har anhållits misstänkta för mord efter att en kvinna i 40-årsåldern hittats död på ett hotellrum i Stockholm tidigt i söndags morse. Några av de misstänkta greps i närheten av brottsplatsen och andra senare under söndagen på en annan plats i Stockholms län.",
+          "link": "https://www.sverigesradio.se/artikel/9352728",
+          "date": "2026-11-30T11:06:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-209",
       "sources": 4,
       "latest": "2026-11-29T23:58:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/f46eec86-bb80-34fd-ba28-9981a84659b5?format=auto&w=1000&s=c76b46a094af11bf4a503444ae963655f4af64d5",
       "versions": [
         {
-          "id": "svd-307",
+          "id": "svd-340",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Ådahl: Finns frågor man måste offra allt för",
@@ -86,7 +138,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-176",
+          "id": "aftonbladet-209",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "C-toppen: Röstar nej till Kristersson",
@@ -99,7 +151,7 @@
           ]
         },
         {
-          "id": "expressen-174",
+          "id": "expressen-207",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Martin Ådahl går emot partiet – ska rösta rött",
@@ -109,7 +161,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-136",
+          "id": "ekot-169",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Martin Ådahl (C) tänker rösta rött till Kristersson (M)",
@@ -121,14 +173,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-20",
+      "id": "k-aftonbladet-53",
       "sources": 3,
       "latest": "2026-11-30T10:15:42.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/720a4ee2-5b85-49fe-b060-2c6af462ed96.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-120",
+          "id": "ekot-153",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Rodrigo Duterte inför rätta för brott mot mänskligheten",
@@ -138,7 +190,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-20",
+          "id": "aftonbladet-53",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Duterte inför rätta för brott mot mänskligheten",
@@ -151,7 +203,7 @@
           ]
         },
         {
-          "id": "dn-7",
+          "id": "dn-40",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Expresident i rätten – anklagas för tusentals människors död",
@@ -163,14 +215,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-12",
+      "id": "k-aftonbladet-45",
       "sources": 3,
       "latest": "2026-11-30T10:02:23.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-97",
+          "id": "expressen-130",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "SMHI varnar för ishalka",
@@ -180,7 +232,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-25",
+          "id": "svt-inrikes-58",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Gula varningar för ishalka: ”Svårbedömt”",
@@ -190,7 +242,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-12",
+          "id": "aftonbladet-45",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "SMHI varnar för plötslig ishalka",
@@ -202,58 +254,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-194",
-      "sources": 3,
-      "latest": "2026-11-29T19:44:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/82c85722-14aa-3c81-8ac1-f54bfc939b9c?format=auto&w=1000&s=8958773b1067f80d48904c0d66e0f4bcdb963161",
-      "versions": [
-        {
-          "id": "aftonbladet-194",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Maktskifte i Spanien – högern tar över",
-          "summary": "Det blir regeringsskifte i Spanien. Premiärminister Pedro Sánchez har erkänt sig besegrad och nu får…",
-          "link": "https://www.aftonbladet.se/nyheter/a/4E1zdq/hogern-mot-seger-i-spanien?utm_medium=rss",
-          "date": "2026-11-29T19:18:11.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD",
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "expressen-192",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Regeringsskifte i Spanien",
-          "summary": "Det blir regeringsskifte i Spanien. Premiärminister Pedro Sánchez har erkänt sig besegrad och nu får högerledaren Alberto Núñez Feijóo ta över. Men landets nye ledare tvingas ta stöd av ytterhögerpartiet Vox. – I dag har Spanien röstat. Och vi har vunnit, säger Núñez Feijóo i sitt valtal.",
-          "link": "https://www.expressen.se/nyheter/varlden/hogern-mot-seger-i-spanien/",
-          "date": "2026-11-29T19:23:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-utrikes-185",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Maktskifte i Spanien – högerledare vinner valet",
-          "summary": "Det blir regeringsskifte i Spanien. Konservativa PP blir största parti och premiärminister Pedro Sánchez har erkänt sig besegrad. – Vi har lyckats riva ner muren, säger högerledaren Núñez Feijóo i sitt segertal.",
-          "link": "https://www.svt.se/nyheter/utrikes/spanien-gar-mot-regeringsskifte",
-          "date": "2026-11-29T19:44:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-243",
+      "id": "k-aftonbladet-276",
       "sources": 3,
       "latest": "2026-11-29T19:23:31.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/b450b2bf-f604-4965-98b5-b342f158c70a.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-249",
+          "id": "expressen-282",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "C-ledamoten: Kommer ändå rösta nej",
@@ -263,7 +271,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-243",
+          "id": "aftonbladet-276",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Anna Lasses (C): ”Kommer rösta rött”",
@@ -273,7 +281,7 @@
           "paywall": false
         },
         {
-          "id": "svd-191",
+          "id": "svd-224",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Hon tänker rösta rött: ”Möjligt att det kostar”",
@@ -285,14 +293,14 @@
       ]
     },
     {
-      "id": "k-dn-282",
+      "id": "k-dn-315",
       "sources": 3,
       "latest": "2026-11-29T15:33:51.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/198d55fd-4a75-31c1-9e82-0cfa3f242ef2?format=auto&w=1000&s=10cc2caa7ac140ede81ab3dce6ec7a5fbfea3e38",
       "versions": [
         {
-          "id": "svd-289",
+          "id": "svd-322",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "TV-profilen Suzanne Axell död – blev 70 år",
@@ -302,7 +310,7 @@
           "paywall": true
         },
         {
-          "id": "dn-282",
+          "id": "dn-315",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Suzanne Axell från ”Fråga doktorn” är död – blev 70 år",
@@ -312,7 +320,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-275",
+          "id": "nsk-308",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Folkkära programledaren Suzanne Axell död",
@@ -327,14 +335,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-355",
+      "id": "k-aftonbladet-388",
       "sources": 3,
       "latest": "2026-11-29T09:43:07.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svt-utrikes-545",
+          "id": "svt-utrikes-578",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Netanyahu föreslår Eisenkot som premiärminister",
@@ -344,7 +352,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-527",
+          "id": "ekot-560",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Netanyahus förslag: Dela på posten som premiärminister",
@@ -354,7 +362,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-355",
+          "id": "aftonbladet-388",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Inget genombrott i israeliska förhandlingar",
@@ -369,14 +377,14 @@
       ]
     },
     {
-      "id": "k-dn-373",
+      "id": "k-dn-406",
       "sources": 3,
       "latest": "2026-11-29T08:31:17.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80420",
       "versions": [
         {
-          "id": "svd-414",
+          "id": "svd-447",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Beach boys-sångaren död",
@@ -386,7 +394,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-385",
+          "id": "expressen-418",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Beach Boys-sångaren Mike Love är död",
@@ -396,7 +404,7 @@
           "paywall": false
         },
         {
-          "id": "dn-373",
+          "id": "dn-406",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Beach Boys sångare och medgrundare död",
@@ -408,14 +416,75 @@
       ]
     },
     {
-      "id": "k-aftonbladet-14",
+      "id": "k-aftonbladet-73",
+      "sources": 2,
+      "latest": "2026-11-30T12:12:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/de4fc271-485b-3a6f-aafe-8676a653aa46?format=auto&w=1000&s=18e6d64954a579e43b9224bfa0d1e539409b49ea",
+      "versions": [
+        {
+          "id": "aftonbladet-73",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Man kopplad till Nice-attack får livstid i Irak",
+          "summary": "Sju franska medborgare har dömts till livstids fängelse i Irak för att ha varit del av…",
+          "link": "https://www.aftonbladet.se/nyheter/a/ezKEz9/man-kopplad-till-nice-attack-far-livstid-i-irak?utm_medium=rss",
+          "date": "2026-11-30T08:31:54.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-0",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Sju franska medborgare får livstids fängelse i Irak",
+          "summary": "Sju franska medborgare har dömts till livstids fängelse i Irak för att ha varit del av terrorrörelsen IS. Bland dem dömda finns en man som kopplas till terrorattacken i Nice 2016, då över 80 personer dödades när en lastbil körde in i en folkmassa under ett pågående nationaldagsfirande.",
+          "link": "https://www.sverigesradio.se/artikel/9352854",
+          "date": "2026-11-30T12:12:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-13",
+      "sources": 2,
+      "latest": "2026-11-30T11:21:02.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/925c178e-7c07-422d-be99-bd1c4bf76846.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-28",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Pedro Sánchez avgår som partiledare",
+          "summary": "Spaniens nuvarande premiärminister Pedro Sánchez avgår som partiledare för Socialistpartiet (PSOE) efter söndagens valförlust, skriver El Pais. Konservativa PP gick segrande ur det spanska valet.",
+          "link": "https://www.sverigesradio.se/artikel/9352770",
+          "date": "2026-11-30T10:46:00.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Aftonbladet"
+          ]
+        },
+        {
+          "id": "dn-13",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Pedro Sánchez avgår som partiledare efter valförlusten",
+          "summary": "PARIS. Det blev en klar seger för högerblocket i helgens val i Spanien – och det högsta valdeltagandet sedan 1982. USA:s president Donald Trump firar resultatet, tillsammans med andra högernationalistiska ledare. Nu meddelar Pedro Sánchez att han avgår som socialistpartiet PSOE:s ledare.",
+          "link": "https://www.dn.se/varlden/pedro-sanchez-avgar-som-partiledare-efter-valforlusten/",
+          "date": "2026-11-30T11:21:02.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-47",
       "sources": 2,
       "latest": "2026-11-30T09:52:34.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/35e94967-af02-497f-98bf-beda95e23cdc.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-522",
+          "id": "dn-555",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Beskeden från C-distrikten – timmarna före ödesmötet",
@@ -425,7 +494,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-14",
+          "id": "aftonbladet-47",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tunga C-profiler lämnar uppdrag i protest",
@@ -440,14 +509,14 @@
       ]
     },
     {
-      "id": "k-nsk-37",
+      "id": "k-nsk-70",
       "sources": 2,
       "latest": "2026-11-30T08:42:03.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.32/0.33/396462e191f34f68bc961e00bfeff87134bf239df2205b13c05488985c4b8483",
       "versions": [
         {
-          "id": "svt-sport-165",
+          "id": "svt-sport-198",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Isak Bjerkebo ber om ursäkt efter nidramsan mot Rydström",
@@ -457,7 +526,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-37",
+          "id": "nsk-70",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bjerkebo i fokus – bad om ursäkt till Rydström: ”Skäms”",
@@ -472,14 +541,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-72",
+      "id": "k-aftonbladet-105",
       "sources": 2,
       "latest": "2026-11-30T07:33:51.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b0a6c96f-1a4f-30b5-8c54-1d4a23d2484c?format=auto&w=1000&s=e391d191868b30e1407b7bef8904f152d8402ad1",
       "versions": [
         {
-          "id": "aftonbladet-72",
+          "id": "aftonbladet-105",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Andersson efter C-beskedet: Åkessons drömscenario",
@@ -489,7 +558,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-56",
+          "id": "expressen-89",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Anderssons hårda kritik: ”Åkessons drömscenario”",
@@ -501,14 +570,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-63",
+      "id": "k-aftonbladet-96",
       "sources": 2,
       "latest": "2026-11-30T07:09:17.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-171",
+          "id": "expressen-204",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Damberg: Andersson kommer sitta kvar",
@@ -518,7 +587,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-63",
+          "id": "aftonbladet-96",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Andersson säker på att hon kan sitta kvar",
@@ -530,14 +599,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-67",
+      "id": "k-aftonbladet-100",
       "sources": 2,
       "latest": "2026-11-30T07:00:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/75d17e99-28de-3bfd-8184-d5f9a004412c?format=auto&w=1000&s=e34f176ed10053a87068ef27e85a4e8255e94f52",
       "versions": [
         {
-          "id": "aftonbladet-67",
+          "id": "aftonbladet-100",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Så ska fler olämpliga vapeninnehavare upptäckas",
@@ -547,7 +616,7 @@
           "paywall": false
         },
         {
-          "id": "svd-68",
+          "id": "svd-101",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Så ska fler olämpliga vapenägare upptäckas",
@@ -559,14 +628,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-494",
+      "id": "k-aftonbladet-527",
       "sources": 2,
       "latest": "2026-11-30T05:33:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c9fb1b5e-a9e7-3cd2-b403-ede0473b129a?format=auto&w=1000&s=ad9e9964fc0620afd5d8e12a813a0d029e852bc9",
       "versions": [
         {
-          "id": "aftonbladet-494",
+          "id": "aftonbladet-527",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ukraina begränsar rapportering om skador",
@@ -576,7 +645,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-91",
+          "id": "ekot-124",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ukraina begränsar nyhetsrapportering om ryska attacker",
@@ -588,14 +657,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-93",
+      "id": "k-aftonbladet-126",
       "sources": 2,
       "latest": "2026-11-30T05:31:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/3a4e27ae-a03f-3b52-a237-f4625ea11a4d?format=auto&w=1000&s=ced50e24f21122f86eea82a2aa87f504299c3224",
       "versions": [
         {
-          "id": "aftonbladet-93",
+          "id": "aftonbladet-126",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Forskare om internatkulturen: ”Ritualiserat våld”",
@@ -609,7 +678,7 @@
           ]
         },
         {
-          "id": "svd-92",
+          "id": "svd-125",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Forskare om kulturen: ”Ritualiserat våld”",
@@ -621,14 +690,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-138",
+      "id": "k-aftonbladet-171",
       "sources": 2,
       "latest": "2026-11-30T03:16:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/yzR79E.png",
       "versions": [
         {
-          "id": "aftonbladet-138",
+          "id": "aftonbladet-171",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Över 6 000 döda i ebola",
@@ -641,7 +710,7 @@
           ]
         },
         {
-          "id": "ekot-126",
+          "id": "ekot-159",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ebolautbrottet: Över 6000 döda i Kongo-Kinshasa",
@@ -653,46 +722,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-137",
-      "sources": 2,
-      "latest": "2026-11-29T23:56:57.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/93959a62-b806-39ff-9ccc-b9f4c74d6da8?format=auto&w=1000&s=91fa7000d0c070e06ce642ab8fb57131620e4d63",
-      "versions": [
-        {
-          "id": "svd-577",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Grönt ljus för brittisk-israelisk olja",
-          "summary": "En internationell domstol avslår Argentinas begäran om att stoppa ett brittiskt-israeliskt…",
-          "link": "https://www.svd.se/a/Ebpo85/argentina-nekas-oljestopp-vid-falklandsoarna?utm_medium=rss",
-          "date": "2026-11-28T14:32:58.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-137",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Israel ger grönt ljus till internationell styrka",
-          "summary": "Israels parlament har gett grönt ljus för att skicka in en första teststyrka från den…",
-          "link": "https://www.aftonbladet.se/nyheter/a/4E1zre/israel-ger-ok-till-nya-styrkan?utm_medium=rss",
-          "date": "2026-11-29T23:56:57.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-143",
+      "id": "k-aftonbladet-176",
       "sources": 2,
       "latest": "2026-11-29T23:13:07.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/b91fc856-7665-4891-b97e-56ed5e609977.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-204",
+          "id": "dn-237",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Sánchez erkänner sig besegrad i spanska valet",
@@ -702,7 +739,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-143",
+          "id": "aftonbladet-176",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Världsledarna gratulerar Núñez Feijóo",
@@ -717,14 +754,14 @@
       ]
     },
     {
-      "id": "k-expressen-172",
+      "id": "k-expressen-205",
       "sources": 2,
       "latest": "2026-11-29T21:10:12.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-172",
+          "id": "expressen-205",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Paarup-Petersen röstade ja för att hålla borta V",
@@ -734,7 +771,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-167",
+          "id": "svt-inrikes-200",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Niels Paarup-Petersen (C): Därför röstade jag ja",
@@ -746,14 +783,48 @@
       ]
     },
     {
-      "id": "k-aftonbladet-253",
+      "id": "k-aftonbladet-227",
+      "sources": 2,
+      "latest": "2026-11-29T19:23:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/82c85722-14aa-3c81-8ac1-f54bfc939b9c?format=auto&w=1000&s=8958773b1067f80d48904c0d66e0f4bcdb963161",
+      "versions": [
+        {
+          "id": "aftonbladet-227",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Maktskifte i Spanien – högern tar över",
+          "summary": "Det blir regeringsskifte i Spanien. Premiärminister Pedro Sánchez har erkänt sig besegrad och nu får…",
+          "link": "https://www.aftonbladet.se/nyheter/a/4E1zdq/hogern-mot-seger-i-spanien?utm_medium=rss",
+          "date": "2026-11-29T19:18:11.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD",
+            "Norra Skåne",
+            "Kristianstadsbladet"
+          ]
+        },
+        {
+          "id": "expressen-225",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Regeringsskifte i Spanien",
+          "summary": "Det blir regeringsskifte i Spanien. Premiärminister Pedro Sánchez har erkänt sig besegrad och nu får högerledaren Alberto Núñez Feijóo ta över. Men landets nye ledare tvingas ta stöd av ytterhögerpartiet Vox. – I dag har Spanien röstat. Och vi har vunnit, säger Núñez Feijóo i sitt valtal.",
+          "link": "https://www.expressen.se/nyheter/varlden/hogern-mot-seger-i-spanien/",
+          "date": "2026-11-29T19:23:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-286",
       "sources": 2,
       "latest": "2026-11-29T18:56:10.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/efd7769f-8b64-301c-b230-ebd04cd0df79?format=auto&w=1000&s=3b4f29f557eeb630e3785b3d43506949fcdda761",
       "versions": [
         {
-          "id": "aftonbladet-253",
+          "id": "aftonbladet-286",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Glädjen från högern: ”Varmt välkomna tillbaka”",
@@ -763,7 +834,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-210",
+          "id": "expressen-243",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "C välkomnas tillbaka av tidigare alliansen",
@@ -775,14 +846,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-291",
+      "id": "k-aftonbladet-324",
       "sources": 2,
       "latest": "2026-11-29T18:26:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/1a906b57-6d7e-3f0e-8a3d-11319b96b443?format=auto&w=1000&s=d1b5f896187a6220119a8adbd84d4561bde4e97e",
       "versions": [
         {
-          "id": "aftonbladet-291",
+          "id": "aftonbladet-324",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Barn bland tiotals döda i flyganfall i Myanmar",
@@ -792,7 +863,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-214",
+          "id": "ekot-247",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Över 70 döda i Myanmar – flera bara barn",
@@ -804,43 +875,14 @@
       ]
     },
     {
-      "id": "k-dn-225",
-      "sources": 2,
-      "latest": "2026-11-29T18:10:00.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/fa12d567-0d09-4472-8a53-85e9e11fbf4a.jpeg?io=1&width=1000",
-      "versions": [
-        {
-          "id": "dn-225",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Rödgröna partierna dystra efter C:s högersväng: ”Ett historiskt svek”",
-          "summary": "De borgerliga partierna hyllar Centerpartiets högersväng i regeringsfrågan. Från den rödgröna sidan är kommentarerna desto dystrare. ”Det är ett historiskt svek”, skriver V-ledaren Nooshi Dadgostar på X.",
-          "link": "https://www.dn.se/sverige/rodgrona-partierna-dystra-efter-cs-hogersvang-ett-historiskt-svek/",
-          "date": "2026-11-29T18:05:28.000Z",
-          "paywall": true
-        },
-        {
-          "id": "ekot-221",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Andersson (S): ”Historiskt svag regering som tillträder”",
-          "summary": "Det kommer skarp kritik från de rödgröna partierna efter Centerpartiets beslut att ställa sig bakom Ulf Kristersson som statsminister. Socialdemokraternas Magdalena Andersson säger att beskedet går, ”tvärtemot vad svenska folket röstade för”. Vänsterpartiets ledare Nooshi Dadgostar kallar det för ett ”historiskt svek”.",
-          "link": "https://www.sverigesradio.se/artikel/9352464",
-          "date": "2026-11-29T18:10:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-269",
+      "id": "k-dn-302",
       "sources": 2,
       "latest": "2026-11-29T18:06:35.000Z",
       "category": "Sport",
       "image": "https://static.bonniernews.se/ba/dfdb7398-c669-4fc6-a0fc-11bbc14c4508.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-269",
+          "id": "dn-302",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Hammarby spelade bort sig från guldet: ”Inte redo för att vinna”",
@@ -850,7 +892,7 @@
           "paywall": true
         },
         {
-          "id": "svt-sport-224",
+          "id": "svt-sport-257",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Magnus Eriksson om Hammarbys guldfrossa: ”Påverkar mer än vad man tror”",
@@ -862,14 +904,14 @@
       ]
     },
     {
-      "id": "k-dn-295",
+      "id": "k-dn-328",
       "sources": 2,
       "latest": "2026-11-29T13:39:16.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a2b33f04-3c2a-3f33-946e-1f6fc585d8db?format=auto&w=1000&s=c0df7c4c304382f24bbd1a7255ba97b9d833f30d",
       "versions": [
         {
-          "id": "svd-345",
+          "id": "svd-378",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Hur laddar du upp inför fotbollsrysaren?",
@@ -879,7 +921,7 @@
           "paywall": true
         },
         {
-          "id": "dn-295",
+          "id": "dn-328",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Följ den allsvenska guldstriden direkt",
@@ -891,14 +933,14 @@
       ]
     },
     {
-      "id": "k-dn-324",
+      "id": "k-dn-357",
       "sources": 2,
       "latest": "2026-11-29T12:54:21.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/cdb8d60f-2355-4e61-a9c4-f94db6201a19.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-324",
+          "id": "dn-357",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Inför höjda skatten – ”högt tryck vid pump”",
@@ -911,7 +953,7 @@
           ]
         },
         {
-          "id": "expressen-306",
+          "id": "expressen-339",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Många tankar bilen – inför höjda skatten",
@@ -923,46 +965,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-361",
-      "sources": 2,
-      "latest": "2026-11-29T11:45:02.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/7aab73e0-d52d-3a6f-84eb-cee2156b3cc1?format=auto&w=1000&s=5944494074a18fb63eaa72c974d97ee6b316d0c8",
-      "versions": [
-        {
-          "id": "aftonbladet-361",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Kvinna hittad död på hotell – fem gripna",
-          "summary": "En kvinna har hittats död på ett hotell i centrala Stockholm under natten mot söndagen.",
-          "link": "https://www.aftonbladet.se/nyheter/a/4E11q9/kvinna-hittad-dod-pa-hotell-fem-gripna?utm_medium=rss",
-          "date": "2026-11-29T09:26:02.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "expressen-327",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Kvinna hittad död på hotell i Stockholm – fem gripna",
-          "summary": "En kvinna har hittats död på hotell i centrala Stockholm under söndagsnatten och polisen misstänker mord. Fem personer är gripna som misstänkta. – Förhör pågår med de gripna, säger Carina Skagerlind, presstalesperson för Stockholmspolisen.",
-          "link": "https://www.expressen.se/nyheter/sverige/kvinna-hittad-dod-pa-hotell-i-stockholm-fem-gripna/",
-          "date": "2026-11-29T11:45:02.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-368",
+      "id": "k-aftonbladet-401",
       "sources": 2,
       "latest": "2026-11-29T08:50:39.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/1a113839-5ed2-3804-bd50-6673f9ae8c1e?format=auto&w=1000&s=b3440d6a9b1314c130f98fee68d95ba851dd9d42",
       "versions": [
         {
-          "id": "aftonbladet-368",
+          "id": "aftonbladet-401",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Röstar på spanska ytterhögern: ”Ordning och reda”",
@@ -976,7 +986,7 @@
           ]
         },
         {
-          "id": "svd-369",
+          "id": "svd-402",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Glåpord mot Sánchez när Spanien röstar",
@@ -988,14 +998,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-378",
+      "id": "k-aftonbladet-411",
       "sources": 2,
       "latest": "2026-11-29T08:25:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/959955cd-72bd-3a5a-9696-56d90946ccf3?format=auto&w=1000&s=565953d602f6b2b7c8cdf666ad8ddd6c535c65b0",
       "versions": [
         {
-          "id": "aftonbladet-378",
+          "id": "aftonbladet-411",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Magdalena Andersson: Bättre grogrund med oss",
@@ -1005,7 +1015,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-375",
+          "id": "expressen-408",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Anderssons ord till C",
@@ -1017,14 +1027,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-497",
+      "id": "k-aftonbladet-530",
       "sources": 2,
       "latest": "2026-11-29T06:18:59.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/5b1548b1-a3c5-3088-8c51-b7901c39e34f?format=auto&w=1000&s=ad833ef206529700257e8aaac1d7da9e6c65aa12",
       "versions": [
         {
-          "id": "aftonbladet-497",
+          "id": "aftonbladet-530",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Parkarbetare hittade stor amfetamingömma",
@@ -1034,7 +1044,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-399",
+          "id": "expressen-432",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Parkarbetare hittade stor amfetamingömma i Malmö",
@@ -1046,14 +1056,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-427",
+      "id": "k-aftonbladet-460",
       "sources": 2,
       "latest": "2026-11-29T06:10:51.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/18d24a28-943c-38b8-ac64-78299c689a11?format=auto&w=1000&s=3e346d1d8d794cd39a9184e8dc0d3ed8c88bcbef",
       "versions": [
         {
-          "id": "aftonbladet-427",
+          "id": "aftonbladet-460",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Vill konfiskera turistboenden – och ge till spanjorer",
@@ -1068,7 +1078,7 @@
           ]
         },
         {
-          "id": "expressen-400",
+          "id": "expressen-433",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Spanien går till val – akut bostadskris",
@@ -1080,14 +1090,14 @@
       ]
     },
     {
-      "id": "k-ekot-483",
+      "id": "k-ekot-516",
       "sources": 2,
       "latest": "2026-11-29T05:56:16.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/72d66102-4d89-4102-9246-8ab2e5f99c41.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-483",
+          "id": "ekot-516",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Militärexpert: Saab-radar får viktig roll i Ukrainas försvar",
@@ -1097,7 +1107,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-408",
+          "id": "expressen-441",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Saab säljer radarsystemet Giraffe 1X till Ukraina",
@@ -1109,14 +1119,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-452",
+      "id": "k-aftonbladet-485",
       "sources": 2,
       "latest": "2026-11-29T04:19:40.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/52833ef5-442e-3bc1-a2ae-a252754b4224?format=auto&w=1000&s=dd34c1b4418037ce047decc7d5f6f64d20e8add8",
       "versions": [
         {
-          "id": "aftonbladet-452",
+          "id": "aftonbladet-485",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "WHO-chefen vädjar: Stoppa sanktionerna mot Kuba",
@@ -1129,7 +1139,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-437",
+          "id": "svt-utrikes-470",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "WHO-chefens uppmaning: Lyft sanktioner mot Kuba",
@@ -1141,14 +1151,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-453",
+      "id": "k-aftonbladet-486",
       "sources": 2,
       "latest": "2026-11-29T02:28:27.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/5f7c6990-8e99-3acd-bee2-643e1e5fcbd3?format=auto&w=746&s=1a0ad46460d1eb51f7259182cc413d542d5282d9",
       "versions": [
         {
-          "id": "aftonbladet-453",
+          "id": "aftonbladet-486",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Bondi-hjälte får tapperhetsutmärkelse",
@@ -1161,7 +1171,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-447",
+          "id": "svt-utrikes-480",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Bondi Beach-hjälte får tapperhetsutmärkelse efter insatsen i Sydney",
@@ -1173,46 +1183,14 @@
       ]
     },
     {
-      "id": "k-dn-476",
-      "sources": 2,
-      "latest": "2026-11-28T19:57:19.000Z",
-      "category": "Lokalt",
-      "image": "https://static.bonniernews.se/ba/252180ac-2364-433d-9b2a-c82f26776cae.jpg?width=600",
-      "versions": [
-        {
-          "id": "nsk-596",
-          "source": "Norra Skåne",
-          "color": "#6a4c93",
-          "title": "Två raka svenska tripplar: ”En magisk start”",
-          "summary": "De svenska skiddamerna dominerar fullständigt och har nu tagit två raka tripplar i världscuppremiären i finländska Ruka. I lördagens klassiska sprint var Linn Svahn starkast före Maja Dahlqvist och Johanna Hagström. – Det är lyxigt att få vara med om, säger segraren Linn Svahn.",
-          "link": "https://www.nsk.se/sport/svahn-vinner-sprintpremiaren-svensk-trippel/",
-          "date": "2026-11-28T13:23:10.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "dn-476",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Två raka svenska tripplar: ”Magisk start”",
-          "summary": "De svenska skiddamerna dominerar fullständigt och har nu tagit två raka tripplar i världscuppremiären i finländska Ruka. I lördagens klassiska sprint var Linn Svahn starkast före Maja Dahlqvist och Johanna Hagström. – Det är lyxigt att få vara med om, säger segraren Linn Svahn.",
-          "link": "https://www.dn.se/sport/tva-raka-svenska-tripplar-magisk-start/",
-          "date": "2026-11-28T19:57:19.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-dn-515",
+      "id": "k-dn-548",
       "sources": 2,
       "latest": "2026-11-28T17:29:17.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/170f6637f7e6e2997c463967983dcff14d149ed64e7fd44f169eec1ab5d69ad8",
       "versions": [
         {
-          "id": "svt-sport-520",
+          "id": "svt-sport-553",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Krisen fortsätter – United krossat på hemmaplan",
@@ -1222,7 +1200,7 @@
           "paywall": false
         },
         {
-          "id": "dn-515",
+          "id": "dn-548",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Krisen fortsätter – Manchester United förnedrat igen",
@@ -1234,43 +1212,14 @@
       ]
     },
     {
-      "id": "k-expressen-569",
-      "sources": 2,
-      "latest": "2026-11-28T17:01:09.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/bfa3cf4a-5a82-40b8-90a7-e2f736a65f4f.jpeg?crop=1174%2C660%2Cx592%2Cy183",
-      "versions": [
-        {
-          "id": "expressen-569",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Jimmie Åkessons besked: ”Vi är inte dörrmatta”",
-          "summary": "Från och med valet 2026 är SD ett regeringsparti eller ett oppositionsparti – ingen dörrmatta, meddelar Jimmie Åkesson under lördagen. – Ska vi garantera stöd för en regerings politik ska vi också sitta i den.",
-          "link": "https://www.expressen.se/nyheter/politik/jimmie-akessons-besked-vi-ar-inte-dorrmatta/",
-          "date": "2026-11-28T15:13:59.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-524",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Jimmie Åkesson: SD är ingen dörrmatta",
-          "summary": "Jimmie Åkesson går i full opposition. Om en M, KD, L, C-regering tillträder kommer SD ta ställning i…",
-          "link": "https://www.svd.se/a/M53gQK/jimmie-akesson-hett-tips-till-regeringen-sok-stod?utm_medium=rss",
-          "date": "2026-11-28T17:01:09.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-540",
+      "id": "k-aftonbladet-573",
       "sources": 2,
       "latest": "2026-11-28T16:38:17.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/7f34f6b2-fae1-30f8-a631-22f218dc8b93?format=auto&w=1000&s=d8239d9a4de2944ec8bf843cf846131869071ab8",
       "versions": [
         {
-          "id": "aftonbladet-540",
+          "id": "aftonbladet-573",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Varningen: Tyska judar kan flytta om AFD får makt",
@@ -1280,7 +1229,7 @@
           "paywall": false
         },
         {
-          "id": "svd-541",
+          "id": "svd-574",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Varnar: Tyska judar kan flytta om AFD får makt",
