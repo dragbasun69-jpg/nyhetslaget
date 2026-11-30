@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30T22:09:52.372Z",
+  "updated": "2026-11-30T23:22:17.207Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-581",
+      "id": "k-aftonbladet-597",
       "sources": 4,
       "latest": "2026-11-30T14:57:12.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/7aab73e0-d52d-3a6f-84eb-cee2156b3cc1?format=auto&w=1000&s=5944494074a18fb63eaa72c974d97ee6b316d0c8",
       "versions": [
         {
-          "id": "aftonbladet-581",
+          "id": "aftonbladet-597",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kvinna hittad död på hotell – fem gripna",
@@ -22,7 +22,7 @@
           ]
         },
         {
-          "id": "svd-222",
+          "id": "svd-238",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Fem anhålls efter misstänkt hotellmord",
@@ -32,7 +32,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-205",
+          "id": "ekot-221",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nya uppgifter om kvinnan som hittades död på hotell",
@@ -42,7 +42,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-127",
+          "id": "expressen-143",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Fyra män och en kvinna anhållna efter hotellmordet",
@@ -54,14 +54,63 @@
       ]
     },
     {
-      "id": "k-aftonbladet-177",
+      "id": "k-aftonbladet-479",
+      "sources": 4,
+      "latest": "2026-11-30T14:54:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/4f3f9639-516d-31fc-b25f-73a85ee87f33?format=auto&w=1000&s=9e7bde30b3bc974291e88f56dba848f3415cefcc",
+      "versions": [
+        {
+          "id": "aftonbladet-479",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Anna Lasses (C): ”Kommer rösta rött”",
+          "summary": "”Det här går emot allt”",
+          "link": "https://www.aftonbladet.se/nyheter/a/xJ33qX/anna-lasses-c-kommer-rosta-rott?utm_medium=rss",
+          "date": "2026-11-29T17:20:30.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-427",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Hon tänker rösta rött: ”Möjligt att det kostar”",
+          "summary": "Väldigt ledsen – men inte förvånad. Riksdagsledamoten Anna Lasses beskriver Centerpartiets vägval…",
+          "link": "https://www.svd.se/a/Lonn8V/anna-lasses-ska-rosta-rott-i-statsministeromrostningen?utm_medium=rss",
+          "date": "2026-11-29T19:23:31.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-156",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Centerpartisterna som trotsade Thand Ringkvist",
+          "summary": "Centerpartiet kom överens om att rösta grönt till Ulf Kristersson. Men nio av topparna valde att avvika från partilinjen. – Det är det som vi har lovat våra väljare, säger Anna Lasses, som röstade rött.",
+          "link": "https://www.expressen.se/nyheter/politik/centerpartisterna-som-trotsade-thand-ringkvist/",
+          "date": "2026-11-30T14:23:48.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-144",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Lasses (C) röstade nej till Kristersson: ”Är väldigt, väldigt arg”",
+          "summary": "Riksdagen har nu godkänt moderatledaren Ulf Kristersson som statsminister. Vid omröstningen avstod två centerpartister och sju röstade nej. ”Först och främst är jag väldigt, väldigt arg”, säger Anna Lasses (C) till Ekot.",
+          "link": "https://www.sverigesradio.se/artikel/9353056",
+          "date": "2026-11-30T14:54:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-193",
       "sources": 4,
       "latest": "2026-11-30T12:54:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-179",
+          "id": "expressen-195",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Delvis nedlagd förundersökning om valfusk i Borlänge",
@@ -71,7 +120,7 @@
           "paywall": false
         },
         {
-          "id": "svd-178",
+          "id": "svd-194",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Delar av utredning om valfusk i Borlänge läggs ned",
@@ -81,7 +130,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-177",
+          "id": "aftonbladet-193",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Delar av valfuskutredning läggs ned",
@@ -91,7 +140,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-175",
+          "id": "ekot-191",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Delar av utredningen om valfusk i Borlänge läggs ner",
@@ -103,14 +152,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-396",
+      "id": "k-aftonbladet-412",
       "sources": 4,
       "latest": "2026-11-29T23:58:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/f46eec86-bb80-34fd-ba28-9981a84659b5?format=auto&w=1000&s=c76b46a094af11bf4a503444ae963655f4af64d5",
       "versions": [
         {
-          "id": "svd-527",
+          "id": "svd-543",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Ådahl: Finns frågor man måste offra allt för",
@@ -120,7 +169,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-396",
+          "id": "aftonbladet-412",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "C-toppen: Röstar nej till Kristersson",
@@ -133,7 +182,7 @@
           ]
         },
         {
-          "id": "expressen-394",
+          "id": "expressen-410",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Martin Ådahl går emot partiet – ska rösta rött",
@@ -143,7 +192,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-356",
+          "id": "ekot-372",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Martin Ådahl (C) tänker rösta rött till Kristersson (M)",
@@ -155,14 +204,66 @@
       ]
     },
     {
-      "id": "k-aftonbladet-147",
+      "id": "k-ekot-495",
+      "sources": 4,
+      "latest": "2026-11-29T17:49:56.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/6d11d633-96e7-40ed-9025-4f45efaaabc4.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
+      "versions": [
+        {
+          "id": "expressen-500",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "C röstar ja till Ulf Kristersson",
+          "summary": "Centerpartiet kommer rösta ja till en Ulf Kristersson-ledd regering på måndag. Det har partiets förtroenderåd kommit fram till i kväll. – Det är ett beslut som innebär att Sverige äntligen får en regering, säger partiledare Elisabeth Thand Ringqvist.",
+          "link": "https://www.expressen.se/nyheter/sverige/strax-c-haller-presstraff-/",
+          "date": "2026-11-29T16:17:41.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-495",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Centerpartiets förtroenderåd röstar ja till Kristersson",
+          "summary": "Centerpartiets förtroenderåd har röstat ja till Ulf Kristersson (M) som statsminister. ”Ett beslut som innebär att Sverige äntligen kan få en ny regering”, det säger partiledaren Elisabeth Thand Ringqvist vid en pressträff. Röstsiffrorna i förtroenderådet var 36–23.",
+          "link": "https://www.sverigesradio.se/artikel/9352397",
+          "date": "2026-11-29T16:45:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "nsk-472",
+          "source": "Norra Skåne",
+          "color": "#6a4c93",
+          "title": "Centerpartiet röstar ja till Kristersson",
+          "summary": "Centerpartiets förtroenderåd röstar ja till att stödja Ulf Kristersson (M) som statsminister. – Det är ett beslut som innebär att Sverige äntligen kan få en ny regering, säger C-ledaren Elisabeth Thand Ringqvist.",
+          "link": "https://www.nsk.se/sverige/c-mots-pa-hotell-ska-avgora-vagen-framat/",
+          "date": "2026-11-29T17:39:04.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "Kristianstadsbladet"
+          ]
+        },
+        {
+          "id": "svt-inrikes-467",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Centerpartiet säger ja till Ulf Kristersson (M)",
+          "summary": "Centerpartiets förtroenderåd har röstat ja till att ingå i en borgerlig regering med Ulf Kristersson (M) som statsminister. – Det är ett beslut som gör att Sverige äntligen kan få en regering, säger Elisabeth Thand Ringqvist (C) vid en pressträff.",
+          "link": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m",
+          "date": "2026-11-29T17:49:56.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-163",
       "sources": 3,
       "latest": "2026-11-30T16:07:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c86e821f-298e-30dc-b4e9-9e71dbcfda99?format=auto&w=1000&s=7bd88b4bd4fe1cb9653c91110a1a67dc7df2d514",
       "versions": [
         {
-          "id": "aftonbladet-147",
+          "id": "aftonbladet-163",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Frankrikes expresident döms till fem års fängelse",
@@ -175,7 +276,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-115",
+          "id": "svt-utrikes-131",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Domen står fast: Fem års fängelse för Frankrikes expresident",
@@ -185,7 +286,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-94",
+          "id": "ekot-110",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ex-president Sarkozy döms till fem års fängelse",
@@ -197,95 +298,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-234",
-      "sources": 3,
-      "latest": "2026-11-30T14:47:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/ae74ca36-c2b1-3507-a225-385bc6efd2c9?format=auto&w=1000&s=5d5968b6aacea2e5ce7f7f384b40cf9a2983e51f",
-      "versions": [
-        {
-          "id": "aftonbladet-234",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Sju C-toppar röstade rött till Kristersson",
-          "summary": "Sju centerpartister gick emot partilinjen och röstade rött till M-ledaren Ulf Kristersson som ny…",
-          "link": "https://www.aftonbladet.se/nyheter/a/KLyz2e/tung-c-profil-lamnar-uppdrag-i-protest?utm_medium=rss",
-          "date": "2026-11-30T09:52:34.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "svd-164",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Sju C-toppar röstade rött – bröt partilinjen",
-          "summary": "Flera tunga C-ledamöter bröt mot partilinjen i statsminister­omröstningen.",
-          "link": "https://www.svd.se/a/1vBOze/sju-c-toppar-rostade-rott-till-ulf-kristersson-brot-partilinjen?utm_medium=rss",
-          "date": "2026-11-30T13:21:47.000Z",
-          "paywall": true
-        },
-        {
-          "id": "ekot-130",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Ohlsson (C): Därför röstade jag emot partiet",
-          "summary": "Riksdagsledamoten Birgitta Ohlsson var en av de centerpartister som redan på förhand aviserat att hon skulle rösta rött i måndagens statsministeromröstning, vilket hon också gjorde.",
-          "link": "https://www.sverigesradio.se/artikel/9352989",
-          "date": "2026-11-30T14:47:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-463",
-      "sources": 3,
-      "latest": "2026-11-30T14:23:48.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/4f3f9639-516d-31fc-b25f-73a85ee87f33?format=auto&w=1000&s=9e7bde30b3bc974291e88f56dba848f3415cefcc",
-      "versions": [
-        {
-          "id": "aftonbladet-463",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Anna Lasses (C): ”Kommer rösta rött”",
-          "summary": "”Det här går emot allt”",
-          "link": "https://www.aftonbladet.se/nyheter/a/xJ33qX/anna-lasses-c-kommer-rosta-rott?utm_medium=rss",
-          "date": "2026-11-29T17:20:30.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-411",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Hon tänker rösta rött: ”Möjligt att det kostar”",
-          "summary": "Väldigt ledsen – men inte förvånad. Riksdagsledamoten Anna Lasses beskriver Centerpartiets vägval…",
-          "link": "https://www.svd.se/a/Lonn8V/anna-lasses-ska-rosta-rott-i-statsministeromrostningen?utm_medium=rss",
-          "date": "2026-11-29T19:23:31.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-140",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Centerpartisterna som trotsade Thand Ringkvist",
-          "summary": "Centerpartiet kom överens om att rösta grönt till Ulf Kristersson. Men nio av topparna valde att avvika från partilinjen. – Det är det som vi har lovat våra väljare, säger Anna Lasses, som röstade rött.",
-          "link": "https://www.expressen.se/nyheter/politik/centerpartisterna-som-trotsade-thand-ringkvist/",
-          "date": "2026-11-30T14:23:48.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-240",
+      "id": "k-aftonbladet-256",
       "sources": 3,
       "latest": "2026-11-30T10:15:42.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/720a4ee2-5b85-49fe-b060-2c6af462ed96.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-340",
+          "id": "ekot-356",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Rodrigo Duterte inför rätta för brott mot mänskligheten",
@@ -295,7 +315,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-240",
+          "id": "aftonbladet-256",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Duterte inför rätta för brott mot mänskligheten",
@@ -308,7 +328,7 @@
           ]
         },
         {
-          "id": "dn-227",
+          "id": "dn-243",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Expresident i rätten – anklagas för tusentals människors död",
@@ -320,14 +340,53 @@
       ]
     },
     {
-      "id": "k-aftonbladet-232",
+      "id": "k-aftonbladet-566",
+      "sources": 3,
+      "latest": "2026-11-30T10:12:08.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/d3b84285-c6f4-360a-ae04-dd5798203618?format=auto&w=1000&s=9198499cfce7c4912c07d10d0d318f5c92cdda26",
+      "versions": [
+        {
+          "id": "aftonbladet-566",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Splittrat Centerparti röstar ja till Kristersson",
+          "summary": "Centerpartiets förtroenderåd röstar ja till Ulf Kristersson (M) som statsminister.",
+          "link": "https://www.aftonbladet.se/nyheter/a/3B99BX/c-mots-pa-hotell-ska-avgora-vagen-framat?utm_medium=rss",
+          "date": "2026-11-29T11:28:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-417",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Splittrat Centerparti säger ja till Kristersson",
+          "summary": "Centerpartiet röstar ja till Ulf Kristersson som statsminister och vill ingå i en borgerlig minoritetsregering där förtroenderådet röstade 36 för och 23 emot. Beskedet välkomnas av de borgerliga partierna som tror att de nu kan bilda en regering, medan de rödgröna kallar det ett svek.",
+          "link": "https://www.sverigesradio.se/artikel/9352485",
+          "date": "2026-11-29T20:04:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-inrikes-245",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Röda C-röster väntar – och fler avhopp kan ske",
+          "summary": "Centerpartiets förtroenderåd fattade beslut om att släppa fram Kristersson som statsminister – något som splittrat partiet och lett till både tårar och avhopp. Inför dagens statsministeromröstning har flera C-ledamöter uppgett att de röstar rött, och fler röda röster väntar.",
+          "link": "https://www.svt.se/nyheter/inrikes/roda-c-roster-vantar-och-fler-avhopp-kan-ske",
+          "date": "2026-11-30T10:12:08.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-248",
       "sources": 3,
       "latest": "2026-11-30T10:02:23.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-317",
+          "id": "expressen-333",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "SMHI varnar för ishalka",
@@ -337,7 +396,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-245",
+          "id": "svt-inrikes-261",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Gula varningar för ishalka: ”Svårbedömt”",
@@ -347,7 +406,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-232",
+          "id": "aftonbladet-248",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "SMHI varnar för plötslig ishalka",
@@ -359,14 +418,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-414",
+      "id": "k-aftonbladet-430",
       "sources": 3,
       "latest": "2026-11-30T00:57:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/82c85722-14aa-3c81-8ac1-f54bfc939b9c?format=auto&w=1000&s=8958773b1067f80d48904c0d66e0f4bcdb963161",
       "versions": [
         {
-          "id": "aftonbladet-414",
+          "id": "aftonbladet-430",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Maktskifte i Spanien – högern tar över",
@@ -381,7 +440,7 @@
           ]
         },
         {
-          "id": "expressen-412",
+          "id": "expressen-428",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Regeringsskifte i Spanien",
@@ -391,7 +450,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-355",
+          "id": "ekot-371",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Historisk högerseger i Spaniens parlamentsval",
@@ -403,56 +462,14 @@
       ]
     },
     {
-      "id": "k-ekot-479",
-      "sources": 3,
-      "latest": "2026-11-29T17:39:04.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/6d11d633-96e7-40ed-9025-4f45efaaabc4.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
-      "versions": [
-        {
-          "id": "expressen-484",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "C röstar ja till Ulf Kristersson",
-          "summary": "Centerpartiet kommer rösta ja till en Ulf Kristersson-ledd regering på måndag. Det har partiets förtroenderåd kommit fram till i kväll. – Det är ett beslut som innebär att Sverige äntligen får en regering, säger partiledare Elisabeth Thand Ringqvist.",
-          "link": "https://www.expressen.se/nyheter/sverige/strax-c-haller-presstraff-/",
-          "date": "2026-11-29T16:17:41.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-479",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Centerpartiets förtroenderåd röstar ja till Kristersson",
-          "summary": "Centerpartiets förtroenderåd har röstat ja till Ulf Kristersson (M) som statsminister. ”Ett beslut som innebär att Sverige äntligen kan få en ny regering”, det säger partiledaren Elisabeth Thand Ringqvist vid en pressträff. Röstsiffrorna i förtroenderådet var 36–23.",
-          "link": "https://www.sverigesradio.se/artikel/9352397",
-          "date": "2026-11-29T16:45:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "nsk-456",
-          "source": "Norra Skåne",
-          "color": "#6a4c93",
-          "title": "Centerpartiet röstar ja till Kristersson",
-          "summary": "Centerpartiets förtroenderåd röstar ja till att stödja Ulf Kristersson (M) som statsminister. – Det är ett beslut som innebär att Sverige äntligen kan få en ny regering, säger C-ledaren Elisabeth Thand Ringqvist.",
-          "link": "https://www.nsk.se/sverige/c-mots-pa-hotell-ska-avgora-vagen-framat/",
-          "date": "2026-11-29T17:39:04.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Kristianstadsbladet"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "k-dn-502",
+      "id": "k-dn-518",
       "sources": 3,
       "latest": "2026-11-29T15:33:51.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/198d55fd-4a75-31c1-9e82-0cfa3f242ef2?format=auto&w=1000&s=10cc2caa7ac140ede81ab3dce6ec7a5fbfea3e38",
       "versions": [
         {
-          "id": "svd-509",
+          "id": "svd-525",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "TV-profilen Suzanne Axell död – blev 70 år",
@@ -462,7 +479,7 @@
           "paywall": true
         },
         {
-          "id": "dn-502",
+          "id": "dn-518",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Suzanne Axell från ”Fråga doktorn” är död – blev 70 år",
@@ -472,7 +489,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-495",
+          "id": "nsk-511",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Folkkära programledaren Suzanne Axell död",
@@ -487,14 +504,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-17",
+      "id": "k-dn-13",
+      "sources": 2,
+      "latest": "2026-11-30T22:18:17.000Z",
+      "category": "Sport",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.35/0.55/eae1d060b0fb01130bfb5b40f26207328276a79c5bec1e7262525baa75ed86ed",
+      "versions": [
+        {
+          "id": "svt-sport-15",
+          "source": "SVT Sport",
+          "color": "#1a1a1a",
+          "title": "Sverige nära skräll – föll efter trippla förlängningar mot Frankrike",
+          "summary": "Sverige fortsätter att storspela i VM-kvalet. Borta mot OS-tvåan Frankrike tog man matchen till trippla(!) förlängningar. Sverige förlorade till sist superrysaren med 130–126.",
+          "link": "https://www.svt.se/sport/basket/sverige-nara-skrall-foll-efter-trippla-forlangningar-mot-frankrike",
+          "date": "2026-11-30T22:12:34.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-13",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Sverige nära superskräll – föll efter förlängning",
+          "summary": "De blågula basketherrarna var ytterst nära en superskräll borta mot OS-tvåan Frankrike. Sverige föll med 126–130 efter tre dramatiska förlängningsperioder. En seger mot Frankrike hade varit en enorm bonus för Sverige i jakten på ett historiskt första VM. Men trots det har de blågula spelarna allt i egna händer.",
+          "link": "https://www.dn.se/sport/sverige-nara-superskrall-foll-efter-forlangning/",
+          "date": "2026-11-30T22:18:17.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-33",
       "sources": 2,
       "latest": "2026-11-30T20:12:00.000Z",
       "category": "Lokalt",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.27/0.5/84193376ed7048fcb2052bedfb4067f927fb6b785010126895cccf7ac6250b82",
       "versions": [
         {
-          "id": "svt-skane-499",
+          "id": "svt-skane-515",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Synagogan i Malmö fortsätter som vanligt trots terrorhot",
@@ -504,7 +550,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-17",
+          "id": "aftonbladet-33",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Jakt på terrormilis – planerade dåd i Sverige",
@@ -516,14 +562,14 @@
       ]
     },
     {
-      "id": "k-dn-24",
+      "id": "k-dn-40",
       "sources": 2,
       "latest": "2026-11-30T19:54:19.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bca6d116-7a38-325e-9298-37a7ce29c265?format=auto&w=1000&s=de753dd32076fdcd17a6de389d4ab98fff5e1b28",
       "versions": [
         {
-          "id": "svd-27",
+          "id": "svd-43",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Här hyllas Sirius guldhjältar",
@@ -533,7 +579,7 @@
           "paywall": true
         },
         {
-          "id": "dn-24",
+          "id": "dn-40",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Här hyllas Sirius guldhjältar på Studenternas",
@@ -545,14 +591,14 @@
       ]
     },
     {
-      "id": "k-dn-75",
+      "id": "k-dn-91",
       "sources": 2,
       "latest": "2026-11-30T17:16:08.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/01215744-4f7b-4300-ba9e-ee9f8cb51add.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-76",
+          "id": "ekot-92",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Thand Ringqvist: ”Sorgligt att man inte följer förtroenderådet”",
@@ -562,7 +608,7 @@
           "paywall": false
         },
         {
-          "id": "dn-75",
+          "id": "dn-91",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Thand Ringqvist: Önskar att alla följde beslutet",
@@ -574,14 +620,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-110",
+      "id": "k-aftonbladet-126",
       "sources": 2,
       "latest": "2026-11-30T15:44:39.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/4fca4bd0-35e6-4963-b97c-e971d858b951.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-118",
+          "id": "dn-134",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Magdalena Andersson tänker inte avgå",
@@ -591,7 +637,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-110",
+          "id": "aftonbladet-126",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "SSU-distrikt: Magdalena Andersson måste avgå",
@@ -603,14 +649,14 @@
       ]
     },
     {
-      "id": "k-ekot-139",
+      "id": "k-ekot-155",
       "sources": 2,
       "latest": "2026-11-30T14:26:22.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/8bd5f3a3-7364-4954-a9ea-a73aa73929c4.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-139",
+          "id": "ekot-155",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "V-ledaren: Hade inte kunnat göra något annorlunda",
@@ -620,7 +666,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-138",
+          "id": "svt-inrikes-154",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Andersson (S) om C-beskedet: ”En regering folket inte ville ha”",
@@ -632,14 +678,46 @@
       ]
     },
     {
-      "id": "k-aftonbladet-260",
+      "id": "k-aftonbladet-250",
+      "sources": 2,
+      "latest": "2026-11-30T13:21:47.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/ae74ca36-c2b1-3507-a225-385bc6efd2c9?format=auto&w=1000&s=5d5968b6aacea2e5ce7f7f384b40cf9a2983e51f",
+      "versions": [
+        {
+          "id": "aftonbladet-250",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Sju C-toppar röstade rött till Kristersson",
+          "summary": "Sju centerpartister gick emot partilinjen och röstade rött till M-ledaren Ulf Kristersson som ny…",
+          "link": "https://www.aftonbladet.se/nyheter/a/KLyz2e/tung-c-profil-lamnar-uppdrag-i-protest?utm_medium=rss",
+          "date": "2026-11-30T09:52:34.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "svd-180",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Sju C-toppar röstade rött – bröt partilinjen",
+          "summary": "Flera tunga C-ledamöter bröt mot partilinjen i statsminister­omröstningen.",
+          "link": "https://www.svd.se/a/1vBOze/sju-c-toppar-rostade-rott-till-ulf-kristersson-brot-partilinjen?utm_medium=rss",
+          "date": "2026-11-30T13:21:47.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-276",
       "sources": 2,
       "latest": "2026-11-30T12:12:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/de4fc271-485b-3a6f-aafe-8676a653aa46?format=auto&w=1000&s=18e6d64954a579e43b9224bfa0d1e539409b49ea",
       "versions": [
         {
-          "id": "aftonbladet-260",
+          "id": "aftonbladet-276",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Man kopplad till Nice-attack får livstid i Irak",
@@ -649,7 +727,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-189",
+          "id": "ekot-205",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Sju franska medborgare får livstids fängelse i Irak",
@@ -661,14 +739,14 @@
       ]
     },
     {
-      "id": "k-dn-201",
+      "id": "k-dn-217",
       "sources": 2,
       "latest": "2026-11-30T11:21:02.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/925c178e-7c07-422d-be99-bd1c4bf76846.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-215",
+          "id": "ekot-231",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Pedro Sánchez avgår som partiledare",
@@ -681,7 +759,7 @@
           ]
         },
         {
-          "id": "dn-201",
+          "id": "dn-217",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Pedro Sánchez avgår som partiledare efter valförlusten",
@@ -693,14 +771,14 @@
       ]
     },
     {
-      "id": "k-nsk-257",
+      "id": "k-nsk-273",
       "sources": 2,
       "latest": "2026-11-30T08:42:03.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.32/0.33/396462e191f34f68bc961e00bfeff87134bf239df2205b13c05488985c4b8483",
       "versions": [
         {
-          "id": "svt-sport-385",
+          "id": "svt-sport-401",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Isak Bjerkebo ber om ursäkt efter nidramsan mot Rydström",
@@ -710,7 +788,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-257",
+          "id": "nsk-273",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bjerkebo i fokus – bad om ursäkt till Rydström: ”Skäms”",
@@ -725,14 +803,72 @@
       ]
     },
     {
-      "id": "k-aftonbladet-287",
+      "id": "k-aftonbladet-308",
+      "sources": 2,
+      "latest": "2026-11-30T07:33:51.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/b0a6c96f-1a4f-30b5-8c54-1d4a23d2484c?format=auto&w=1000&s=e391d191868b30e1407b7bef8904f152d8402ad1",
+      "versions": [
+        {
+          "id": "aftonbladet-308",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Andersson efter C-beskedet: Åkessons drömscenario",
+          "summary": "Kängan till C",
+          "link": "https://www.aftonbladet.se/nyheter/a/bknzp3/andersson-efter-c-beskedet-akessons-dromscenario?utm_medium=rss",
+          "date": "2026-11-30T06:34:31.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-292",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Anderssons hårda kritik: ”Åkessons drömscenario”",
+          "summary": "Anderssons skarpa kritik",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=8d7f703c-b6e1-40c1-a710-624dc86e25ec",
+          "date": "2026-11-30T07:33:51.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-299",
+      "sources": 2,
+      "latest": "2026-11-30T07:09:17.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
+      "versions": [
+        {
+          "id": "expressen-407",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Damberg: Andersson kommer sitta kvar",
+          "summary": "Damberg: Kommer sitta kvar",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=6ade0ff3-e7c1-45b3-a63e-8249598b02d1",
+          "date": "2026-11-29T21:03:58.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-299",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Andersson säker på att hon kan sitta kvar",
+          "summary": "Magdalena Andersson (S) anser att hon utan tvekan kan sitta kvar, trots att hon inte ser ut att…",
+          "link": "https://www.aftonbladet.se/nyheter/a/j3Bz6b/andersson-vi-gar-mot-en-turbulent-tid?utm_medium=rss",
+          "date": "2026-11-30T07:09:17.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-303",
       "sources": 2,
       "latest": "2026-11-30T07:00:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/75d17e99-28de-3bfd-8184-d5f9a004412c?format=auto&w=1000&s=e34f176ed10053a87068ef27e85a4e8255e94f52",
       "versions": [
         {
-          "id": "aftonbladet-287",
+          "id": "aftonbladet-303",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Så ska fler olämpliga vapeninnehavare upptäckas",
@@ -742,7 +878,7 @@
           "paywall": false
         },
         {
-          "id": "svd-288",
+          "id": "svd-304",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Så ska fler olämpliga vapenägare upptäckas",
@@ -754,14 +890,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-313",
+      "id": "k-aftonbladet-329",
       "sources": 2,
       "latest": "2026-11-30T05:31:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/3a4e27ae-a03f-3b52-a237-f4625ea11a4d?format=auto&w=1000&s=ced50e24f21122f86eea82a2aa87f504299c3224",
       "versions": [
         {
-          "id": "aftonbladet-313",
+          "id": "aftonbladet-329",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Forskare om internatkulturen: ”Ritualiserat våld”",
@@ -775,7 +911,7 @@
           ]
         },
         {
-          "id": "svd-312",
+          "id": "svd-328",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Forskare om kulturen: ”Ritualiserat våld”",
@@ -787,14 +923,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-358",
+      "id": "k-aftonbladet-374",
       "sources": 2,
       "latest": "2026-11-30T03:16:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/yzR79E.png",
       "versions": [
         {
-          "id": "aftonbladet-358",
+          "id": "aftonbladet-374",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Över 6 000 döda i ebola",
@@ -807,7 +943,7 @@
           ]
         },
         {
-          "id": "ekot-346",
+          "id": "ekot-362",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ebolautbrottet: Över 6000 döda i Kongo-Kinshasa",
@@ -819,14 +955,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-363",
+      "id": "k-aftonbladet-379",
       "sources": 2,
       "latest": "2026-11-29T23:13:07.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/b91fc856-7665-4891-b97e-56ed5e609977.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-424",
+          "id": "dn-440",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Sánchez erkänner sig besegrad i spanska valet",
@@ -836,7 +972,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-363",
+          "id": "aftonbladet-379",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Världsledarna gratulerar Núñez Feijóo",
@@ -851,14 +987,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-473",
+      "id": "k-aftonbladet-489",
       "sources": 2,
       "latest": "2026-11-29T18:56:10.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/efd7769f-8b64-301c-b230-ebd04cd0df79?format=auto&w=1000&s=3b4f29f557eeb630e3785b3d43506949fcdda761",
       "versions": [
         {
-          "id": "aftonbladet-473",
+          "id": "aftonbladet-489",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Glädjen från högern: ”Varmt välkomna tillbaka”",
@@ -868,7 +1004,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-430",
+          "id": "expressen-446",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "C välkomnas tillbaka av tidigare alliansen",
@@ -880,14 +1016,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-511",
+      "id": "k-aftonbladet-527",
       "sources": 2,
       "latest": "2026-11-29T18:26:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/1a906b57-6d7e-3f0e-8a3d-11319b96b443?format=auto&w=1000&s=d1b5f896187a6220119a8adbd84d4561bde4e97e",
       "versions": [
         {
-          "id": "aftonbladet-511",
+          "id": "aftonbladet-527",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Barn bland tiotals döda i flyganfall i Myanmar",
@@ -897,7 +1033,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-434",
+          "id": "ekot-450",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Över 70 döda i Myanmar – flera bara barn",
@@ -909,14 +1045,14 @@
       ]
     },
     {
-      "id": "k-dn-489",
+      "id": "k-dn-505",
       "sources": 2,
       "latest": "2026-11-29T18:06:35.000Z",
       "category": "Sport",
       "image": "https://static.bonniernews.se/ba/dfdb7398-c669-4fc6-a0fc-11bbc14c4508.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-489",
+          "id": "dn-505",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Hammarby spelade bort sig från guldet: ”Inte redo för att vinna”",
@@ -926,7 +1062,7 @@
           "paywall": true
         },
         {
-          "id": "svt-sport-444",
+          "id": "svt-sport-460",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Magnus Eriksson om Hammarbys guldfrossa: ”Påverkar mer än vad man tror”",
@@ -938,14 +1074,14 @@
       ]
     },
     {
-      "id": "k-dn-515",
+      "id": "k-dn-531",
       "sources": 2,
       "latest": "2026-11-29T13:39:16.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a2b33f04-3c2a-3f33-946e-1f6fc585d8db?format=auto&w=1000&s=c0df7c4c304382f24bbd1a7255ba97b9d833f30d",
       "versions": [
         {
-          "id": "svd-565",
+          "id": "svd-581",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Hur laddar du upp inför fotbollsrysaren?",
@@ -955,7 +1091,7 @@
           "paywall": true
         },
         {
-          "id": "dn-515",
+          "id": "dn-531",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Följ den allsvenska guldstriden direkt",
@@ -967,14 +1103,14 @@
       ]
     },
     {
-      "id": "k-dn-544",
+      "id": "k-dn-560",
       "sources": 2,
       "latest": "2026-11-29T12:54:21.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/cdb8d60f-2355-4e61-a9c4-f94db6201a19.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-544",
+          "id": "dn-560",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Inför höjda skatten – ”högt tryck vid pump”",
@@ -987,7 +1123,7 @@
           ]
         },
         {
-          "id": "expressen-526",
+          "id": "expressen-542",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Många tankar bilen – inför höjda skatten",
@@ -995,39 +1131,6 @@
           "link": "https://www.expressen.se/ekonomi/privatekonomi/manga-tankar-bilen-infor-hojda-skatten/",
           "date": "2026-11-29T12:54:21.000Z",
           "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-588",
-      "sources": 2,
-      "latest": "2026-11-29T08:50:39.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/1a113839-5ed2-3804-bd50-6673f9ae8c1e?format=auto&w=1000&s=b3440d6a9b1314c130f98fee68d95ba851dd9d42",
-      "versions": [
-        {
-          "id": "aftonbladet-588",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Röstar på spanska ytterhögern: ”Ordning och reda”",
-          "summary": "Glåporden skallade mot premiärminister Pedro Sánchez när han lade sin röst i Spaniens nyval.",
-          "link": "https://www.aftonbladet.se/nyheter/a/R199b5/glapord-mot-sanchez-nar-spanien-rostar?utm_medium=rss",
-          "date": "2026-11-29T08:50:39.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "svd-589",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Glåpord mot Sánchez när Spanien röstar",
-          "summary": "”Hijo de puta”. Glåporden skallade mot premiärminister Pedro Sánchez när han i morse lade sin röst i…",
-          "link": "https://www.svd.se/a/6Pzzwo/glapord-mot-sanchez-nar-spanien-rostar?utm_medium=rss",
-          "date": "2026-11-29T08:50:39.000Z",
-          "paywall": true
         }
       ]
     }
