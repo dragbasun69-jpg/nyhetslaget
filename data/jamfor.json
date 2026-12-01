@@ -1,15 +1,116 @@
 {
-  "updated": "2026-12-01T09:52:23.285Z",
+  "updated": "2026-12-01T12:25:06.489Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-322",
+      "id": "k-dn-6",
+      "sources": 4,
+      "latest": "2026-12-01T12:10:09.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/9a210f00-08f7-35b4-91b4-b1c7575bd9ea?format=auto&w=1000&s=ef205c7ba6e655126da79404abc49453dcd394f2",
+      "versions": [
+        {
+          "id": "svd-13",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Bragdguld till Almgren: ”Gåshud och darrar”",
+          "summary": "Andreas Almgren tilldelas Svenska Dagbladets bragdguld 2026 ”för en unik trestegsraket av guld och…",
+          "link": "https://www.svd.se/a/pMAB3V/bragdguldet-2026-till-andreas-almgren?utm_medium=rss",
+          "date": "2026-12-01T12:02:37.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svt-sport-12",
+          "source": "SVT Sport",
+          "color": "#1a1a1a",
+          "title": "Andreas Almgren tilldelas Bragdguldet efter trippla bragder: ”Darrar och får gåshud”",
+          "summary": "Andreas Almgren tilldelas Svenska Dagbladets Bragdguld efter trippla bragder under en fantastisk höst. – Det här är stort, jag har stått här med ganska bra puls, säger 31-åringen direkt efter beskedet.",
+          "link": "https://www.svt.se/sport/friidrott/andreas-almgren-tilldelas-bragdguldet-efter-trippla-bragder",
+          "date": "2026-12-01T12:02:42.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-6",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Bragdguldet 2026 till löparesset Andreas Almgren",
+          "summary": "Friidrottaren och löparstjärnan Andreas Almgren tilldelas Bragdguldet 2026. Almgren har haft ett fantastiskt framgångsrikt år där maratonsegern i New York i början av november blev kronan på verket.",
+          "link": "https://www.dn.se/sport/bragdguldet-2026-till-loparesset-andreas-almgren/",
+          "date": "2026-12-01T12:09:14.000Z",
+          "paywall": true
+        },
+        {
+          "id": "nsk-4",
+          "source": "Norra Skåne",
+          "color": "#6a4c93",
+          "title": "Bragdguldet till Almgren: ”Gåshud och darrar”",
+          "summary": "Löparstjärnan Andreas Almgren tilldelas Svenska Dagbladets Bragdguld 2026. – Jag står här med gåshud och darrar, det här är stort, säger Almgren.",
+          "link": "https://www.nsk.se/sport/andreas-almgren-tilldelas-bragdguldet/",
+          "date": "2026-12-01T12:10:09.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "Kristianstadsbladet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-100",
+      "sources": 4,
+      "latest": "2026-12-01T08:07:00.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/images/ad/f2/adf25478e299420c948835481e2f58bb/16x9/original.png",
+      "versions": [
+        {
+          "id": "expressen-101",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Vilma Andersson åtalas efter mordet i Rönninge",
+          "summary": "Vilma Andersson, 27, åtalas nu för Rönningemordet för snart ett år sedan. Enligt åtalet mördades den 25-åriga kvinnan genom strypning och våld. Förutom mord åtalas han även för människorov, grovt gravfridsbrott och grovt barnpornografibrott.",
+          "link": "https://www.expressen.se/nyheter/sverige/atalas-for--mordet-i--ronninge/",
+          "date": "2026-12-01T07:37:44.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-100",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Vilma Andersson åtalas för mordet i Rönninge",
+          "summary": "Polisen misstänker ✓ Åtalas för mord",
+          "link": "https://www.aftonbladet.se/nyheter/a/yzR59K/vilma-andersson-atalas?utm_medium=rss",
+          "date": "2026-12-01T07:38:39.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-98",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Vilma Andersson åtalas för Rönningemordet",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80536&utm_medium=rss",
+          "date": "2026-12-01T07:41:40.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-87",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "27-åring åtalad misstänkt för mordet i Rönninge",
+          "summary": "I dag väcks åtal mot 27-åriga Vilma Andersson efter mordet i Rönninge under julhelgen förra året. Åtalet gäller bland annat mord och grovt gravfridsbrott. Vilma Andersson är juridiskt registrerad som man men har tagit ett kvinnligt förnamn.",
+          "link": "https://www.sverigesradio.se/artikel/9353463",
+          "date": "2026-12-01T08:07:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-386",
       "sources": 4,
       "latest": "2026-11-30T12:54:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-324",
+          "id": "expressen-388",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Delvis nedlagd förundersökning om valfusk i Borlänge",
@@ -19,7 +120,7 @@
           "paywall": false
         },
         {
-          "id": "svd-323",
+          "id": "svd-387",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Delar av utredning om valfusk i Borlänge läggs ned",
@@ -29,7 +130,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-322",
+          "id": "aftonbladet-386",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Delar av valfuskutredning läggs ned",
@@ -39,7 +140,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-320",
+          "id": "ekot-384",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Delar av utredningen om valfusk i Borlänge läggs ner",
@@ -51,96 +152,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-34",
-      "sources": 3,
-      "latest": "2026-12-01T08:07:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/c932ea52-3ac7-39e6-a4a4-86d68c1821c3?format=auto&w=1000&s=151789a4550068353868cd07a5745c0e7415cf82",
-      "versions": [
-        {
-          "id": "aftonbladet-34",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "27-åring åtalas för mordet i Rönninge",
-          "summary": "Kvinnan försvann när hon var på väg hem efter en utekväll under julhelgen förra året.",
-          "link": "https://www.aftonbladet.se/nyheter/a/9BOpxM/27-arig-man-atalas-for-mordet-i-ronninge?utm_medium=rss",
-          "date": "2026-12-01T07:45:11.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "dn-33",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "27-åring åtalas för styckmordet i Rönninge",
-          "summary": "En 27-åring åtalas för att ha kidnappat, mördat och styckat en ung kvinna som försvann nära pendeltågsstationen i Rönninge under mellandagarna 2025.",
-          "link": "https://www.dn.se/sverige/27-aring-atalas-for-styckmordet-i-ronninge/",
-          "date": "2026-12-01T07:45:54.000Z",
-          "paywall": true
-        },
-        {
-          "id": "ekot-24",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "27-åring åtalad misstänkt för mordet i Rönninge",
-          "summary": "En 27-åring har åtalats misstänkt för att ha mördat och styckat en 25-årig kvinna i Rönninge söder om Stockholm förra året. 27-åringen misstänks ha fört bort kvinnan när hon var på väg hem under julhelgen. Den misstänkte erkänner grovt gravfridsbrott, men nekar till övriga anklagelser.",
-          "link": "https://www.sverigesradio.se/artikel/9353463",
-          "date": "2026-12-01T08:07:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-36",
-      "sources": 3,
-      "latest": "2026-12-01T08:00:03.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/images/ad/f2/adf25478e299420c948835481e2f58bb/16x9/original.png",
-      "versions": [
-        {
-          "id": "expressen-37",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Vilma Andersson åtalas efter mordet i Rönninge",
-          "summary": "Vilma Andersson, 27, åtalas nu för Rönningemordet för snart ett år sedan. Enligt åtalet mördades den 25-åriga kvinnan genom strypning och våld. Förutom mord åtalas han även för människorov, grovt gravfridsbrott och grovt barnpornografibrott.",
-          "link": "https://www.expressen.se/nyheter/sverige/atalas-for--mordet-i--ronninge/",
-          "date": "2026-12-01T07:37:44.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-36",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Vilma Andersson åtalas för mordet i Rönninge",
-          "summary": "Polisen misstänker ✓ Åtalas för mord",
-          "link": "https://www.aftonbladet.se/nyheter/a/yzR59K/vilma-andersson-atalas?utm_medium=rss",
-          "date": "2026-12-01T07:38:39.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-29",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Vilma Andersson åtalas för Rönningemordet",
-          "summary": "Den 25-åriga kvinna som mördades i Rönninge förra julen slogs medvetslös och ströps till…",
-          "link": "https://www.svd.se/a/ARlrJM/vilma-andersson-atalas-for-ronningemordet-2025?utm_medium=rss",
-          "date": "2026-12-01T08:00:03.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-125",
+      "id": "k-aftonbladet-189",
       "sources": 3,
       "latest": "2026-12-01T02:12:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/536EX1.png",
       "versions": [
         {
-          "id": "aftonbladet-125",
+          "id": "aftonbladet-189",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Sex döda i amerikansk båtattack",
@@ -153,7 +172,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-124",
+          "id": "svt-utrikes-188",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Sex döda i båtattack i Karibien",
@@ -163,7 +182,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-119",
+          "id": "ekot-183",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Sex dödade i amerikansk båtattack i Karibien",
@@ -175,14 +194,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-126",
+      "id": "k-aftonbladet-190",
       "sources": 3,
       "latest": "2026-12-01T01:38:00.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.26/0.58/6874fc92385293721cc2c9603640e5d57824250f818bd28daa22161ef3d8a383",
       "versions": [
         {
-          "id": "svt-utrikes-136",
+          "id": "svt-utrikes-200",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "USA stoppar avrättning av Fort Hood-skytten tillfälligt",
@@ -192,7 +211,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-126",
+          "id": "aftonbladet-190",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Uppmärksammad avrättning tillfälligt stoppad",
@@ -205,7 +224,7 @@
           ]
         },
         {
-          "id": "ekot-122",
+          "id": "ekot-186",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Avrättningen som skulle direktsändas skjuts upp",
@@ -217,53 +236,14 @@
       ]
     },
     {
-      "id": "k-dn-220",
-      "sources": 3,
-      "latest": "2026-11-30T17:16:08.000Z",
-      "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.57/0.38/b2dfe9ef6c9136e9adc6e853c9a56bafcde4a214a7843887933407ebab16bf5a",
-      "versions": [
-        {
-          "id": "svt-inrikes-596",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Centerpartiet säger ja till Ulf Kristersson (M)",
-          "summary": "Centerpartiets förtroenderåd har röstat ja till att ingå i en borgerlig regering med Ulf Kristersson (M) som statsminister. – Det är ett beslut som gör att Sverige äntligen kan få en regering, säger Elisabeth Thand Ringqvist (C) vid en pressträff.",
-          "link": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m",
-          "date": "2026-11-29T17:49:56.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-221",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Thand Ringqvist: ”Sorgligt att man inte följer förtroenderådet”",
-          "summary": "Under måndagens statsministeromröstning röstade sju av Centerpartiets riksdagsledamöter emot vad förtroenderådet kom överens om under söndagen. Centerledaren Elisabeth Thand Ringqvist säger att det är ”sorgligt att man inte följer förtroenderådet”, men även att hon ”får acceptera det idag”.",
-          "link": "https://www.sverigesradio.se/artikel/9353221",
-          "date": "2026-11-30T17:12:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-220",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Thand Ringqvist: Önskar att alla följde beslutet",
-          "summary": "Sju centerpartister röstade emot partilinjen i statsministeromröstningen. Två lade ned sina röster. C-ledaren Elisabeth Thand Ringqvist accepterar det – i dag. – I fortsättningen har man sagt att man kommer följa partilinjen, säger hon till Sveriges Radio.",
-          "link": "https://www.dn.se/sverige/thand-ringqvist-onskar-att-alla-foljde-beslutet/",
-          "date": "2026-11-30T17:16:08.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-292",
+      "id": "k-aftonbladet-356",
       "sources": 3,
       "latest": "2026-11-30T16:07:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c86e821f-298e-30dc-b4e9-9e71dbcfda99?format=auto&w=1000&s=7bd88b4bd4fe1cb9653c91110a1a67dc7df2d514",
       "versions": [
         {
-          "id": "aftonbladet-292",
+          "id": "aftonbladet-356",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Frankrikes expresident döms till fem års fängelse",
@@ -276,7 +256,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-260",
+          "id": "svt-utrikes-324",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Domen står fast: Fem års fängelse för Frankrikes expresident",
@@ -286,7 +266,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-239",
+          "id": "ekot-303",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ex-president Sarkozy döms till fem års fängelse",
@@ -298,14 +278,14 @@
       ]
     },
     {
-      "id": "k-ekot-350",
+      "id": "k-ekot-414",
       "sources": 3,
       "latest": "2026-11-30T14:57:12.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80488",
       "versions": [
         {
-          "id": "svd-367",
+          "id": "svd-431",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Fem anhålls efter misstänkt hotellmord",
@@ -315,7 +295,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-350",
+          "id": "ekot-414",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nya uppgifter om kvinnan som hittades död på hotell",
@@ -325,7 +305,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-272",
+          "id": "expressen-336",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Fyra män och en kvinna anhållna efter hotellmordet",
@@ -337,384 +317,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-385",
+      "id": "k-aftonbladet-443",
       "sources": 3,
-      "latest": "2026-11-30T10:15:42.000Z",
-      "category": "Sverige",
-      "image": "https://image-api.sr.se/v1/static/AA/83/720a4ee2-5b85-49fe-b060-2c6af462ed96.jpg?w=1200&h=675&q=75",
-      "versions": [
-        {
-          "id": "ekot-485",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Rodrigo Duterte inför rätta för brott mot mänskligheten",
-          "summary": "Idag inleds rättegången mot Filippinernas tidigare president Rodrigo Duterte vid Internationella brottmålsdomstolen, ICC. Duterte anklagas för brott mot mänskligheten i samband med hans administrations så kallade krig mot droger, som ledde till tusentals dödsoffer.",
-          "link": "https://www.sverigesradio.se/artikel/9352530",
-          "date": "2026-11-30T04:18:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-385",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Duterte inför rätta för brott mot mänskligheten",
-          "summary": "Nu inleds rättegången mot Filippinernas tidigare president Rodrigo Duterte vid Internationella…",
-          "link": "https://www.aftonbladet.se/nyheter/a/Vxq9kr/duterte-infor-ratta-for-brott-mot-manskligheten?utm_medium=rss",
-          "date": "2026-11-30T09:31:40.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SVT Utrikes"
-          ]
-        },
-        {
-          "id": "dn-372",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Expresident i rätten – anklagas för tusentals människors död",
-          "summary": "PEKING. Rättegången mot Filippinernas tidigare president Rodrigo Duterte vid Internationella brottsmålsdomstolen (ICC) har inletts. Han står anklagad för brott mot mänskligheten som ytterst ansvarig för att tusentals invånare dödades mellan 2011 och 2019 i hans ”krig mot droger”.",
-          "link": "https://www.dn.se/varlden/expresident-i-ratten-anklagas-for-tusentals-manniskors-dod/",
-          "date": "2026-11-30T10:15:42.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-377",
-      "sources": 3,
-      "latest": "2026-11-30T10:02:23.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
-      "versions": [
-        {
-          "id": "expressen-462",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "SMHI varnar för ishalka",
-          "summary": "Risk för plötslig ishalka i norr",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=49bef949-9856-453b-b9b0-ce96bd94aecd",
-          "date": "2026-11-30T05:29:12.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-inrikes-390",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Gula varningar för ishalka: ”Svårbedömt”",
-          "summary": "SMHI har utfärdat gula varningar för plötslig ishalka i flera delar av landet inför natten mot tisdag.",
-          "link": "https://www.svt.se/nyheter/inrikes/gula-varningar-for-ishalka-svarbedomt",
-          "date": "2026-11-30T09:12:55.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-377",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "SMHI varnar för plötslig ishalka",
-          "summary": "Det är risk för halka på många vägar runtom i landet. Gula varningar för plötslig ishalka har…",
-          "link": "https://www.aftonbladet.se/nyheter/a/dJln8q/smhi-varnar-for-plotslig-ishalka?utm_medium=rss",
-          "date": "2026-11-30T10:02:23.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-559",
-      "sources": 3,
-      "latest": "2026-11-30T00:57:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/82c85722-14aa-3c81-8ac1-f54bfc939b9c?format=auto&w=1000&s=8958773b1067f80d48904c0d66e0f4bcdb963161",
-      "versions": [
-        {
-          "id": "aftonbladet-559",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Maktskifte i Spanien – högern tar över",
-          "summary": "Det blir regeringsskifte i Spanien. Premiärminister Pedro Sánchez har erkänt sig besegrad och nu får…",
-          "link": "https://www.aftonbladet.se/nyheter/a/4E1zdq/hogern-mot-seger-i-spanien?utm_medium=rss",
-          "date": "2026-11-29T19:18:11.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD",
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "expressen-557",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Regeringsskifte i Spanien",
-          "summary": "Det blir regeringsskifte i Spanien. Premiärminister Pedro Sánchez har erkänt sig besegrad och nu får högerledaren Alberto Núñez Feijóo ta över. Men landets nye ledare tvingas ta stöd av ytterhögerpartiet Vox. – I dag har Spanien röstat. Och vi har vunnit, säger Núñez Feijóo i sitt valtal.",
-          "link": "https://www.expressen.se/nyheter/varlden/hogern-mot-seger-i-spanien/",
-          "date": "2026-11-29T19:23:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-500",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Historisk högerseger i Spaniens parlamentsval",
-          "summary": "Det blir ett regeringsskifte i Spanien och högerledaren Alberto Núñez Feijóo från Partido Popular tar över som premiärminister, efter att socialdemokraten Pedro Sánchez suttit åtta år vid makten. \"I dag har Spanien talat med tydlig röst”, sa högerledaren i segertalet.",
-          "link": "https://www.sverigesradio.se/artikel/9352518",
-          "date": "2026-11-30T00:57:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-541",
-      "sources": 3,
-      "latest": "2026-11-29T23:58:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/fe8c4bd0-5a16-3cf2-8978-a7f2a4ef0c9e?format=auto&w=1000&s=a9b7bbf3e4a1dc6f72d9cce849ee2956026643e9",
-      "versions": [
-        {
-          "id": "aftonbladet-541",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "C-toppen: Röstar nej till Kristersson",
-          "summary": "Centertoppen Martin Ådahl säger att han kommer att trotsa partilinjen och rösta rött för M-ledaren…",
-          "link": "https://www.aftonbladet.se/nyheter/a/Lon15J/adahl-c-kommer-rosta-rott?utm_medium=rss",
-          "date": "2026-11-29T20:30:01.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "expressen-539",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Martin Ådahl går emot partiet – ska rösta rött",
-          "summary": "C-toppen Martin Ådahl kommer att rösta nej till Ulf Kristersson. Det uppger han i SVT:s Agenda . – Jag har inte ställt upp på det här upplägget. Jag tror inte att det är rätt, säger han.",
-          "link": "https://www.expressen.se/nyheter/politik/martin-adahl-gar-emot-partiet-ska-rosta-rott/",
-          "date": "2026-11-29T20:49:25.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-501",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Martin Ådahl (C) tänker rösta rött till Kristersson (M)",
-          "summary": "Under söndagen beslutade Centerpartiets förtroenderåd att partiet ska rösta ja till Ulf Kristersson under måndagens statsministeromröstning. Centerpartiets ekonomisk-politiska talesperson Martin Ådahl tänker dock rösta nej till Ulf Kristersson under måndagen.",
-          "link": "https://www.sverigesradio.se/artikel/9352512",
-          "date": "2026-11-29T23:58:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-expressen-56",
-      "sources": 2,
-      "latest": "2026-12-01T06:43:47.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/bac192a3-438c-3946-b64e-f5ef6c2bc191?format=auto&w=1000&s=874f4650cca13dea048b5c5242c399db3a59df30",
-      "versions": [
-        {
-          "id": "svd-365",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Färgsprakande och mysig SVT-kalender",
-          "summary": "Hampus Nessvolds och Mikael Syréns ”Den ofrivillige tomten” hade behövt lite mer spänning – och en…",
-          "link": "https://www.svd.se/a/8PmbRG/fargsprakande-och-mysig-svt-kalender?utm_medium=rss",
-          "date": "2026-11-30T10:31:19.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-56",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Vad tycker du om årets julkalender i SVT?",
-          "summary": "1 december är här och SVT har sänt sitt första avsnitt av ”Den ofrivilliga tomten”. Vad tycker du om årets kalender? Funkar Hampus Nessvold som tomte? Är det din tradition att titta morgon eller kväll? Dela med dig!",
-          "link": "https://www.expressen.se/noje/tv-och-streaming/vad-tycker-du-om-arets-julkalender-i-svt/",
-          "date": "2026-12-01T06:43:47.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-57",
-      "sources": 2,
-      "latest": "2026-12-01T06:43:22.000Z",
-      "category": "Världen",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/7a6d711512d52a6f4b16fe2659945f3f8879374fcabe222f63a54cdfef45d168",
-      "versions": [
-        {
-          "id": "svt-utrikes-493",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Kim Jong-Un ska besöka Kina",
-          "summary": "Nordkoreas diktator Kim Jong-Un ska ”snart” göra ett statsbesök till Kina, uppger statskontrollerade medier i båda länderna.",
-          "link": "https://www.svt.se/nyheter/utrikes/kim-jong-un-ska-besoka-kina",
-          "date": "2026-11-30T03:15:26.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-57",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Kim Jong-Un har anlänt till Peking",
-          "summary": "Nordkoreas diktator Kim Jong-Un har anlänt till Peking, skriver Kinas statliga nyhetsbyrå Nya Kina…",
-          "link": "https://www.aftonbladet.se/nyheter/a/3B9pBv/kim-jong-un-har-anlant-till-peking?utm_medium=rss",
-          "date": "2026-12-01T06:43:22.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-expressen-88",
-      "sources": 2,
-      "latest": "2026-12-01T05:08:43.000Z",
-      "category": "Lokalt",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/c67c0fa7126b7838ac90c25f7e1798ce56d52a6b5d852b63e51d7343d0c73025",
-      "versions": [
-        {
-          "id": "svt-skane-121",
-          "source": "SVT Skåne",
-          "color": "#2a9d8f",
-          "title": "Misstänkt mordförsök i Staffanstorp – man skadad",
-          "summary": "En man har förts till sjukhus med stick- eller skärskador efter ett misstänkt mordförsök i Staffanstorp under natten mot tisdag.",
-          "link": "https://www.svt.se/nyheter/lokalt/skane/knivattack-i-staffanstorp-en-till-sjukhus",
-          "date": "2026-12-01T01:59:55.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-88",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Mordförsök i Staffanstorp",
-          "summary": "Ung man skadad",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=14daeb8a-ac0f-44c6-b1b8-c4672c6fcb72",
-          "date": "2026-12-01T05:08:43.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-141",
-      "sources": 2,
-      "latest": "2026-11-30T22:18:17.000Z",
-      "category": "Sport",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.35/0.55/eae1d060b0fb01130bfb5b40f26207328276a79c5bec1e7262525baa75ed86ed",
-      "versions": [
-        {
-          "id": "svt-sport-143",
-          "source": "SVT Sport",
-          "color": "#1a1a1a",
-          "title": "Sverige nära skräll – föll efter trippla förlängningar mot Frankrike",
-          "summary": "Sverige fortsätter att storspela i VM-kvalet. Borta mot OS-tvåan Frankrike tog man matchen till trippla(!) förlängningar. Sverige förlorade till sist superrysaren med 130–126.",
-          "link": "https://www.svt.se/sport/basket/sverige-nara-skrall-foll-efter-trippla-forlangningar-mot-frankrike",
-          "date": "2026-11-30T22:12:34.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-141",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Sverige nära superskräll – föll efter förlängning",
-          "summary": "De blågula basketherrarna var ytterst nära en superskräll borta mot OS-tvåan Frankrike. Sverige föll med 126–130 efter tre dramatiska förlängningsperioder. En seger mot Frankrike hade varit en enorm bonus för Sverige i jakten på ett historiskt första VM. Men trots det har de blågula spelarna allt i egna händer.",
-          "link": "https://www.dn.se/sport/sverige-nara-superskrall-foll-efter-forlangning/",
-          "date": "2026-11-30T22:18:17.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-dn-169",
-      "sources": 2,
-      "latest": "2026-11-30T19:54:19.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/bca6d116-7a38-325e-9298-37a7ce29c265?format=auto&w=1000&s=de753dd32076fdcd17a6de389d4ab98fff5e1b28",
-      "versions": [
-        {
-          "id": "svd-172",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Här hyllas Sirius guldhjältar",
-          "summary": "Runt 20 000 supportrar väntade hemma på Studenternas. Nu har SM-guldhjältarna i Sirius kommit hem…",
-          "link": "https://www.svd.se/a/1vBMWl/sirius-hyllas-pa-studenternas-efter-guldet-i-allsvenskan-2026?utm_medium=rss",
-          "date": "2026-11-30T19:52:55.000Z",
-          "paywall": true
-        },
-        {
-          "id": "dn-169",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Här hyllas Sirius guldhjältar på Studenternas",
-          "summary": "Runt 20 000 supportrar väntade hemma på Studenternas. Nu har SM-guldhjältarna i Sirius kommit hem till Uppsala.",
-          "link": "https://www.dn.se/sport/har-hyllas-sirius-guldhjaltar-pa-studenternas/",
-          "date": "2026-11-30T19:54:19.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-255",
-      "sources": 2,
-      "latest": "2026-11-30T15:44:39.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/4fca4bd0-35e6-4963-b97c-e971d858b951.jpeg?io=1&width=1000",
-      "versions": [
-        {
-          "id": "dn-263",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Magdalena Andersson tänker inte avgå",
-          "summary": "Socialdemokraternas ungdomsförbundsdistrikt i Kronoberg kräver att Magdalena Andersson och hela partistyrelsen avgår. Men S-ledaren anser att hon kan sitta kvar som partiledare, trots att hon misslyckats med att bli statsminister. – Ja, det kan jag, säger Andersson efter måndagens votering i riksdagen.",
-          "link": "https://www.dn.se/sverige/magdalena-andersson-tanker-inte-avga/",
-          "date": "2026-11-30T15:16:02.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-255",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "SSU-distrikt: Magdalena Andersson måste avgå",
-          "summary": "Partiledaren Magdalena Andersson och hela partistyrelsen måste avgå. Det kräver ungdomsförbundets…",
-          "link": "https://www.aftonbladet.se/nyheter/a/JnJQkR/ssu-distrikt-magdalena-andersson-maste-avga?utm_medium=rss",
-          "date": "2026-11-30T15:44:39.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-284",
-      "sources": 2,
-      "latest": "2026-11-30T14:26:22.000Z",
-      "category": "Sverige",
-      "image": "https://image-api.sr.se/v1/static/AA/83/8bd5f3a3-7364-4954-a9ea-a73aa73929c4.jpg?w=1200&h=675&q=75",
-      "versions": [
-        {
-          "id": "ekot-284",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "V-ledaren: Hade inte kunnat göra något annorlunda",
-          "summary": "Moderatledaren Ulf Kristersson har röstats fram som Sveriges statsminister av riksdagen. Vänsterpartiets ledare Nooshi Dadgostar säger att partiet inte hade kunnat göra något annorlunda för att lyckas bilda en rödgrön regering. ”Nej, det var svårt därför att Centerpartiets partiledning ville inte”, säger Dadgostar.",
-          "link": "https://www.sverigesradio.se/artikel/9352963",
-          "date": "2026-11-30T14:25:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-inrikes-283",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Andersson (S) om C-beskedet: ”En regering folket inte ville ha”",
-          "summary": "Ulf Kristersson (M) har röstats igenom som statsminister. De rödgröna kritiserar Centerpartiets sidbyte – som möjliggör den nya ”Samarbetsregeringen”. – Vi har gjort allt vi har kunnat, det var Centerpartiet som lämnade, inte vi, säger partiledare Nooshi Dadgostar (V).",
-          "link": "https://www.svt.se/nyheter/inrikes/andersson-s-om-c-beskedet-en-regering-folket-inte-ville-ha",
-          "date": "2026-11-30T14:26:22.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-379",
-      "sources": 2,
-      "latest": "2026-11-30T13:21:47.000Z",
+      "latest": "2026-11-30T14:23:48.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/ae74ca36-c2b1-3507-a225-385bc6efd2c9?format=auto&w=1000&s=5d5968b6aacea2e5ce7f7f384b40cf9a2983e51f",
       "versions": [
         {
-          "id": "aftonbladet-379",
+          "id": "aftonbladet-443",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Sju C-toppar röstade rött till Kristersson",
@@ -727,7 +337,7 @@
           ]
         },
         {
-          "id": "svd-309",
+          "id": "svd-373",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Sju C-toppar röstade rött – bröt partilinjen",
@@ -735,18 +345,460 @@
           "link": "https://www.svd.se/a/1vBOze/sju-c-toppar-rostade-rott-till-ulf-kristersson-brot-partilinjen?utm_medium=rss",
           "date": "2026-11-30T13:21:47.000Z",
           "paywall": true
+        },
+        {
+          "id": "expressen-349",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Centerpartisterna som trotsade Thand Ringkvist",
+          "summary": "Centerpartiet kom överens om att rösta grönt till Ulf Kristersson. Men nio av topparna valde att avvika från partilinjen. – Det är det som vi har lovat våra väljare, säger Anna Lasses, som röstade rött.",
+          "link": "https://www.expressen.se/nyheter/politik/centerpartisterna-som-trotsade-thand-ringkvist/",
+          "date": "2026-11-30T14:23:48.000Z",
+          "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-405",
+      "id": "k-aftonbladet-449",
+      "sources": 3,
+      "latest": "2026-11-30T10:15:42.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/720a4ee2-5b85-49fe-b060-2c6af462ed96.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-549",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Rodrigo Duterte inför rätta för brott mot mänskligheten",
+          "summary": "Idag inleds rättegången mot Filippinernas tidigare president Rodrigo Duterte vid Internationella brottmålsdomstolen, ICC. Duterte anklagas för brott mot mänskligheten i samband med hans administrations så kallade krig mot droger, som ledde till tusentals dödsoffer.",
+          "link": "https://www.sverigesradio.se/artikel/9352530",
+          "date": "2026-11-30T04:18:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-449",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Duterte inför rätta för brott mot mänskligheten",
+          "summary": "Nu inleds rättegången mot Filippinernas tidigare president Rodrigo Duterte vid Internationella…",
+          "link": "https://www.aftonbladet.se/nyheter/a/Vxq9kr/duterte-infor-ratta-for-brott-mot-manskligheten?utm_medium=rss",
+          "date": "2026-11-30T09:31:40.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SVT Utrikes"
+          ]
+        },
+        {
+          "id": "dn-436",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Expresident i rätten – anklagas för tusentals människors död",
+          "summary": "PEKING. Rättegången mot Filippinernas tidigare president Rodrigo Duterte vid Internationella brottsmålsdomstolen (ICC) har inletts. Han står anklagad för brott mot mänskligheten som ytterst ansvarig för att tusentals invånare dödades mellan 2011 och 2019 i hans ”krig mot droger”.",
+          "link": "https://www.dn.se/varlden/expresident-i-ratten-anklagas-for-tusentals-manniskors-dod/",
+          "date": "2026-11-30T10:15:42.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-441",
+      "sources": 3,
+      "latest": "2026-11-30T10:02:23.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
+      "versions": [
+        {
+          "id": "expressen-526",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "SMHI varnar för ishalka",
+          "summary": "Risk för plötslig ishalka i norr",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=49bef949-9856-453b-b9b0-ce96bd94aecd",
+          "date": "2026-11-30T05:29:12.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-inrikes-454",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Gula varningar för ishalka: ”Svårbedömt”",
+          "summary": "SMHI har utfärdat gula varningar för plötslig ishalka i flera delar av landet inför natten mot tisdag.",
+          "link": "https://www.svt.se/nyheter/inrikes/gula-varningar-for-ishalka-svarbedomt",
+          "date": "2026-11-30T09:12:55.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-441",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "SMHI varnar för plötslig ishalka",
+          "summary": "Det är risk för halka på många vägar runtom i landet. Gula varningar för plötslig ishalka har…",
+          "link": "https://www.aftonbladet.se/nyheter/a/dJln8q/smhi-varnar-for-plotslig-ishalka?utm_medium=rss",
+          "date": "2026-11-30T10:02:23.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-33",
+      "sources": 2,
+      "latest": "2026-12-01T11:51:06.000Z",
+      "category": "Lokalt",
+      "image": "https://static.bonniernews.se/ba/ba427501-d1b4-482e-b38b-e0f09be0d10a.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-33",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "E-Type tävlar i Melodifestivalen – här är alla artister",
+          "summary": "Nu har de 30 bidrag som tävlar i Melodifestivalen 2027 presenterats. Bland artisterna finns eurodancestjärnan E-Type, legendaren Arja Saijonmaa, komikern Per Andersson och återförenade poptrion EMD.",
+          "link": "https://www.dn.se/kultur/e-type-tavlar-i-melodifestivalen-har-ar-alla-artister/",
+          "date": "2026-12-01T11:02:53.000Z",
+          "paywall": true
+        },
+        {
+          "id": "nsk-19",
+          "source": "Norra Skåne",
+          "color": "#6a4c93",
+          "title": "Bekräftat: Här är artisterna i Melodifestivalen",
+          "summary": "Per Andersson tar humorn in i Melodifestivalen, Arja Saijonmaa, EMD och E-Type är tillbaka. Nu har bidragen i Melodifestivalen presenterats.",
+          "link": "https://www.nsk.se/noje/bekraftat-har-ar-artisterna-i-melodifestivalen/",
+          "date": "2026-12-01T11:51:06.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "Kristianstadsbladet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-49",
+      "sources": 2,
+      "latest": "2026-12-01T11:49:19.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/31000e9e-2273-3bf2-b0d1-60fa08bc4a20?format=auto&w=1000&s=29d743a84c857651ed70a03dffd5053c669d2275",
+      "versions": [
+        {
+          "id": "aftonbladet-49",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Zelenskyj efter ryska attackerna: \"Kommer att svara\"",
+          "summary": "Explosioner hördes i Ukrainas huvudstad Kiev under tisdagsförmiddagen. Flera personer har dödats.",
+          "link": "https://www.aftonbladet.se/nyheter/a/JnJrQb/ukraina-tva-doda-i-kiev-efter-ryska-attacker?utm_medium=rss",
+          "date": "2026-12-01T10:18:47.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-20",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Explosioner från rysk robotattack skakar Ukraina",
+          "summary": "Ukrainas huvudstad Kiev skakas av explosioner efter ryska attacker – och flera personer rapporteras ha dött, rapporterar Kyiv Post . Under morgonen varnade Ukrainas försvarsmakt på Telegram för en storskalig attack med robotar och attackdrönare.",
+          "link": "https://www.expressen.se/nyheter/varlden/explosioner-fran--rysk-robotattack-skakar-ukraina/",
+          "date": "2026-12-01T11:49:19.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-283",
+      "sources": 2,
+      "latest": "2026-12-01T09:58:35.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/8c3e853c-0f08-35c4-b1fc-a6a639fb90c7?format=auto&w=1000&s=b7b615b06b4638d7f2e4f4d034efaa82d2c53b39",
+      "versions": [
+        {
+          "id": "aftonbladet-283",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Ringde sista telefonsamtalet över gamla nätet",
+          "summary": "Nu stängs det gamla telefonnätet via koppartråd ned. Sist att ringa ett samtal blev Pernilla…",
+          "link": "https://www.aftonbladet.se/nyheter/a/KLyMpG/ringde-sista-telefonsamtalet-over-gamla-natet?utm_medium=rss",
+          "date": "2026-11-30T17:21:51.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-62",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Nu släcker Telia nätet – för gott",
+          "summary": "Pernilla gjorde sista samtalet: ”Jag hörde inte hälften”",
+          "link": "https://www.expressen.se/tv/nyheter/sverige/har-slacker-telia-natet-for-gott",
+          "date": "2026-12-01T09:58:35.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-83",
+      "sources": 2,
+      "latest": "2026-12-01T08:22:50.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/2730d22d-c4c2-3656-b19c-ca0f4be14f15?format=auto&w=1000&s=c8b63b705d1c46980b70d0be89082d9ee232a0d2",
+      "versions": [
+        {
+          "id": "svd-304",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Intern kritik mot S: Vi fortsätter förlora",
+          "summary": "S-profilen Annie Ross riktar skarp kritik mot sitt parti. Hon ”utesluter inte” att frågan om…",
+          "link": "https://www.svd.se/a/g3W6d5/socialdemokraternas-strategi-far-intern-kritik-vi-fortsatter-forlora?utm_medium=rss",
+          "date": "2026-11-30T16:06:03.000Z",
+          "paywall": true
+        },
+        {
+          "id": "aftonbladet-83",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Stoppar lussebullar på förskolor – stjärnbagaren rasar",
+          "summary": "Stjärnbagaren riktar skarp kritik",
+          "link": "https://www.aftonbladet.se/nyheter/a/4E1ojV/stoppar-lussebullar-pa-forskolor-stjarnbagaren-rasar?utm_medium=rss",
+          "date": "2026-12-01T08:22:50.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-expressen-120",
+      "sources": 2,
+      "latest": "2026-12-01T06:43:47.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/bac192a3-438c-3946-b64e-f5ef6c2bc191?format=auto&w=1000&s=874f4650cca13dea048b5c5242c399db3a59df30",
+      "versions": [
+        {
+          "id": "svd-429",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Färgsprakande och mysig SVT-kalender",
+          "summary": "Hampus Nessvolds och Mikael Syréns ”Den ofrivillige tomten” hade behövt lite mer spänning – och en…",
+          "link": "https://www.svd.se/a/8PmbRG/fargsprakande-och-mysig-svt-kalender?utm_medium=rss",
+          "date": "2026-11-30T10:31:19.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-120",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Vad tycker du om årets julkalender i SVT?",
+          "summary": "1 december är här och SVT har sänt sitt första avsnitt av ”Den ofrivilliga tomten”. Vad tycker du om årets kalender? Funkar Hampus Nessvold som tomte? Är det din tradition att titta morgon eller kväll? Dela med dig!",
+          "link": "https://www.expressen.se/noje/tv-och-streaming/vad-tycker-du-om-arets-julkalender-i-svt/",
+          "date": "2026-12-01T06:43:47.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-121",
+      "sources": 2,
+      "latest": "2026-12-01T06:43:22.000Z",
+      "category": "Världen",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/7a6d711512d52a6f4b16fe2659945f3f8879374fcabe222f63a54cdfef45d168",
+      "versions": [
+        {
+          "id": "svt-utrikes-557",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Kim Jong-Un ska besöka Kina",
+          "summary": "Nordkoreas diktator Kim Jong-Un ska ”snart” göra ett statsbesök till Kina, uppger statskontrollerade medier i båda länderna.",
+          "link": "https://www.svt.se/nyheter/utrikes/kim-jong-un-ska-besoka-kina",
+          "date": "2026-11-30T03:15:26.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-121",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Kim Jong-Un har anlänt till Peking",
+          "summary": "Nordkoreas diktator Kim Jong-Un har anlänt till Peking, skriver Kinas statliga nyhetsbyrå Nya Kina…",
+          "link": "https://www.aftonbladet.se/nyheter/a/3B9pBv/kim-jong-un-har-anlant-till-peking?utm_medium=rss",
+          "date": "2026-12-01T06:43:22.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-expressen-152",
+      "sources": 2,
+      "latest": "2026-12-01T05:08:43.000Z",
+      "category": "Lokalt",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/c67c0fa7126b7838ac90c25f7e1798ce56d52a6b5d852b63e51d7343d0c73025",
+      "versions": [
+        {
+          "id": "svt-skane-185",
+          "source": "SVT Skåne",
+          "color": "#2a9d8f",
+          "title": "Misstänkt mordförsök i Staffanstorp – man skadad",
+          "summary": "En man har förts till sjukhus med stick- eller skärskador efter ett misstänkt mordförsök i Staffanstorp under natten mot tisdag.",
+          "link": "https://www.svt.se/nyheter/lokalt/skane/knivattack-i-staffanstorp-en-till-sjukhus",
+          "date": "2026-12-01T01:59:55.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-152",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Mordförsök i Staffanstorp",
+          "summary": "Ung man skadad",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=14daeb8a-ac0f-44c6-b1b8-c4672c6fcb72",
+          "date": "2026-12-01T05:08:43.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-205",
+      "sources": 2,
+      "latest": "2026-11-30T22:18:17.000Z",
+      "category": "Sport",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.35/0.55/eae1d060b0fb01130bfb5b40f26207328276a79c5bec1e7262525baa75ed86ed",
+      "versions": [
+        {
+          "id": "svt-sport-207",
+          "source": "SVT Sport",
+          "color": "#1a1a1a",
+          "title": "Sverige nära skräll – föll efter trippla förlängningar mot Frankrike",
+          "summary": "Sverige fortsätter att storspela i VM-kvalet. Borta mot OS-tvåan Frankrike tog man matchen till trippla(!) förlängningar. Sverige förlorade till sist superrysaren med 130–126.",
+          "link": "https://www.svt.se/sport/basket/sverige-nara-skrall-foll-efter-trippla-forlangningar-mot-frankrike",
+          "date": "2026-11-30T22:12:34.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-205",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Sverige nära superskräll – föll efter förlängning",
+          "summary": "De blågula basketherrarna var ytterst nära en superskräll borta mot OS-tvåan Frankrike. Sverige föll med 126–130 efter tre dramatiska förlängningsperioder. En seger mot Frankrike hade varit en enorm bonus för Sverige i jakten på ett historiskt första VM. Men trots det har de blågula spelarna allt i egna händer.",
+          "link": "https://www.dn.se/sport/sverige-nara-superskrall-foll-efter-forlangning/",
+          "date": "2026-11-30T22:18:17.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-dn-233",
+      "sources": 2,
+      "latest": "2026-11-30T19:54:19.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/bca6d116-7a38-325e-9298-37a7ce29c265?format=auto&w=1000&s=de753dd32076fdcd17a6de389d4ab98fff5e1b28",
+      "versions": [
+        {
+          "id": "svd-236",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Här hyllas Sirius guldhjältar",
+          "summary": "Runt 20 000 supportrar väntade hemma på Studenternas. Nu har SM-guldhjältarna i Sirius kommit hem…",
+          "link": "https://www.svd.se/a/1vBMWl/sirius-hyllas-pa-studenternas-efter-guldet-i-allsvenskan-2026?utm_medium=rss",
+          "date": "2026-11-30T19:52:55.000Z",
+          "paywall": true
+        },
+        {
+          "id": "dn-233",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Här hyllas Sirius guldhjältar på Studenternas",
+          "summary": "Runt 20 000 supportrar väntade hemma på Studenternas. Nu har SM-guldhjältarna i Sirius kommit hem till Uppsala.",
+          "link": "https://www.dn.se/sport/har-hyllas-sirius-guldhjaltar-pa-studenternas/",
+          "date": "2026-11-30T19:54:19.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-dn-284",
+      "sources": 2,
+      "latest": "2026-11-30T17:16:08.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/01215744-4f7b-4300-ba9e-ee9f8cb51add.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-285",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Thand Ringqvist: ”Sorgligt att man inte följer förtroenderådet”",
+          "summary": "Under måndagens statsministeromröstning röstade sju av Centerpartiets riksdagsledamöter emot vad förtroenderådet kom överens om under söndagen. Centerledaren Elisabeth Thand Ringqvist säger att det är ”sorgligt att man inte följer förtroenderådet”, men även att hon ”får acceptera det idag”.",
+          "link": "https://www.sverigesradio.se/artikel/9353221",
+          "date": "2026-11-30T17:12:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-284",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Thand Ringqvist: Önskar att alla följde beslutet",
+          "summary": "Sju centerpartister röstade emot partilinjen i statsministeromröstningen. Två lade ned sina röster. C-ledaren Elisabeth Thand Ringqvist accepterar det – i dag. – I fortsättningen har man sagt att man kommer följa partilinjen, säger hon till Sveriges Radio.",
+          "link": "https://www.dn.se/sverige/thand-ringqvist-onskar-att-alla-foljde-beslutet/",
+          "date": "2026-11-30T17:16:08.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-319",
+      "sources": 2,
+      "latest": "2026-11-30T15:44:39.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/4fca4bd0-35e6-4963-b97c-e971d858b951.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-327",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Magdalena Andersson tänker inte avgå",
+          "summary": "Socialdemokraternas ungdomsförbundsdistrikt i Kronoberg kräver att Magdalena Andersson och hela partistyrelsen avgår. Men S-ledaren anser att hon kan sitta kvar som partiledare, trots att hon misslyckats med att bli statsminister. – Ja, det kan jag, säger Andersson efter måndagens votering i riksdagen.",
+          "link": "https://www.dn.se/sverige/magdalena-andersson-tanker-inte-avga/",
+          "date": "2026-11-30T15:16:02.000Z",
+          "paywall": true
+        },
+        {
+          "id": "aftonbladet-319",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "SSU-distrikt: Magdalena Andersson måste avgå",
+          "summary": "Partiledaren Magdalena Andersson och hela partistyrelsen måste avgå. Det kräver ungdomsförbundets…",
+          "link": "https://www.aftonbladet.se/nyheter/a/JnJQkR/ssu-distrikt-magdalena-andersson-maste-avga?utm_medium=rss",
+          "date": "2026-11-30T15:44:39.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-ekot-348",
+      "sources": 2,
+      "latest": "2026-11-30T14:26:22.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/8bd5f3a3-7364-4954-a9ea-a73aa73929c4.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-348",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "V-ledaren: Hade inte kunnat göra något annorlunda",
+          "summary": "Moderatledaren Ulf Kristersson har röstats fram som Sveriges statsminister av riksdagen. Vänsterpartiets ledare Nooshi Dadgostar säger att partiet inte hade kunnat göra något annorlunda för att lyckas bilda en rödgrön regering. ”Nej, det var svårt därför att Centerpartiets partiledning ville inte”, säger Dadgostar.",
+          "link": "https://www.sverigesradio.se/artikel/9352963",
+          "date": "2026-11-30T14:25:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-inrikes-347",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Andersson (S) om C-beskedet: ”En regering folket inte ville ha”",
+          "summary": "Ulf Kristersson (M) har röstats igenom som statsminister. De rödgröna kritiserar Centerpartiets sidbyte – som möjliggör den nya ”Samarbetsregeringen”. – Vi har gjort allt vi har kunnat, det var Centerpartiet som lämnade, inte vi, säger partiledare Nooshi Dadgostar (V).",
+          "link": "https://www.svt.se/nyheter/inrikes/andersson-s-om-c-beskedet-en-regering-folket-inte-ville-ha",
+          "date": "2026-11-30T14:26:22.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-469",
       "sources": 2,
       "latest": "2026-11-30T12:12:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/de4fc271-485b-3a6f-aafe-8676a653aa46?format=auto&w=1000&s=18e6d64954a579e43b9224bfa0d1e539409b49ea",
       "versions": [
         {
-          "id": "aftonbladet-405",
+          "id": "aftonbladet-469",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Man kopplad till Nice-attack får livstid i Irak",
@@ -756,7 +808,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-334",
+          "id": "ekot-398",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Sju franska medborgare får livstids fängelse i Irak",
@@ -768,14 +820,43 @@
       ]
     },
     {
-      "id": "k-dn-346",
+      "id": "k-ekot-564",
+      "sources": 2,
+      "latest": "2026-11-30T12:05:35.000Z",
+      "category": "Världen",
+      "image": "https://image-api.sr.se/v1/static/AA/83/75adc2ae-602e-4f36-91bc-0565681cbdea.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-564",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Historisk högerseger i Spaniens parlamentsval",
+          "summary": "Det blir ett regeringsskifte i Spanien och högerledaren Alberto Núñez Feijóo från Partido Popular tar över som premiärminister, efter att socialdemokraten Pedro Sánchez suttit åtta år vid makten. \"I dag har Spanien talat med tydlig röst”, sa högerledaren i segertalet.",
+          "link": "https://www.sverigesradio.se/artikel/9352518",
+          "date": "2026-11-30T00:57:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-utrikes-401",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "”Kan få omfattande konsekvenser för EU-samarbetet”",
+          "summary": "Efter åtta år vid makten förlorade Pedro Sánchez valet i Spanien där konservativa PP, Partido Popular och Högernationalistiska vox kan ta över regeringsmakten. Det kan innebära en stor förändring för Spanien – men också för Europa.",
+          "link": "https://www.svt.se/nyheter/utrikes/kan-fa-omfattande-konsekvenser-for-eu-samarbetet",
+          "date": "2026-11-30T12:05:35.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-410",
       "sources": 2,
       "latest": "2026-11-30T11:21:02.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/925c178e-7c07-422d-be99-bd1c4bf76846.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-360",
+          "id": "ekot-424",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Pedro Sánchez avgår som partiledare",
@@ -788,7 +869,7 @@
           ]
         },
         {
-          "id": "dn-346",
+          "id": "dn-410",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Pedro Sánchez avgår som partiledare efter valförlusten",
@@ -800,14 +881,14 @@
       ]
     },
     {
-      "id": "k-nsk-402",
+      "id": "k-nsk-466",
       "sources": 2,
       "latest": "2026-11-30T08:42:03.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.32/0.33/396462e191f34f68bc961e00bfeff87134bf239df2205b13c05488985c4b8483",
       "versions": [
         {
-          "id": "svt-sport-530",
+          "id": "svt-sport-594",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Isak Bjerkebo ber om ursäkt efter nidramsan mot Rydström",
@@ -817,7 +898,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-402",
+          "id": "nsk-466",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bjerkebo i fokus – bad om ursäkt till Rydström: ”Skäms”",
@@ -832,72 +913,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-437",
-      "sources": 2,
-      "latest": "2026-11-30T07:33:51.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/b0a6c96f-1a4f-30b5-8c54-1d4a23d2484c?format=auto&w=1000&s=e391d191868b30e1407b7bef8904f152d8402ad1",
-      "versions": [
-        {
-          "id": "aftonbladet-437",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Andersson efter C-beskedet: Åkessons drömscenario",
-          "summary": "Kängan till C",
-          "link": "https://www.aftonbladet.se/nyheter/a/bknzp3/andersson-efter-c-beskedet-akessons-dromscenario?utm_medium=rss",
-          "date": "2026-11-30T06:34:31.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-421",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Anderssons hårda kritik: ”Åkessons drömscenario”",
-          "summary": "Anderssons skarpa kritik",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=8d7f703c-b6e1-40c1-a710-624dc86e25ec",
-          "date": "2026-11-30T07:33:51.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-428",
-      "sources": 2,
-      "latest": "2026-11-30T07:09:17.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
-      "versions": [
-        {
-          "id": "expressen-536",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Damberg: Andersson kommer sitta kvar",
-          "summary": "Damberg: Kommer sitta kvar",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=6ade0ff3-e7c1-45b3-a63e-8249598b02d1",
-          "date": "2026-11-29T21:03:58.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-428",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Andersson säker på att hon kan sitta kvar",
-          "summary": "Magdalena Andersson (S) anser att hon utan tvekan kan sitta kvar, trots att hon inte ser ut att…",
-          "link": "https://www.aftonbladet.se/nyheter/a/j3Bz6b/andersson-vi-gar-mot-en-turbulent-tid?utm_medium=rss",
-          "date": "2026-11-30T07:09:17.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-432",
+      "id": "k-aftonbladet-496",
       "sources": 2,
       "latest": "2026-11-30T07:00:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/75d17e99-28de-3bfd-8184-d5f9a004412c?format=auto&w=1000&s=e34f176ed10053a87068ef27e85a4e8255e94f52",
       "versions": [
         {
-          "id": "aftonbladet-432",
+          "id": "aftonbladet-496",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Så ska fler olämpliga vapeninnehavare upptäckas",
@@ -907,7 +930,7 @@
           "paywall": false
         },
         {
-          "id": "svd-433",
+          "id": "svd-497",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Så ska fler olämpliga vapenägare upptäckas",
@@ -919,14 +942,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-458",
+      "id": "k-aftonbladet-522",
       "sources": 2,
       "latest": "2026-11-30T05:31:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/3a4e27ae-a03f-3b52-a237-f4625ea11a4d?format=auto&w=1000&s=ced50e24f21122f86eea82a2aa87f504299c3224",
       "versions": [
         {
-          "id": "aftonbladet-458",
+          "id": "aftonbladet-522",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Forskare om internatkulturen: ”Ritualiserat våld”",
@@ -940,7 +963,7 @@
           ]
         },
         {
-          "id": "svd-457",
+          "id": "svd-521",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Forskare om kulturen: ”Ritualiserat våld”",
@@ -952,14 +975,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-503",
+      "id": "k-aftonbladet-567",
       "sources": 2,
       "latest": "2026-11-30T03:16:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/yzR79E.png",
       "versions": [
         {
-          "id": "aftonbladet-503",
+          "id": "aftonbladet-567",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Över 6 000 döda i ebola",
@@ -972,7 +995,7 @@
           ]
         },
         {
-          "id": "ekot-491",
+          "id": "ekot-555",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ebolautbrottet: Över 6000 döda i Kongo-Kinshasa",
@@ -980,38 +1003,6 @@
           "link": "https://www.sverigesradio.se/artikel/9352525",
           "date": "2026-11-30T03:16:00.000Z",
           "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-508",
-      "sources": 2,
-      "latest": "2026-11-29T23:13:07.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/b91fc856-7665-4891-b97e-56ed5e609977.jpeg?io=1&width=1000",
-      "versions": [
-        {
-          "id": "dn-569",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Sánchez erkänner sig besegrad i spanska valet",
-          "summary": "Sittande premiärminister Pedro Sánchez erkänner sig besegrad i söndagens spanska val, enligt Reuters. Han har ringt och gratulerat Partido Populars partiledare Alberto Núñez Feijóo till vinsten, vars parti väntas bilda regering med högerradikala Vox.",
-          "link": "https://www.dn.se/varlden/spanien-till-val-hogerradikala-vox-kan-ta-historisk-plats-i-regeringen/",
-          "date": "2026-11-29T19:00:07.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-508",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Världsledarna gratulerar Núñez Feijóo",
-          "summary": "Från hela världen kommer gratulationer till Alberto Núñez Feijóo, vars parti Partido Popular…",
-          "link": "https://www.aftonbladet.se/nyheter/a/yzR7xE/gratulerar-nya-spanska-ledaren?utm_medium=rss",
-          "date": "2026-11-29T23:13:07.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
         }
       ]
     }
