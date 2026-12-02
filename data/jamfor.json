@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01T23:54:03.946Z",
+  "updated": "2026-12-02T02:21:22.585Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-175",
+      "id": "k-aftonbladet-182",
       "sources": 5,
       "latest": "2026-12-01T19:18:40.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80707",
       "versions": [
         {
-          "id": "svd-180",
+          "id": "svd-187",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Två svenskar gripna i Spanien",
@@ -19,7 +19,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-179",
+          "id": "ekot-186",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Två svenskar gripna i Spanien – misstänks för människohandel",
@@ -29,7 +29,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-175",
+          "id": "aftonbladet-182",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Svenskar greps i Spanien – misstänkt människohandel",
@@ -39,7 +39,7 @@
           "paywall": false
         },
         {
-          "id": "dn-140",
+          "id": "dn-147",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Två svenskar häktade för människohandel i Spanien",
@@ -49,7 +49,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-59",
+          "id": "expressen-66",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Bröder misstänks ha tvingat kvinnor att göra porr",
@@ -61,44 +61,24 @@
       ]
     },
     {
-      "id": "k-dn-3",
+      "id": "k-dn-12",
       "sources": 4,
-      "latest": "2026-12-01T23:29:56.000Z",
+      "latest": "2026-12-02T01:36:35.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/c5eb528a-83c1-49cc-9f19-338c57cd595f.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-7",
+          "id": "ekot-15",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Finansmannen Warren Buffett är död",
-          "summary": "Finansmannen och filantropen Warren Buffett är död. Han blev 96 år. Buffett ledde bolaget Berkshire Hathaway från ett krisande textilbolag på 1960-talet till ett av världens största investeringsimperier, men lämnade ordförandeposten i september.",
+          "summary": "Finansmannen och filantropen Warren Buffett är död. Han blev 96 år. Warren Buffett ledde bolaget Berkshire Hathaway från ett krisande textilbolag på 1960-talet till ett av världens största investeringsimperier som investerade bland annat i Bank of America, Apple och Coca Cola.",
           "link": "https://www.sverigesradio.se/artikel/9354204",
           "date": "2026-12-01T23:06:00.000Z",
           "paywall": false
         },
         {
-          "id": "svd-6",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Buffett död – så blev han en av världens rikaste",
-          "summary": "Han ses som en av de skickligaste investerarna genom tiderna och har tillhört de allra rikaste i…",
-          "link": "https://www.svd.se/a/6Pzo40/warren-buffett-ar-dod?utm_medium=rss",
-          "date": "2026-12-01T23:12:24.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-4",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Investeraren Warren Buffett är död – blev 96 år",
-          "summary": "Han slutade som ordförande för Berkshire Hathaway i september. Nu, drygt två månader senare, har den världsberömda finansmannen Warren Buffett gått bort – 96 år gammal. ”Omahas orakel” var vid sin död världens sjunde rikaste.",
-          "link": "https://www.expressen.se/nyheter/varlden/warren-buffett-ar-dod/",
-          "date": "2026-12-01T23:15:44.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-3",
+          "id": "dn-12",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Warren Buffett är död – blev 96 år",
@@ -109,18 +89,38 @@
           "alsoAt": [
             "SVT Utrikes"
           ]
+        },
+        {
+          "id": "expressen-7",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Investeraren Warren Buffett är död – blev 96 år",
+          "summary": "Han slutade som ordförande för Berkshire Hathaway i september. Nu, drygt två månader senare, har den världsberömda finansmannen Warren Buffett gått bort – 96 år gammal. ”Omahas orakel” var vid sin död världens sjunde rikaste.",
+          "link": "https://www.expressen.se/nyheter/varlden/warren-buffett-ar-dod/",
+          "date": "2026-12-01T23:53:08.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-2",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Bill Gates om Buffett: En mentor",
+          "summary": "Finansmannen och filantropen Warren Buffetts död sörjs av många. ”Jag är förkrossad över Warrens…",
+          "link": "https://www.svd.se/a/vkA6Vm/bill-gates-om-buffett-en-mentor?utm_medium=rss",
+          "date": "2026-12-02T01:36:35.000Z",
+          "paywall": true
         }
       ]
     },
     {
-      "id": "k-ekot-53",
+      "id": "k-ekot-60",
       "sources": 4,
       "latest": "2026-12-01T19:33:00.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.57/0.32/617d408082c2b7f74af055d250e486151b5e140958ef91e96138e57a10220d8f",
       "versions": [
         {
-          "id": "svt-utrikes-343",
+          "id": "svt-utrikes-350",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Nvidia-vd:n efter spionaffären: ”Tror inte jag delgav känslig info”",
@@ -130,7 +130,7 @@
           "paywall": false
         },
         {
-          "id": "svd-176",
+          "id": "svd-183",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Huang: Tror inte jag läckt känslig information",
@@ -140,7 +140,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-125",
+          "id": "expressen-132",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Nvidias vd: Trodde inte hon var en kinesisk spion",
@@ -150,7 +150,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-53",
+          "id": "ekot-60",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Kinarådgivare: Kina nästan ikapp Nvidia i AI-utvecklingen",
@@ -162,14 +162,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-318",
+      "id": "k-aftonbladet-325",
       "sources": 4,
       "latest": "2026-12-01T14:21:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/ad/f2/adf25478e299420c948835481e2f58bb/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-322",
+          "id": "expressen-329",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Vilma Andersson åtalas efter mordet i Rönninge",
@@ -179,7 +179,7 @@
           "paywall": false
         },
         {
-          "id": "svd-319",
+          "id": "svd-326",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Vilma Andersson åtalas för Rönningemordet",
@@ -189,7 +189,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-318",
+          "id": "aftonbladet-325",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "27-åring åtalas för mordet i Rönninge",
@@ -203,7 +203,7 @@
           ]
         },
         {
-          "id": "ekot-173",
+          "id": "ekot-180",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Åklagaren: Ingen slump att offret i Rönninge är en yngre kvinna",
@@ -215,14 +215,14 @@
       ]
     },
     {
-      "id": "k-ekot-105",
+      "id": "k-ekot-112",
       "sources": 3,
       "latest": "2026-12-01T18:12:44.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/f129023f-ad62-41a1-a3d4-a5c3bc4698a9.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-105",
+          "id": "ekot-112",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Skådespelaren Michael Caine är död",
@@ -235,7 +235,7 @@
           ]
         },
         {
-          "id": "svd-104",
+          "id": "svd-111",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Michael Caine är död: ”Innerligt älskad”",
@@ -245,7 +245,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-83",
+          "id": "nsk-90",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Michael Caine död: ”Fantastisk skådespelare”",
@@ -260,14 +260,14 @@
       ]
     },
     {
-      "id": "k-nsk-204",
+      "id": "k-nsk-211",
       "sources": 3,
       "latest": "2026-12-01T13:12:52.000Z",
       "category": "Sport",
       "image": "https://akamai.vgc.no/v2/images/59396359-350f-3a02-9905-dd81b20857fe?format=auto&w=1000&s=6327b021d44eedd17fe28cd59ad513400896b968",
       "versions": [
         {
-          "id": "svd-234",
+          "id": "svd-241",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Almgren: ”Jag står med gåshud och darrar”",
@@ -277,7 +277,7 @@
           "paywall": true
         },
         {
-          "id": "svt-sport-233",
+          "id": "svt-sport-240",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Andreas Almgren tilldelas Bragdguldet efter trippla bragder: ”Darrar och får gåshud”",
@@ -287,7 +287,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-204",
+          "id": "nsk-211",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bragdguldet till Almgren: ”Gåshud och darrar”",
@@ -302,14 +302,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-410",
+      "id": "k-aftonbladet-417",
       "sources": 3,
       "latest": "2026-12-01T02:12:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/536EX1.png",
       "versions": [
         {
-          "id": "aftonbladet-410",
+          "id": "aftonbladet-417",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Sex döda i amerikansk båtattack",
@@ -322,7 +322,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-409",
+          "id": "svt-utrikes-416",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Sex döda i båtattack i Karibien",
@@ -332,7 +332,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-404",
+          "id": "ekot-411",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Sex dödade i amerikansk båtattack i Karibien",
@@ -344,14 +344,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-411",
+      "id": "k-aftonbladet-418",
       "sources": 3,
       "latest": "2026-12-01T01:38:00.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.26/0.58/6874fc92385293721cc2c9603640e5d57824250f818bd28daa22161ef3d8a383",
       "versions": [
         {
-          "id": "svt-utrikes-421",
+          "id": "svt-utrikes-428",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "USA stoppar avrättning av Fort Hood-skytten tillfälligt",
@@ -361,7 +361,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-411",
+          "id": "aftonbladet-418",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Uppmärksammad avrättning tillfälligt stoppad",
@@ -374,7 +374,7 @@
           ]
         },
         {
-          "id": "ekot-407",
+          "id": "ekot-414",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Avrättningen som skulle direktsändas skjuts upp",
@@ -386,14 +386,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-577",
+      "id": "k-aftonbladet-584",
       "sources": 3,
       "latest": "2026-11-30T16:07:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c86e821f-298e-30dc-b4e9-9e71dbcfda99?format=auto&w=1000&s=7bd88b4bd4fe1cb9653c91110a1a67dc7df2d514",
       "versions": [
         {
-          "id": "aftonbladet-577",
+          "id": "aftonbladet-584",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Frankrikes expresident döms till fem års fängelse",
@@ -406,7 +406,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-545",
+          "id": "svt-utrikes-552",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Domen står fast: Fem års fängelse för Frankrikes expresident",
@@ -416,7 +416,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-524",
+          "id": "ekot-531",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ex-president Sarkozy döms till fem års fängelse",
@@ -428,14 +428,43 @@
       ]
     },
     {
-      "id": "k-nsk-26",
+      "id": "k-ekot-3",
+      "sources": 2,
+      "latest": "2026-12-02T01:35:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/dff7c320-efd3-3968-89b0-981f9223beeb?format=auto&w=1000&s=b93727303fac896c41c228973dabe4205066ae67",
+      "versions": [
+        {
+          "id": "svd-6",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Microsoftstrulet kan kosta miljarder",
+          "summary": "Det dygnslånga störningar som drabbade vissa av Microsofts tjänster i november kan komma att kosta…",
+          "link": "https://www.svd.se/a/GPa0BB/microsoftstrul-kan-kosta-miljarder?utm_medium=rss",
+          "date": "2026-12-01T23:54:35.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-3",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Störningarna i Outlook kan kosta Microsoft miljarder",
+          "summary": "Störningarna som drabbade vissa av Microsofts tjänster som Teams och Outlook i november kan komma att kosta företaget uppemot motsvarande fem miljarder kronor i uteblivna intäkter. Beräkningen gjordes av Judson Althoff, vd för Microsofts kommersiella del, enligt CNBC.",
+          "link": "https://www.sverigesradio.se/artikel/9354207",
+          "date": "2026-12-02T01:35:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-nsk-33",
       "sources": 2,
       "latest": "2026-12-01T21:50:06.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/ba/d9361464-3295-413e-ab14-8402b7e63517.jpg?width=600",
       "versions": [
         {
-          "id": "nsk-26",
+          "id": "nsk-33",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Sverige tog ett stort kliv mot VM: ”Jätteskönt”",
@@ -448,7 +477,7 @@
           ]
         },
         {
-          "id": "svd-21",
+          "id": "svd-28",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Sverige tar ett stort kliv mot VM",
@@ -460,14 +489,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-33",
+      "id": "k-aftonbladet-40",
       "sources": 2,
       "latest": "2026-12-01T21:16:23.000Z",
       "category": "Lokalt",
       "image": "https://akamai.vgc.no/v2/images/47052f65-bbf8-3f1e-acba-6289869f24b2?format=auto&w=1000&s=943d5e7f83700d513ccdf25e5685a9bceddce0ff",
       "versions": [
         {
-          "id": "aftonbladet-33",
+          "id": "aftonbladet-40",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kvinna hotad på restaurang – två män gripna",
@@ -477,7 +506,7 @@
           "paywall": false
         },
         {
-          "id": "svt-skane-28",
+          "id": "svt-skane-35",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Två män gripna i Malmö – ska ha hotat kvinna",
@@ -489,14 +518,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-205",
+      "id": "k-aftonbladet-212",
       "sources": 2,
       "latest": "2026-12-01T19:22:20.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/5b841c78-c0a9-3f63-ac87-cedac9683486?format=auto&w=1000&s=c7dd63b133df01d96b56efcc1cf947fb23aa23cb",
       "versions": [
         {
-          "id": "aftonbladet-205",
+          "id": "aftonbladet-212",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Uppgifter: Över 100 döda när migrantbåt förliste",
@@ -506,7 +535,7 @@
           "paywall": false
         },
         {
-          "id": "dn-57",
+          "id": "dn-64",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Över 200 migranter döda i båtolycka utanför Afrika",
@@ -518,14 +547,14 @@
       ]
     },
     {
-      "id": "k-ekot-167",
+      "id": "k-ekot-174",
       "sources": 2,
       "latest": "2026-12-01T15:19:46.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/64feb5a3-89c1-49cf-9bea-43dc6fdaf0cb.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-167",
+          "id": "ekot-174",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Korruptionsåklagare utreder Riksbanken efter Ekots avslöjande om lyxresor",
@@ -535,7 +564,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-152",
+          "id": "svt-inrikes-159",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Korruptionsåklagare utreder Riksbanken efter avslöjande om resor",
@@ -547,14 +576,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-189",
+      "id": "k-aftonbladet-196",
       "sources": 2,
       "latest": "2026-12-01T14:47:10.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/b51255cf-141a-3aff-ada8-28852cdf0a26?format=auto&w=1000&s=efd40338806af6b23b731957c4ef7308327265c4",
       "versions": [
         {
-          "id": "aftonbladet-189",
+          "id": "aftonbladet-196",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Eisenkots förändringsblock närmare nå regering",
@@ -567,7 +596,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-162",
+          "id": "svt-utrikes-169",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Eisenkot i ny koalition med center-högerparti",
@@ -579,14 +608,14 @@
       ]
     },
     {
-      "id": "k-expressen-181",
+      "id": "k-expressen-188",
       "sources": 2,
       "latest": "2026-12-01T14:02:16.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/ddba885568be549bd891bb4df864371f5bf8ebbe99a33f98f244b40ebf9469bb",
       "versions": [
         {
-          "id": "svt-inrikes-216",
+          "id": "svt-inrikes-223",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Efter jättehöjningen – här är nya bensinpriset",
@@ -596,7 +625,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-181",
+          "id": "expressen-188",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Här är nya bensinpriset efter skattehöjningen",
@@ -608,14 +637,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-199",
+      "id": "k-aftonbladet-206",
       "sources": 2,
       "latest": "2026-12-01T13:45:32.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/08bee98a-5f09-3d2b-9cc1-2f1c77dba1d1?format=auto&w=1000&s=7c819495c43a30c9b2f269a17b0dde6416ecb654",
       "versions": [
         {
-          "id": "aftonbladet-199",
+          "id": "aftonbladet-206",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Varning för plötslig ishalka i Norrland",
@@ -625,7 +654,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-191",
+          "id": "expressen-198",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "SMHI varnar",
@@ -637,14 +666,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-246",
+      "id": "k-aftonbladet-253",
       "sources": 2,
       "latest": "2026-12-01T13:03:45.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/dcd53c60-ad17-3fa1-8c01-3b510d9f0b8c?format=auto&w=1000&s=f1a0b4649cb3790aaac42ca65ac22500dc5615b1",
       "versions": [
         {
-          "id": "aftonbladet-246",
+          "id": "aftonbladet-253",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "KU återupptar Landerholmgranskning",
@@ -654,7 +683,7 @@
           "paywall": false
         },
         {
-          "id": "dn-209",
+          "id": "dn-216",
           "source": "DN",
           "color": "#0f4c81",
           "title": "KU återupptar Landerholmgranskningen – C gav de rödgröna majoritet",
@@ -666,14 +695,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-342",
+      "id": "k-aftonbladet-349",
       "sources": 2,
       "latest": "2026-12-01T12:37:09.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/d719bddd-b9d0-3ffc-a70a-f051d68c7135?format=auto&w=1000&s=453408dea43dcca36072d994ec0199f108b6d1c4",
       "versions": [
         {
-          "id": "aftonbladet-342",
+          "id": "aftonbladet-349",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kim Jong-Un har anlänt till Peking",
@@ -683,7 +712,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-218",
+          "id": "svt-utrikes-225",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "”Kan använda Xi Jinping för att framföra sina villkor till Washington”",
@@ -695,14 +724,14 @@
       ]
     },
     {
-      "id": "k-dn-254",
+      "id": "k-dn-261",
       "sources": 2,
       "latest": "2026-12-01T11:51:06.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/ba/ba427501-d1b4-482e-b38b-e0f09be0d10a.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-254",
+          "id": "dn-261",
           "source": "DN",
           "color": "#0f4c81",
           "title": "EMD tillbaka i Melodifestivalen – här är alla artister",
@@ -712,7 +741,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-239",
+          "id": "nsk-246",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bekräftat: Här är artisterna i Melodifestivalen",
@@ -727,14 +756,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-270",
+      "id": "k-aftonbladet-277",
       "sources": 2,
       "latest": "2026-12-01T11:49:19.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/31000e9e-2273-3bf2-b0d1-60fa08bc4a20?format=auto&w=1000&s=29d743a84c857651ed70a03dffd5053c669d2275",
       "versions": [
         {
-          "id": "aftonbladet-270",
+          "id": "aftonbladet-277",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Zelenskyj efter ryska attackerna: \"Kommer att svara\"",
@@ -744,7 +773,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-240",
+          "id": "expressen-247",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Explosioner från rysk robotattack skakar Ukraina",
@@ -756,14 +785,14 @@
       ]
     },
     {
-      "id": "k-expressen-373",
+      "id": "k-expressen-380",
       "sources": 2,
       "latest": "2026-12-01T05:08:43.000Z",
       "category": "Lokalt",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/c67c0fa7126b7838ac90c25f7e1798ce56d52a6b5d852b63e51d7343d0c73025",
       "versions": [
         {
-          "id": "svt-skane-406",
+          "id": "svt-skane-413",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Misstänkt mordförsök i Staffanstorp – man skadad",
@@ -773,7 +802,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-373",
+          "id": "expressen-380",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Mordförsök i Staffanstorp",
@@ -785,14 +814,14 @@
       ]
     },
     {
-      "id": "k-dn-454",
+      "id": "k-dn-461",
       "sources": 2,
       "latest": "2026-11-30T19:54:19.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bca6d116-7a38-325e-9298-37a7ce29c265?format=auto&w=1000&s=de753dd32076fdcd17a6de389d4ab98fff5e1b28",
       "versions": [
         {
-          "id": "svd-457",
+          "id": "svd-464",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Här hyllas Sirius guldhjältar",
@@ -802,7 +831,7 @@
           "paywall": true
         },
         {
-          "id": "dn-454",
+          "id": "dn-461",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Här hyllas Sirius guldhjältar på Studenternas",
@@ -814,14 +843,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-540",
+      "id": "k-aftonbladet-547",
       "sources": 2,
       "latest": "2026-11-30T15:44:39.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/4fca4bd0-35e6-4963-b97c-e971d858b951.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-548",
+          "id": "dn-555",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Magdalena Andersson tänker inte avgå",
@@ -831,7 +860,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-540",
+          "id": "aftonbladet-547",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "SSU-distrikt: Magdalena Andersson måste avgå",
@@ -843,14 +872,14 @@
       ]
     },
     {
-      "id": "k-ekot-569",
+      "id": "k-ekot-576",
       "sources": 2,
       "latest": "2026-11-30T14:26:22.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/8bd5f3a3-7364-4954-a9ea-a73aa73929c4.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-569",
+          "id": "ekot-576",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "V-ledaren: Hade inte kunnat göra något annorlunda",
@@ -860,7 +889,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-568",
+          "id": "svt-inrikes-575",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Andersson (S) om C-beskedet: ”En regering folket inte ville ha”",
