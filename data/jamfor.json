@@ -1,15 +1,64 @@
 {
-  "updated": "2026-12-03T09:54:16.850Z",
+  "updated": "2026-12-03T12:30:40.570Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-295",
+      "id": "k-aftonbladet-347",
+      "sources": 4,
+      "latest": "2026-12-02T21:01:57.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/99a2242f-0110-36c1-b37d-fcb83179d098?format=auto&w=1000&s=d5a47b551d16767530127af12f98cba71710ee36",
+      "versions": [
+        {
+          "id": "aftonbladet-347",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Rödgröna styret i Göteborg bryter med Centern",
+          "summary": "Det rödgröna styret i Göteborg bryter sitt samarbete med Centerpartiet.",
+          "link": "https://www.aftonbladet.se/nyheter/a/qOAk9E/rodgrona-styret-i-goteborg-bryter-med-centern?utm_medium=rss",
+          "date": "2026-12-02T14:03:41.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-336",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Styret i Göteborg bryter med C",
+          "summary": "Rödgröna styret i Göteborg: ”Sorg”",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=76dbb41c-2c9e-4e20-bb06-390c6af2d359",
+          "date": "2026-12-02T15:04:32.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-302",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "C-topp: ”Ser inte vad S vinner på att bränna broarna till oss”",
+          "summary": "Efter att ha varit nära politiska vänner kapar S banden med Centern i Göteborg. Det rödgröna styret hänvisar till att C ”samarbetar med rasistiska partier”. Centerns ledare svarar att bara underskrifterna fattades på ett nytt samarbetsavtal när S-ledaren plötsligt backade och talar nu om ”ett maktfullkomligt styre som …",
+          "link": "https://www.dn.se/sverige/c-topp-ser-inte-vad-s-vinner-pa-att-branna-broarna-till-oss/",
+          "date": "2026-12-02T16:52:48.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svd-224",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Går till attack efter S beslut: ”Agerar i affekt”",
+          "summary": "Göteborgs rödgröna styre bryter med Centerpartiet efter att partiet släppt fram Ulf Kristersson…",
+          "link": "https://www.svd.se/a/oMA74j/rodgrona-styret-i-goteborg-bryter-med-centerpartiet?utm_medium=rss",
+          "date": "2026-12-02T21:01:57.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-362",
       "sources": 4,
       "latest": "2026-12-02T14:59:00.000Z",
       "category": "Lokalt",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/d05f65c42252fb78b3ba74b72b408c8c5e69e6b53f581265761d46778216d0f1",
       "versions": [
         {
-          "id": "svt-skane-298",
+          "id": "svt-skane-365",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Större beslag av giftiga ecstasytabletter i Skåne",
@@ -19,7 +68,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-295",
+          "id": "aftonbladet-362",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tullen varnar för spetsade ecstasytabletter",
@@ -32,7 +81,7 @@
           ]
         },
         {
-          "id": "expressen-281",
+          "id": "expressen-348",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Varningen: Spetsade MDMA-tabletter i Sverige",
@@ -42,7 +91,7 @@
           "paywall": false
         },
         {
-          "id": "p4-kristianstad-270",
+          "id": "p4-kristianstad-337",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Giftiga ecstasyn hittad i Skåne – tullen varnar",
@@ -54,14 +103,14 @@
       ]
     },
     {
-      "id": "k-dn-376",
+      "id": "k-dn-443",
       "sources": 4,
       "latest": "2026-12-02T09:51:26.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/7f8a95e1-af7a-4cef-92f7-2de7ba55a982.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-383",
+          "id": "expressen-450",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Plura Jonsson har Parkinsons sjukdom",
@@ -71,7 +120,7 @@
           "paywall": false
         },
         {
-          "id": "dn-376",
+          "id": "dn-443",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Artisten Plura sjuk – avslutar karriären",
@@ -81,7 +130,7 @@
           "paywall": true
         },
         {
-          "id": "svd-371",
+          "id": "svd-438",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Plura avslutar karriären – har Parkinson",
@@ -91,7 +140,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-370",
+          "id": "nsk-437",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Plura sjuk – lägger ned karriären",
@@ -106,14 +155,58 @@
       ]
     },
     {
-      "id": "k-aftonbladet-13",
+      "id": "k-aftonbladet-96",
+      "sources": 3,
+      "latest": "2026-12-03T10:28:37.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/8535ab8b-b48e-3749-9876-15a0e1879953?format=auto&w=1000&s=df6818bba396b6dcff4633b3bdc40961b5d46fb1",
+      "versions": [
+        {
+          "id": "aftonbladet-96",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "SD nobbar borgerliga partiernas budget",
+          "summary": "SD kommer inte att rösta på de borgerliga partiernas budgetförslag – utan på regeringens…",
+          "link": "https://www.aftonbladet.se/nyheter/a/Xo8z8W/sd-vi-rostar-inte-med-regeringen?utm_medium=rss",
+          "date": "2026-12-03T08:23:37.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD",
+            "Norra Skåne",
+            "Kristianstadsbladet"
+          ]
+        },
+        {
+          "id": "dn-83",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Sverigedemokraterna: Röstar inte på budgeten från M, KD och L",
+          "summary": "Sverigedemokraterna tänker rösta nej till budgeten från M, KD och L. I stället ska partiet rösta på övergångsbudgeten. – Det förslag som de tre regeringspartierna M, KD och L lägger fram är helt enkelt för dåligt, säger Henrik Vinge (SD).",
+          "link": "https://www.dn.se/sverige/sverigedemokraterna-rostar-inte-pa-budgeten-fran-m-kd-och-l/",
+          "date": "2026-12-03T09:03:18.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svt-inrikes-52",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "SD nobbar borgerlig budget: ”För dålig”",
+          "summary": "Sverigedemokraterna nobbar de borgerliga partiernas budgetförslag, meddelar partiets ekonomisk-politiska talesperson Henrik Vinge. – Det förslag som M, KD och L lägger är helt enkelt för dåligt, säger han till SVT Nyheter. I stället ska partiet rösta för övergångsbudgeten om det egna förslaget faller.",
+          "link": "https://www.svt.se/nyheter/inrikes/sd-nobbar-regeringens-budget-for-dalig",
+          "date": "2026-12-03T10:28:37.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-81",
       "sources": 3,
       "latest": "2026-12-03T09:09:56.000Z",
       "category": "Lokalt",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svt-skane-30",
+          "id": "svt-skane-97",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Brand i lägenhetshus i Kristianstad – kvinna avliden",
@@ -123,7 +216,7 @@
           "paywall": false
         },
         {
-          "id": "p4-kristianstad-28",
+          "id": "p4-kristianstad-95",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Äldre kvinna död efter brand – började i köket",
@@ -133,7 +226,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-13",
+          "id": "aftonbladet-81",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kvinna död i lägenhetsbrand",
@@ -145,14 +238,14 @@
       ]
     },
     {
-      "id": "k-ekot-124",
+      "id": "k-ekot-191",
       "sources": 3,
       "latest": "2026-12-03T04:28:24.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/7f5b6081-e82c-4f2a-b67b-ad2d1f91c0f3.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-124",
+          "id": "ekot-191",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Riksbanken lade 16 000 på it-chefens plats på topplista",
@@ -162,7 +255,7 @@
           "paywall": false
         },
         {
-          "id": "svd-123",
+          "id": "svd-190",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Riksbanken betalade för chefs plats på topplista",
@@ -172,7 +265,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-108",
+          "id": "expressen-175",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Riksbanken betalade för it-chefs plats på topplista",
@@ -184,14 +277,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-111",
+      "id": "k-aftonbladet-178",
       "sources": 3,
       "latest": "2026-12-03T04:20:02.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/2250c86fa042ad2e96adcae4eeba2ce485431d1da4d0f11693b01514667c0df4",
       "versions": [
         {
-          "id": "svt-utrikes-222",
+          "id": "svt-utrikes-289",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Kongressen godkänner släpp av fler Epsteinfiler",
@@ -201,7 +294,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-211",
+          "id": "ekot-278",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ny lag gör det möjligt släppa fler Epstein-dokument",
@@ -211,7 +304,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-111",
+          "id": "aftonbladet-178",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Epsteins dödsbo i miljonförlikning",
@@ -223,53 +316,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-280",
-      "sources": 3,
-      "latest": "2026-12-02T21:01:57.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/99a2242f-0110-36c1-b37d-fcb83179d098?format=auto&w=1000&s=d5a47b551d16767530127af12f98cba71710ee36",
-      "versions": [
-        {
-          "id": "aftonbladet-280",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Rödgröna styret i Göteborg bryter med Centern",
-          "summary": "Det rödgröna styret i Göteborg bryter sitt samarbete med Centerpartiet.",
-          "link": "https://www.aftonbladet.se/nyheter/a/qOAk9E/rodgrona-styret-i-goteborg-bryter-med-centern?utm_medium=rss",
-          "date": "2026-12-02T14:03:41.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-269",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Styret i Göteborg bryter med C",
-          "summary": "Rödgröna styret i Göteborg: ”Sorg”",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=76dbb41c-2c9e-4e20-bb06-390c6af2d359",
-          "date": "2026-12-02T15:04:32.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-157",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Går till attack efter S beslut: ”Agerar i affekt”",
-          "summary": "Göteborgs rödgröna styre bryter med Centerpartiet efter att partiet släppt fram Ulf Kristersson…",
-          "link": "https://www.svd.se/a/oMA74j/rodgrona-styret-i-goteborg-bryter-med-centerpartiet?utm_medium=rss",
-          "date": "2026-12-02T21:01:57.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-dn-256",
+      "id": "k-dn-323",
       "sources": 3,
       "latest": "2026-12-02T20:30:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/bc8a0873-6d96-4514-b2e6-f57d2bbf1a21.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-256",
+          "id": "dn-323",
           "source": "DN",
           "color": "#0f4c81",
           "title": "November första månaden hittills med två graders uppvärmning",
@@ -279,7 +333,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-202",
+          "id": "svt-inrikes-269",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Två graders global uppvärmning för första månaden någonsin",
@@ -289,7 +343,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-165",
+          "id": "ekot-232",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Varmaste november någonsin – högst uppmätta globalt",
@@ -301,14 +355,14 @@
       ]
     },
     {
-      "id": "k-dn-357",
+      "id": "k-dn-424",
       "sources": 3,
       "latest": "2026-12-02T19:09:56.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.44/0.37/372560cd2841600ffd65054c977b814dca49e887be2819186f6b3e5e1de7db1f",
       "versions": [
         {
-          "id": "svt-utrikes-369",
+          "id": "svt-utrikes-436",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Rubio varnar för att kriget kan sprida sig: ”Mycket allvarligt”",
@@ -318,7 +372,7 @@
           "paywall": false
         },
         {
-          "id": "dn-357",
+          "id": "dn-424",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Rubio: Finns tecken att kriget är på väg att sprida sig",
@@ -328,7 +382,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-185",
+          "id": "expressen-252",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Marco Rubio varnar: Kriget riskerar att sprida sig",
@@ -340,14 +394,59 @@
       ]
     },
     {
-      "id": "k-dn-313",
+      "id": "k-aftonbladet-482",
+      "sources": 3,
+      "latest": "2026-12-02T13:47:02.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/a4c0726c-96a4-4e75-a79f-7a04fd1901fa.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-483",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Malmer Stenergard om att lämna politiken: ”Svårt”",
+          "summary": "Utrikesminister Maria Malmer Stenergard (M) lämnar politiken, det meddelade hon på sociala medier i går. Under onsdagen mötte hon media i Bryssel inför Natos utrikesministermöte. ”Det är ingen hemlighet att det är en svår tid att verka i som utrikesminister, det är väldigt krävande.",
+          "link": "https://www.sverigesradio.se/artikel/9354252",
+          "date": "2026-12-02T07:38:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-482",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Malmer Stenergard: Har gett allt",
+          "summary": "Utrikesminister Maria Malmer Stenergard (M) har meddelat att hon lämnar politiken.",
+          "link": "https://www.aftonbladet.se/nyheter/a/7PKqp3/malmer-stenergard-har-gett-allt?utm_medium=rss",
+          "date": "2026-12-02T07:42:28.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "nsk-354",
+          "source": "Norra Skåne",
+          "color": "#6a4c93",
+          "title": "Maria Malmer Stenergard kommer att lämna ett tomrum",
+          "summary": "När Maria Malmer Stenergard lämnar politiken förlorar Sverige en stark röst för Ukraina och Skåne mister en representant i regeringen.",
+          "link": "https://www.nsk.se/ledare/maria-malmer-stenergard-kommer-att-lamna-ett-tomrum/",
+          "date": "2026-12-02T13:47:02.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "Kristianstadsbladet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-dn-380",
       "sources": 3,
       "latest": "2026-12-02T12:54:19.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/93f68ba1-00ad-4f80-a8f9-b4abe1a1b9cf.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-313",
+          "id": "dn-380",
           "source": "DN",
           "color": "#0f4c81",
           "title": "VM-silver till Sara Junevik: ”En dröm som går i uppfyllelse”",
@@ -357,7 +456,7 @@
           "paywall": true
         },
         {
-          "id": "svt-sport-312",
+          "id": "svt-sport-379",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Första VM-medaljen för Sara Junevik: ”Helt otroligt”",
@@ -367,7 +466,7 @@
           "paywall": false
         },
         {
-          "id": "svd-304",
+          "id": "svd-371",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Svensk silversuccé i VM: ”Kommer börja gråta”",
@@ -379,14 +478,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-393",
+      "id": "k-aftonbladet-460",
       "sources": 3,
       "latest": "2026-12-02T10:36:34.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/6319f201-e24c-311b-a1b9-c90383c7db6f?format=auto&w=1000&s=8980d3547faa15dcc76fbc8b1945a62f90396ebb",
       "versions": [
         {
-          "id": "aftonbladet-393",
+          "id": "aftonbladet-460",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Flera begärs häktade för hotellmord",
@@ -396,7 +495,7 @@
           "paywall": false
         },
         {
-          "id": "svd-391",
+          "id": "svd-458",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Tre begärs häktade för hotellmord",
@@ -406,7 +505,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-355",
+          "id": "expressen-422",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Tre begärs häktade misstänkta för hotellmord",
@@ -418,43 +517,72 @@
       ]
     },
     {
-      "id": "k-dn-15",
+      "id": "k-ekot-33",
       "sources": 2,
-      "latest": "2026-12-03T09:03:18.000Z",
+      "latest": "2026-12-03T11:28:23.000Z",
       "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/2ec3bf79-8ff5-4d44-bc15-88add3a00b64.jpeg?crop=2554%2C1434%2Cx0%2Cy0",
+      "image": "https://image-api.sr.se/v1/static/AA/83/197e45d0-e2ab-4704-9889-145c01d32f5d.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "expressen-27",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "SD:s besked om budgeten – nobbar M, KD och L",
-          "summary": "SD nobbar budgeten från M, KD och L. Det innebär att den nya regeringens budget riskerar att falla. I stället vill partiet förhandla med den blågröna regeringen om en ändringsbudget, skriver Henrik Vinge (SD) på Expressen debatt.",
-          "link": "https://www.expressen.se/nyheter/politik/sds-besked-om-budgeten-nobbar-m-kd-och-l/",
-          "date": "2026-12-03T08:29:59.000Z",
+          "id": "ekot-33",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Svenska kraftnät: Pausar stora elanslutningar",
+          "summary": "Svenska kraftnät har beslutat att pausa alla nya besked om tillstånd till större elanvändare (över 50 Megawatt) som vill ansluta sig till elnätet. Bakgrunden är bland annat de många datacenter som vill etablera sig och som riskerar driva upp elpriset kraftigt.",
+          "link": "https://www.sverigesradio.se/artikel/9355149",
+          "date": "2026-12-03T11:00:00.000Z",
           "paywall": false
         },
         {
-          "id": "dn-15",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Sverigedemokraterna: Röstar inte på budgeten från M, KD och L",
-          "summary": "Sverigedemokraterna tänker rösta nej till budgeten från M, KD och L. I stället ska partiet rösta på övergångsbudgeten, meddelar Henrik Vinge på Expressen Debatt. – Det förslag som de tre regeringspartierna M, KD och L lägger fram är helt enkelt för dåligt, säger han till DN.",
-          "link": "https://www.dn.se/sverige/sverigedemokraterna-rostar-inte-pa-budgeten-fran-m-kd-och-l/",
-          "date": "2026-12-03T09:03:18.000Z",
+          "id": "svd-25",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Beskedet: Stora anslutningar till elnätet pausas",
+          "summary": "Svenska kraftnät pausar alla nya större anslutningar till elnätet fram till nästa…",
+          "link": "https://www.svd.se/a/OyQlVA/beskedet-stora-anslutningar-till-elnatet-pausas?utm_medium=rss",
+          "date": "2026-12-03T11:28:23.000Z",
           "paywall": true
         }
       ]
     },
     {
-      "id": "k-aftonbladet-51",
+      "id": "k-dn-50",
+      "sources": 2,
+      "latest": "2026-12-03T10:34:53.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/b395dd71-9cde-4f15-aa13-bdaeccdb22b7.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-50",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Hovrätten dömer aktivister för skadegörelse på Nationalmuseum",
+          "summary": "Förra året friade Stockholms tingsrätt de sex aktivister som stått åtalade för skadegörelse efter en klimataktion på Nationalmuseum 2023. Nu döms fem av dem för skadegörelse i Svea hovrätt. En döms för medhjälp till skadegörelse. Påföljden blir villkorlig dom och skadestånd.",
+          "link": "https://www.dn.se/kultur/hovratten-domer-aktivister-for-skadegorelse-pa-nationalmuseum/",
+          "date": "2026-12-03T10:31:30.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svd-48",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Klimataktivister döms efter konstattack",
+          "summary": "Hovrätten ändrar tingsrättens friande dom och dömer sex klimataktivister som stått åtalade för…",
+          "link": "https://www.svd.se/a/j3BwAw/klimataktivister-doms-efter-konstattack?utm_medium=rss",
+          "date": "2026-12-03T10:34:53.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-118",
       "sources": 2,
       "latest": "2026-12-03T06:54:22.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/8973d670-cf38-4ac0-8880-d636f54ad64f.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-128",
+          "id": "expressen-195",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Uppgifter: Trump har frågat allierade om potentiella ersättare för Hegseth",
@@ -464,7 +592,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-51",
+          "id": "aftonbladet-118",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Källor: Trump letar ersättare till Hegseth",
@@ -476,14 +604,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-100",
+      "id": "k-aftonbladet-167",
       "sources": 2,
       "latest": "2026-12-03T06:13:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c6fd128b-57a8-36db-9263-2792dd32b0d5?format=auto&w=1000&s=8e5eb31e39baed9e872c4e8269790aaff1370348",
       "versions": [
         {
-          "id": "aftonbladet-100",
+          "id": "aftonbladet-167",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nära 4 000 dödförklaras i Nepal",
@@ -493,7 +621,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-62",
+          "id": "ekot-129",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Myndigheter: Över 5 300 döda i Nepal",
@@ -505,14 +633,14 @@
       ]
     },
     {
-      "id": "k-expressen-78",
+      "id": "k-expressen-145",
       "sources": 2,
       "latest": "2026-12-03T05:31:37.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-78",
+          "id": "expressen-145",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Person hittad död efter bilbrand utanför Sjöbo",
@@ -522,7 +650,7 @@
           "paywall": false
         },
         {
-          "id": "svt-skane-76",
+          "id": "svt-skane-143",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Person död efter trafikolycka utanför Sjöbo",
@@ -534,14 +662,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-129",
+      "id": "k-aftonbladet-196",
       "sources": 2,
       "latest": "2026-12-02T23:32:16.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.28/0.35/8527146d83a17681b03864d6e9fe5093aadf1961deddb8b7b3804a632b0bef43",
       "versions": [
         {
-          "id": "svt-utrikes-141",
+          "id": "svt-utrikes-208",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Domstol ger nytt grönt ljus för arkebusering av Fort Hood-skytten",
@@ -551,7 +679,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-129",
+          "id": "aftonbladet-196",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Uppmärksammad avrättning fastställd",
@@ -566,14 +694,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-327",
+      "id": "k-aftonbladet-394",
       "sources": 2,
       "latest": "2026-12-02T23:16:40.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/6a1c64db-fc97-364b-ae5d-7f04d7659d25?format=auto&w=1000&s=dccaf840f8628bd5c9dc142ee6915bf0f551eb5a",
       "versions": [
         {
-          "id": "aftonbladet-327",
+          "id": "aftonbladet-394",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "USA: Kina har testat rymdvapen",
@@ -583,7 +711,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-131",
+          "id": "expressen-198",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kina har testat nytt rymdvapen",
@@ -595,14 +723,46 @@
       ]
     },
     {
-      "id": "k-aftonbladet-402",
+      "id": "k-aftonbladet-280",
+      "sources": 2,
+      "latest": "2026-12-02T17:43:43.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/5453c118-f4b2-45fe-893a-96575909d0d5.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-309",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Power varnar svenska kunder efter hackerattack",
+          "summary": "Elektronikkedjan Power varnar svenska kunder efter ett dataintrång hos företaget som skickar ut kedjans recensionsmejl. Power uppger att hackarna kommit åt 60 000 av företagets kunders mejladresser i dataintrånget. Samma intrång har drabbat butikskedjor i flera länder.",
+          "link": "https://www.sverigesradio.se/artikel/9354863",
+          "date": "2026-12-02T16:25:00.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "aftonbladet-280",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Power varnar: Kunduppgifter har läckt",
+          "summary": "Elektronikkedjan Power varnar sina svenska kunder för att uppgifter om dem har läckt ut i ett…",
+          "link": "https://www.aftonbladet.se/nyheter/a/0vK3W0/power-varnar-kunduppgifter-har-lackt?utm_medium=rss",
+          "date": "2026-12-02T17:43:43.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-469",
       "sources": 2,
       "latest": "2026-12-02T15:28:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/d2376c8f-d47a-39d0-9fa5-8516e21a4630?format=auto&w=1000&s=4ac8567f9329ac00ac981790fae10a279ec0524f",
       "versions": [
         {
-          "id": "aftonbladet-402",
+          "id": "aftonbladet-469",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Norge redo för rysk rusning i norr",
@@ -612,7 +772,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-262",
+          "id": "ekot-329",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Norsk gränspolis gör sig redo för ökad trafik från Ryssland",
@@ -624,14 +784,14 @@
       ]
     },
     {
-      "id": "k-dn-303",
+      "id": "k-dn-370",
       "sources": 2,
       "latest": "2026-12-02T13:09:15.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/31884d88-0a09-4dc3-8b82-bdcb2871b2f4.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-303",
+          "id": "dn-370",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Zara Larsson, Drake och Bad Bunny – här är årets mest lyssnade musik på Spotify",
@@ -641,7 +801,7 @@
           "paywall": true
         },
         {
-          "id": "svd-301",
+          "id": "svd-368",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Här är årets mest lyssnade musik på Spotify",
@@ -653,14 +813,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-325",
+      "id": "k-aftonbladet-392",
       "sources": 2,
       "latest": "2026-12-02T11:45:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/2afc5122-a2a4-3902-b929-2c5ed6bd218b?format=auto&w=1000&s=67b638274f869dd0da0ffcbf40ca73e9146431eb",
       "versions": [
         {
-          "id": "aftonbladet-325",
+          "id": "aftonbladet-392",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "S rasar mot Vattenfalls försäljning",
@@ -673,7 +833,7 @@
           ]
         },
         {
-          "id": "ekot-322",
+          "id": "ekot-389",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Forskaren: Riskfyllt att sälja fjärrvärmen till utlandet",
@@ -685,14 +845,14 @@
       ]
     },
     {
-      "id": "k-expressen-395",
+      "id": "k-expressen-462",
       "sources": 2,
       "latest": "2026-12-02T10:34:53.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/251c5a51-b6d9-4cb0-b684-0c276e3c5d8a.jpeg?crop=2542%2C1430%2Cx0%2Cy5",
       "versions": [
         {
-          "id": "expressen-395",
+          "id": "expressen-462",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Sminkjätten Lyko varslar",
@@ -702,7 +862,7 @@
           "paywall": false
         },
         {
-          "id": "svd-356",
+          "id": "svd-423",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Varslar och lägger ner: ”Jättetuffa besked”",
@@ -714,14 +874,14 @@
       ]
     },
     {
-      "id": "k-expressen-429",
+      "id": "k-expressen-496",
       "sources": 2,
       "latest": "2026-12-02T06:55:50.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/9a8fe4c4-e033-4dd5-a9db-db2586e77bf3.jpeg?crop=1429%2C804%2Cx3%2Cy778",
       "versions": [
         {
-          "id": "expressen-429",
+          "id": "expressen-496",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Stopp på gröna linjen",
@@ -731,7 +891,7 @@
           "paywall": false
         },
         {
-          "id": "svd-428",
+          "id": "svd-495",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Stopp på gröna linjen under morgonrusningen",
@@ -743,14 +903,14 @@
       ]
     },
     {
-      "id": "k-ekot-494",
+      "id": "k-ekot-561",
       "sources": 2,
       "latest": "2026-12-02T01:35:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/dff7c320-efd3-3968-89b0-981f9223beeb?format=auto&w=1000&s=b93727303fac896c41c228973dabe4205066ae67",
       "versions": [
         {
-          "id": "svd-497",
+          "id": "svd-564",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Microsoftstrulet kan kosta miljarder",
@@ -760,7 +920,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-494",
+          "id": "ekot-561",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Störningarna i Outlook kan kosta Microsoft miljarder",
@@ -772,14 +932,14 @@
       ]
     },
     {
-      "id": "k-dn-ekonomi-496",
+      "id": "k-dn-ekonomi-563",
       "sources": 2,
       "latest": "2026-12-02T00:12:04.000Z",
       "category": "Ekonomi",
       "image": "https://akamai.vgc.no/v2/images/09e75741-6a79-3afa-89d4-fc969afb71f8?format=auto&w=1000&s=0609cfcde29f43c1d5de10bccabfa28c1502540a",
       "versions": [
         {
-          "id": "svd-505",
+          "id": "svd-572",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Buffett död – hade ”vanor som en sexåring”",
@@ -789,7 +949,7 @@
           "paywall": true
         },
         {
-          "id": "dn-ekonomi-496",
+          "id": "dn-ekonomi-563",
           "source": "DN Ekonomi",
           "color": "#0f4c81",
           "title": "Hans Strandberg: ”Oraklet från Omaha” byggde framgång på tålamod",
@@ -801,14 +961,14 @@
       ]
     },
     {
-      "id": "k-dn-503",
+      "id": "k-dn-570",
       "sources": 2,
       "latest": "2026-12-01T23:53:08.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/8ef31d5e-0173-4676-86a0-941017fba0cc.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-503",
+          "id": "dn-570",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Warren Buffett är död – blev 96 år",
@@ -822,7 +982,7 @@
           ]
         },
         {
-          "id": "expressen-498",
+          "id": "expressen-565",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Investeraren Warren Buffett är död – blev 96 år",
@@ -834,14 +994,14 @@
       ]
     },
     {
-      "id": "k-nsk-524",
+      "id": "k-nsk-591",
       "sources": 2,
       "latest": "2026-12-01T21:50:06.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/ba/d9361464-3295-413e-ab14-8402b7e63517.jpg?width=600",
       "versions": [
         {
-          "id": "nsk-524",
+          "id": "nsk-591",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Sverige tog ett stort kliv mot VM: ”Jätteskönt”",
@@ -854,7 +1014,7 @@
           ]
         },
         {
-          "id": "svd-519",
+          "id": "svd-586",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Sverige tar ett stort kliv mot VM",
@@ -866,14 +1026,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-531",
+      "id": "k-aftonbladet-598",
       "sources": 2,
       "latest": "2026-12-01T21:16:23.000Z",
       "category": "Lokalt",
       "image": "https://akamai.vgc.no/v2/images/47052f65-bbf8-3f1e-acba-6289869f24b2?format=auto&w=1000&s=943d5e7f83700d513ccdf25e5685a9bceddce0ff",
       "versions": [
         {
-          "id": "aftonbladet-531",
+          "id": "aftonbladet-598",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kvinna hotad på restaurang – två män gripna",
@@ -883,7 +1043,7 @@
           "paywall": false
         },
         {
-          "id": "svt-skane-526",
+          "id": "svt-skane-593",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Två män gripna i Malmö – ska ha hotat kvinna",
