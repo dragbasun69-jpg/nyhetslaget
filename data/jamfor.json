@@ -1,15 +1,74 @@
 {
-  "updated": "2026-12-04T20:59:29.721Z",
+  "updated": "2026-12-04T21:59:59.263Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-95",
+      "id": "k-aftonbladet-70",
+      "sources": 5,
+      "latest": "2026-12-04T21:47:00.000Z",
+      "category": "Sverige",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.48/0.39/006fa78ac3a6b43c310af3c850bf2ad1b992d1fc9ca5326976fa2549827351d0",
+      "versions": [
+        {
+          "id": "svt-utrikes-74",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Tidigare Trump-rådgivaren John Bolton döms",
+          "summary": "I juni erkände Trumps tidigare säkerhetsrådgivare John Bolton att han hanterat hemligstämplade uppgifter felaktigt. Nu döms han till sex månaders fängelse, rapporterar AP.",
+          "link": "https://www.svt.se/nyheter/utrikes/tidigare-trump-radgivaren-john-bolton-doms",
+          "date": "2026-12-04T18:30:56.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-70",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Trumps förre rådgivare dömd till fängelse",
+          "summary": "President Donald Trumps tidigare säkerhetsrådgivare John Bolton har dömts till sex månaders fängelse…",
+          "link": "https://www.aftonbladet.se/nyheter/a/wdeXvP/trumps-forre-radgivare-domd-till-fangelse?utm_medium=rss",
+          "date": "2026-12-04T18:40:02.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-45",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Tidigare Trump-toppen får fängelse",
+          "summary": "John Bolton får fängelse",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=6985c8e5-0435-4ac5-a61c-87d841f482d5",
+          "date": "2026-12-04T19:58:44.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-26",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Karl Dalén: Straffet mot Bolton är hårt – men begripligt",
+          "summary": "WASHINGTON. Presidenten är inte skyldig till allt som händer med hans fiender. Att Trumps förre säkerhetsrådgivare John Bolton döms till sex månaders fängelse för att ha slarvat med hemligstämplad information är framför allt ett utfall av hans egen ovarsamhet.",
+          "link": "https://www.dn.se/varlden/karl-dalen-straffet-mot-bolton-ar-hart-men-begripligt/",
+          "date": "2026-12-04T20:48:34.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-1",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Trumps tidigare säkerhetsrådgivare döms till fängelse",
+          "summary": "USA:s president Donald Trumps tidigare säkerhetsrådgivare John Bolton har dömts till sex månaders fängelse, rapporterar AP. Han erkände i somras att han förvarat hemliga dokument hemma och delat information med anhöriga. Bolton har på senare år blivit en skarp Trumpkritiker.",
+          "link": "https://www.sverigesradio.se/artikel/9356716",
+          "date": "2026-12-04T21:47:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-111",
       "sources": 5,
       "latest": "2026-12-04T16:56:05.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-234",
+          "id": "expressen-250",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Överens om budgeten",
@@ -19,7 +78,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-225",
+          "id": "ekot-241",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Gamla Tidöpartierna överens: Röstar på övergångsbudgeten",
@@ -29,7 +88,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-170",
+          "id": "svt-inrikes-186",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "M, L, KD och SD överens om övergångsbudgeten",
@@ -39,7 +98,7 @@
           "paywall": false
         },
         {
-          "id": "svd-118",
+          "id": "svd-134",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Uppgift: C drog sig ur förhandling om budget",
@@ -49,7 +108,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-95",
+          "id": "aftonbladet-111",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Uppgifter: Stor budgetspricka – Ådahl vägrar förhandla",
@@ -61,63 +120,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-54",
-      "sources": 4,
-      "latest": "2026-12-04T20:48:34.000Z",
-      "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.48/0.39/006fa78ac3a6b43c310af3c850bf2ad1b992d1fc9ca5326976fa2549827351d0",
-      "versions": [
-        {
-          "id": "svt-utrikes-58",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Tidigare Trump-rådgivaren John Bolton döms",
-          "summary": "I juni erkände Trumps tidigare säkerhetsrådgivare John Bolton att han hanterat hemligstämplade uppgifter felaktigt. Nu döms han till sex månaders fängelse, rapporterar AP.",
-          "link": "https://www.svt.se/nyheter/utrikes/tidigare-trump-radgivaren-john-bolton-doms",
-          "date": "2026-12-04T18:30:56.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-54",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Trumps förre rådgivare dömd till fängelse",
-          "summary": "President Donald Trumps tidigare säkerhetsrådgivare John Bolton har dömts till sex månaders fängelse…",
-          "link": "https://www.aftonbladet.se/nyheter/a/wdeXvP/trumps-forre-radgivare-domd-till-fangelse?utm_medium=rss",
-          "date": "2026-12-04T18:40:02.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-29",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Tidigare Trump-toppen får fängelse",
-          "summary": "John Bolton får fängelse",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=6985c8e5-0435-4ac5-a61c-87d841f482d5",
-          "date": "2026-12-04T19:58:44.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-5",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Karl Dalén: Straffet mot Bolton är hårt – men begripligt",
-          "summary": "WASHINGTON. Presidenten är inte skyldig till allt som händer med hans fiender. Att Trumps förre säkerhetsrådgivare John Bolton döms till sex månaders fängelse för att ha slarvat med hemligstämplad information är framför allt ett utfall av hans egen ovarsamhet.",
-          "link": "https://www.dn.se/varlden/karl-dalen-straffet-mot-bolton-ar-hart-men-begripligt/",
-          "date": "2026-12-04T20:48:34.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-dn-168",
+      "id": "k-dn-184",
       "sources": 4,
       "latest": "2026-12-04T15:59:00.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/924bcbba3d4a49a1810b057f9221839acce0be4b046953550912d23815c4d79d",
       "versions": [
         {
-          "id": "svt-skane-291",
+          "id": "svt-skane-307",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Malmöpolitikern Niels Paarup-Petersen (C) blir kulturminister",
@@ -127,7 +137,7 @@
           "paywall": false
         },
         {
-          "id": "svd-273",
+          "id": "svd-289",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Nye ministern: ”Inte här för att kulturkriga”",
@@ -141,7 +151,7 @@
           ]
         },
         {
-          "id": "dn-168",
+          "id": "dn-184",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Leo Gerdén: Någon lär behöva sätta munkavle på nya ministern",
@@ -151,7 +161,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-129",
+          "id": "ekot-145",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Kulturminister: Niels Paarup-Petersen (C)",
@@ -163,14 +173,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-373",
+      "id": "k-aftonbladet-389",
       "sources": 4,
       "latest": "2026-12-04T15:36:55.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/nLABEB.png",
       "versions": [
         {
-          "id": "aftonbladet-373",
+          "id": "aftonbladet-389",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "”Nödsituation” på rysk atomanläggning – fem döda",
@@ -180,7 +190,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-323",
+          "id": "svt-utrikes-339",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Nödläge på rysk kärnvapenanläggning – fem döda",
@@ -190,7 +200,7 @@
           "paywall": false
         },
         {
-          "id": "svd-313",
+          "id": "svd-329",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "”Nödsituation” på rysk atomanläggning",
@@ -200,7 +210,7 @@
           "paywall": true
         },
         {
-          "id": "dn-137",
+          "id": "dn-153",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Fem döda efter explosion med ”allvarliga konsekvenser” på rysk kärnanläggning",
@@ -212,14 +222,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-336",
+      "id": "k-aftonbladet-352",
       "sources": 4,
       "latest": "2026-12-04T13:59:35.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/07ae2db6-4e8c-430f-88e9-65e96d57066f.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-350",
+          "id": "ekot-366",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Uppgifter: Forskaren Andreas Malm gripen i Frankrike",
@@ -229,7 +239,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-336",
+          "id": "aftonbladet-352",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Svensk aktivist gripen i Frankrike",
@@ -239,7 +249,7 @@
           "paywall": false
         },
         {
-          "id": "svd-334",
+          "id": "svd-350",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Uppgifter: Svensk aktivist gripen i Frankrike",
@@ -249,7 +259,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-175",
+          "id": "expressen-191",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Svenske aktivisten Andreas Malm gripen i Frankrike",
@@ -261,14 +271,14 @@
       ]
     },
     {
-      "id": "k-ekot-68",
+      "id": "k-ekot-84",
       "sources": 3,
       "latest": "2026-12-04T19:11:15.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svt-utrikes-70",
+          "id": "svt-utrikes-86",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Åtta skadade i skjutning i USA",
@@ -278,17 +288,17 @@
           "paywall": false
         },
         {
-          "id": "ekot-68",
+          "id": "ekot-84",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Skjutning i USA – tre barn skadade",
-          "summary": "Minst åtta personer har skadats i en skjutning i Houston, Texas, rapporterar lokala medier. Minst fyra av de skadade ska vara poliser, och tre av dem barn. Gärningsmannen har dödats av polis.",
+          "summary": "I USA har minst åtta personer skadats i en skjutning i Houston, Texas, rapporterar Fox News. Minst fyra av de skadade ska vara poliser, och tre av dem barn. Gärningsmannen har dödats av polis.",
           "link": "https://www.sverigesradio.se/artikel/9356665",
           "date": "2026-12-04T18:04:00.000Z",
           "paywall": false
         },
         {
-          "id": "expressen-45",
+          "id": "expressen-61",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Flera poliser skjutna i USA",
@@ -300,14 +310,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-61",
+      "id": "k-aftonbladet-77",
       "sources": 3,
       "latest": "2026-12-04T18:34:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/8ee34576-1fa5-4f6e-a0b5-5512cc13f06f.jpeg?crop=2557%2C1436%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-67",
+          "id": "expressen-83",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Jysk återkallar tomte – kan innehålla asbest",
@@ -317,7 +327,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-61",
+          "id": "aftonbladet-77",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tomte kan innehålla asbest – återkallas",
@@ -327,7 +337,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-57",
+          "id": "ekot-73",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Jysk återkallar dekorationstomte",
@@ -339,14 +349,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-255",
+      "id": "k-aftonbladet-271",
       "sources": 3,
       "latest": "2026-12-04T16:09:00.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.41/0.23/d34b912b85ea9d39b9a5a23bd9a1f48d153e7a5c726cdbb4ce17e5c9e561c8dd",
       "versions": [
         {
-          "id": "svt-sport-276",
+          "id": "svt-sport-292",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Nike Örbrink (KD) blir idrottsminister",
@@ -356,7 +366,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-255",
+          "id": "aftonbladet-271",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Hon blir idrottsminister – använde falskleg",
@@ -366,7 +376,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-116",
+          "id": "ekot-132",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Barn- och idrottsminister: Nike Örbrink (KD)",
@@ -378,14 +388,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-292",
+      "id": "k-aftonbladet-308",
       "sources": 3,
       "latest": "2026-12-04T15:18:40.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b1235207-b400-35c5-aae2-7a7e13dc6062?format=auto&w=1000&s=09c4f6ebf2f6c061f83506713cd22fa7d0360a62",
       "versions": [
         {
-          "id": "aftonbladet-292",
+          "id": "aftonbladet-308",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "De blir ministrar i Kristerssons nya regering",
@@ -395,7 +405,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-267",
+          "id": "expressen-283",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Ebba Busch blir utrikesminister – svarar om bilden",
@@ -405,7 +415,7 @@
           "paywall": false
         },
         {
-          "id": "svd-144",
+          "id": "svd-160",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "För första gången är Ebba Busch nervös",
@@ -417,14 +427,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-302",
+      "id": "k-aftonbladet-318",
       "sources": 3,
       "latest": "2026-12-04T08:30:21.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/4c4dd705-4a85-327b-af03-f25cd7dd5860?format=auto&w=1000&s=216e0d3d68ce4e39464bf1a9015bafb352dbbd27",
       "versions": [
         {
-          "id": "aftonbladet-302",
+          "id": "aftonbladet-318",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "”Bortglömt skaldjur” på årets Nobeltallrik",
@@ -434,7 +444,7 @@
           "paywall": false
         },
         {
-          "id": "svd-298",
+          "id": "svd-314",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Michelinkock lagar årets Nobelmiddag",
@@ -444,7 +454,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-297",
+          "id": "svt-inrikes-313",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "De lagar årets Nobelmat",
@@ -456,43 +466,43 @@
       ]
     },
     {
-      "id": "k-dn-177",
+      "id": "k-aftonbladet-29",
       "sources": 2,
-      "latest": "2026-12-04T20:31:55.000Z",
-      "category": "Sport",
-      "image": "https://static.bonniernews.se/ba/98dfd5ff-87ff-4685-a7db-a2e78b97a973.jpeg?io=1&width=1000",
+      "latest": "2026-12-04T21:09:00.000Z",
+      "category": "Sverige",
+      "image": "https://aftonbladet.se/monorepo-api/og/PvRme0.png",
       "versions": [
         {
-          "id": "dn-177",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Modos supertalang får chansen i JVM-truppen",
-          "summary": "Milan Sundström har stått för en succéartad höst för Modo i hockeyallsvenskan. Nu belönas 17-åringen med en plats i den svenska truppen till junior-VM.",
-          "link": "https://www.dn.se/sport/modos-supertalang-far-chansen-i-jvm-truppen/",
-          "date": "2026-12-04T13:55:41.000Z",
-          "paywall": true
+          "id": "aftonbladet-29",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Båt sjönk – över 20 migranter hittade döda",
+          "summary": "Minst 23 människor har omkommit sedan en båt med migranter förlist utanför Tunisiens östra…",
+          "link": "https://www.aftonbladet.se/nyheter/a/PvRme0/bat-sjonk-over-20-migranter-hittade-doda?utm_medium=rss",
+          "date": "2026-12-04T20:33:46.000Z",
+          "paywall": false
         },
         {
-          "id": "svt-sport-11",
-          "source": "SVT Sport",
-          "color": "#1a1a1a",
-          "title": "Togs ut till JVM-truppen – här sätter supertalangen rekord",
-          "summary": "Under fredagen presenterades supertalangen Milan Sundström i JVM-truppen. Senare samma kväll satte 17-åringen nytt rekord. Sundström har nu flest assist av en spelare under 18 år i hockeyallsvenskan.",
-          "link": "https://www.svt.se/sport/ishockey/togs-ut-till-jvm-truppen-har-satter-supertalangen-rekord",
-          "date": "2026-12-04T20:31:55.000Z",
+          "id": "ekot-15",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Minst 23 migranter har dött i Medelhavet",
+          "summary": "Minst 23 migranter har dött efter att en båt förlist utanför Tunisiens kust, rapporterar AFP. 14 personer har räddats, enligt tunisiska myndigheter, och sökinsatsen pågår. Tunisien är en vanlig startpunkt för migranter som försöker ta sig till Europa över Medelhavet.",
+          "link": "https://www.sverigesradio.se/artikel/9356708",
+          "date": "2026-12-04T21:09:00.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-ekot-44",
+      "id": "k-ekot-60",
       "sources": 2,
       "latest": "2026-12-04T19:13:00.000Z",
       "category": "Lokalt",
       "image": "https://image-api.sr.se/v1/static/AA/101/ca64dbd7-9196-4238-a6f4-dac65d456053.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "p4-kristianstad-236",
+          "id": "p4-kristianstad-252",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Skenande elpriser – pappersbruk stoppar produktionen",
@@ -502,7 +512,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-44",
+          "id": "ekot-60",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Högsta elpriserna i södra Sverige sedan 2022: ”Jättedyrt”",
@@ -514,14 +524,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-142",
+      "id": "k-aftonbladet-158",
       "sources": 2,
       "latest": "2026-12-04T17:46:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bd3a86ce-7bee-39b8-801c-e127c8ec4a36?format=auto&w=1000&s=cf7143742cd9185547ed3d822eff0bae5180de9d",
       "versions": [
         {
-          "id": "aftonbladet-142",
+          "id": "aftonbladet-158",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Djup kris i Osse: ”Vår organisation står på spel”",
@@ -534,7 +544,7 @@
           ]
         },
         {
-          "id": "ekot-79",
+          "id": "ekot-95",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "OSSE i kris – organisationen riskerar att lamslås",
@@ -546,14 +556,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-191",
+      "id": "k-aftonbladet-207",
       "sources": 2,
       "latest": "2026-12-04T16:38:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bb3cfaec-af36-31f4-b170-8739099be4bd?format=auto&w=1000&s=27463509427f59bedc7896401d5c50487d66c37e",
       "versions": [
         {
-          "id": "aftonbladet-191",
+          "id": "aftonbladet-207",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Israels Eisenkot: Goda nyheter kommer",
@@ -567,7 +577,7 @@
           ]
         },
         {
-          "id": "ekot-100",
+          "id": "ekot-116",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Netanyahus försök att behålla makten i Israel",
@@ -579,14 +589,14 @@
       ]
     },
     {
-      "id": "k-ekot-125",
+      "id": "k-ekot-141",
       "sources": 2,
       "latest": "2026-12-04T16:01:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/f962bc83-2dd5-4798-aa46-1e2c2dc8c6cb.jpeg?crop=2557%2C1439%2Cx0%2Cy124",
       "versions": [
         {
-          "id": "expressen-184",
+          "id": "expressen-200",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Nya C-ministern Magnus Demervalls kampanj: Fuck facket",
@@ -596,7 +606,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-125",
+          "id": "ekot-141",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Arbetsmarknadsminister: Magnus Demervall (C)",
@@ -608,14 +618,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-235",
+      "id": "k-aftonbladet-251",
       "sources": 2,
       "latest": "2026-12-04T15:56:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/0c949fc4-b19a-36c0-9407-48d843ea7461?format=auto&w=1000&s=6ac87f693a2c822e4a64e57aec12756800585a9c",
       "versions": [
         {
-          "id": "aftonbladet-235",
+          "id": "aftonbladet-251",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nya klimatministern: Inga illusioner om SD",
@@ -628,7 +638,7 @@
           ]
         },
         {
-          "id": "ekot-131",
+          "id": "ekot-147",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Miljö- och klimatminister: Emma Ytterell (C)",
@@ -640,14 +650,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-153",
+      "id": "k-aftonbladet-169",
       "sources": 2,
       "latest": "2026-12-04T15:01:53.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a7b7369a-1c8c-3bc1-ab32-03b2faf349d6?format=auto&w=1000&s=9efe06705a6e8409da24139976e483f1d73c4556",
       "versions": [
         {
-          "id": "aftonbladet-153",
+          "id": "aftonbladet-169",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "LO-basens hot mot nya ministern: ”Stort motstånd”",
@@ -657,7 +667,7 @@
           "paywall": false
         },
         {
-          "id": "svd-152",
+          "id": "svd-168",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "LO-basens hot: ”Då blir han inte långvarig”",
@@ -669,14 +679,14 @@
       ]
     },
     {
-      "id": "k-dn-515",
+      "id": "k-dn-531",
       "sources": 2,
       "latest": "2026-12-04T14:42:59.000Z",
       "category": "Sport",
       "image": "https://static.bonniernews.se/ba/54570be4-757d-4e60-bbc7-0099d3c407c4.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-515",
+          "id": "dn-531",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Pappa Ponsiluoma laddar om: ”Fantastisk vecka”",
@@ -686,7 +696,7 @@
           "paywall": true
         },
         {
-          "id": "svt-sport-161",
+          "id": "svt-sport-177",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Bakslag för Martin Ponsiluoma: ”Förvånad att det inte är bättre”",
@@ -698,14 +708,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-194",
+      "id": "k-aftonbladet-210",
       "sources": 2,
       "latest": "2026-12-04T13:27:23.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a01a8b1f-4b27-3657-a077-840d7885f26d?format=auto&w=1000&s=50a223e61e616bb5945f4c9999e6ce4965458b2c",
       "versions": [
         {
-          "id": "aftonbladet-194",
+          "id": "aftonbladet-210",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Schweiz vädjar: Hjälp oss identifiera alpmumie",
@@ -715,7 +725,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-188",
+          "id": "expressen-204",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Mumifierad man hittad i Alperna",
@@ -727,14 +737,14 @@
       ]
     },
     {
-      "id": "k-ekot-254",
+      "id": "k-ekot-270",
       "sources": 2,
       "latest": "2026-12-04T11:17:29.000Z",
       "category": "Världen",
       "image": "https://image-api.sr.se/v1/static/AA/83/8b8b99bd-a0ac-424d-aa84-c7369b11044b.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-254",
+          "id": "ekot-270",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Två svenskar gripna för mordplaner på Cypern",
@@ -747,7 +757,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-237",
+          "id": "svt-utrikes-253",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Svenskar häktade för mordplaner på Cypern",
@@ -759,14 +769,14 @@
       ]
     },
     {
-      "id": "k-dn-242",
+      "id": "k-dn-258",
       "sources": 2,
       "latest": "2026-12-04T11:02:51.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/c312bf6d92b69e680898936d5c192ebdc024c8426419d41c5605f4302b575e35",
       "versions": [
         {
-          "id": "svt-sport-274",
+          "id": "svt-sport-290",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Helsvensk pall – Victoria Carl utmanade in i det sista",
@@ -776,7 +786,7 @@
           "paywall": false
         },
         {
-          "id": "dn-242",
+          "id": "dn-258",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Ny svensk trippel – trots skandaltyskans jättelopp",
@@ -792,14 +802,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-271",
+      "id": "k-aftonbladet-287",
       "sources": 2,
       "latest": "2026-12-04T09:34:28.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-303",
+          "id": "expressen-319",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Magdalena Andersson: Ulf har ingen plan",
@@ -809,7 +819,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-271",
+          "id": "aftonbladet-287",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Andersson: ”Kristersson saknar plan”",
@@ -821,14 +831,14 @@
       ]
     },
     {
-      "id": "k-dn-312",
+      "id": "k-dn-328",
       "sources": 2,
       "latest": "2026-12-04T07:49:39.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/9247a3ba-6520-4786-a035-a3d68275c76a.jpeg?crop=1918%2C1080%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-364",
+          "id": "expressen-380",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Läkare åtalas för förberedelse till mord på sina två barn",
@@ -838,7 +848,7 @@
           "paywall": false
         },
         {
-          "id": "dn-312",
+          "id": "dn-328",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Läkare åtalas – planerat mord på sina barn",
@@ -850,14 +860,14 @@
       ]
     },
     {
-      "id": "k-expressen-318",
+      "id": "k-expressen-334",
       "sources": 2,
       "latest": "2026-12-04T07:35:35.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/aa49d9ed-c59a-3ff5-98f3-18de3b67edd4?format=auto&w=1000&s=f851327a6e8aa0784a038430bfc49f5504ba39f2",
       "versions": [
         {
-          "id": "svd-319",
+          "id": "svd-335",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Pourmokhtari vill städa bort ”välviljans rasism”",
@@ -867,7 +877,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-318",
+          "id": "expressen-334",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Romina Pourmokhtari slutar som klimatminister",
@@ -879,14 +889,14 @@
       ]
     },
     {
-      "id": "k-expressen-347",
+      "id": "k-expressen-363",
       "sources": 2,
       "latest": "2026-12-04T05:44:24.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80827",
       "versions": [
         {
-          "id": "svd-356",
+          "id": "svd-372",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Kraftig brand i Södertälje – förskola håller stängt",
@@ -896,7 +906,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-347",
+          "id": "expressen-363",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kraftig brand i Södertälje – förskola stänger",
@@ -908,14 +918,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-491",
+      "id": "k-aftonbladet-507",
       "sources": 2,
       "latest": "2026-12-03T18:24:26.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/02453a55-5f6d-323a-ae6d-a1fd0555ac27?format=auto&w=1000&s=e636a82ee5235f9fc2fc41e65b71efc1a3c2663b",
       "versions": [
         {
-          "id": "aftonbladet-491",
+          "id": "aftonbladet-507",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Extremväder lämnar dyr nota för Europa",
@@ -925,7 +935,7 @@
           "paywall": false
         },
         {
-          "id": "svd-482",
+          "id": "svd-498",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Dyr nota för extremväder i Europa",
@@ -933,38 +943,6 @@
           "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80819&utm_medium=rss",
           "date": "2026-12-03T18:24:26.000Z",
           "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-nsk-559",
-      "sources": 2,
-      "latest": "2026-12-03T15:28:50.000Z",
-      "category": "Lokalt",
-      "image": "https://image-api.sr.se/v1/static/AA/101/8463ade0-8175-45b5-92cb-c088c0ec0b5e.png?w=1200&h=675&q=75",
-      "versions": [
-        {
-          "id": "p4-kristianstad-596",
-          "source": "P4 Kristianstad",
-          "color": "#e85d04",
-          "title": "Attackerade valarbetare under dörrknackning – döms till rättspsyk",
-          "summary": "En man i 20-årsåldern från Bromölla döms till rättspsykiatrisk vård efter att ha misshandlat en 21-årig valarbetare hemmahörande i Lund. Misshandeln skedde i Bromölla när Socialdemokraterna var ute och knackade dörr inför valet. Mannen döms också för att ha bitit en polis i samband med gripandet.",
-          "link": "https://www.sverigesradio.se/artikel/9355471",
-          "date": "2026-12-03T13:58:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "nsk-559",
-          "source": "Norra Skåne",
-          "color": "#6a4c93",
-          "title": "Bromöllabon döms till rättspsyk – attackerade SSU-Theo",
-          "summary": "Valarbetaren Theo, 21, misshandlades i samband med en dörrknackning i Bromölla. Nu döms en man i 20-årsåldern för brottet samt för att ha bitit en polis. Bromöllabon döms till rättspsykiatrisk vård med särskild utskrivningsprövning. Han led av en allvarlig psykisk störning då han utförde attacken.",
-          "link": "https://www.nsk.se/bromolla/bromollabon-doms-till-rattspsyk-attackerade-ssu-theo/",
-          "date": "2026-12-03T15:28:50.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Kristianstadsbladet"
-          ]
         }
       ]
     }
