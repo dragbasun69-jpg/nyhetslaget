@@ -1,54 +1,64 @@
 {
-  "updated": "2026-12-04T07:36:39.133Z",
+  "updated": "2026-12-04T09:23:32.150Z",
   "clusters": [
     {
-      "id": "k-ekot-10",
-      "sources": 3,
-      "latest": "2026-12-04T07:04:00.000Z",
+      "id": "k-ekot-4",
+      "sources": 4,
+      "latest": "2026-12-04T09:11:00.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/c0045a89-8297-3719-8916-abfe5bd23437?format=auto&w=1000&s=d2e831fd3e61782123d4b5f643d32f0203e25fae",
+      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "svd-13",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Inflationen stiger – energipriser drar uppåt",
-          "summary": "Inflationen enligt måttet KPIF steg till 1,9 procent i november, upp från 1,1 procent i…",
-          "link": "https://www.svd.se/a/JnJR16/inflationen-stiger-energipriser-drar-uppat?utm_medium=rss",
-          "date": "2026-12-04T07:01:18.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svt-ekonomi-11",
-          "source": "SVT Ekonomi",
-          "color": "#1a1a1a",
-          "title": "Inflationen steg i november",
-          "summary": "Inflationen enligt KPIF steg till 1,9 procent i november, enligt preliminära siffror från SCB. I oktober låg KPIF på 1,1 procent. Förändringen ligger i linje med analytikernas förväntningar. – Det är den dyra elräkningen som är boven, säger SVT:s ekonomikommentator Alexander Norén.",
-          "link": "https://www.svt.se/nyheter/ekonomi/inflationen-i-november",
-          "date": "2026-12-04T07:01:35.000Z",
+          "id": "expressen-45",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Romina Pourmokhtari slutar som klimatminister",
+          "summary": "Får ny roll, enligt TT",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=c8171855-fd05-4afb-9f62-7b9adfdeba49",
+          "date": "2026-12-04T07:35:35.000Z",
           "paywall": false
         },
         {
-          "id": "ekot-10",
+          "id": "svt-inrikes-16",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Nya regeringen presenterad – här är alla nya ministrar",
+          "summary": "Statsminister Ulf Kristersson (M) har avgett sin regeringsförklaring och presenterat alla ministrar i den nya borgerliga fyrpartiregeringen.",
+          "link": "https://www.svt.se/nyheter/inrikes/nya-regeringen-presenterad-har-ar-alla-nya-ministrar",
+          "date": "2026-12-04T08:47:21.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-8",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Här är ministrarna i den nya regeringen",
+          "summary": "Under fredagen presenterade statsminister Ulf Kristersson (M) Sveriges nya regering.",
+          "link": "https://www.svd.se/a/KLylEy/alla-ministrar-i-den-nya-regeringen-ebba-busch-blir-utrikesminister?utm_medium=rss",
+          "date": "2026-12-04T09:06:32.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-4",
           "source": "Ekot",
           "color": "#1d4e89",
-          "title": "Inflationen steg till 1,9 procent i november",
-          "summary": "Inflationen steg till 1,9 procent i november, enligt måttet KPI. I oktober var inflationen 0,9 procent Det låg i linje med vad analytiker hade räknat med enligt Bloomberg.",
-          "link": "https://www.sverigesradio.se/artikel/9355901",
-          "date": "2026-12-04T07:04:00.000Z",
+          "title": "Kristersson (M) avlade regeringsförklaringen",
+          "summary": "Statsministern och moderatledaren Ulf Kristersson avlade på fredagen regeringsförklaringen. Flera nya ministrar presenterades, bland annat Romina Pourmokhtari (L) som lämnar sin tidigare roll som klimatminister och i stället blir integrations- och jämställdhetsministe.",
+          "link": "https://www.sverigesradio.se/artikel/9356037",
+          "date": "2026-12-04T09:11:00.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-22",
+      "id": "k-aftonbladet-62",
       "sources": 3,
       "latest": "2026-12-04T06:55:47.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/07ae2db6-4e8c-430f-88e9-65e96d57066f.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-36",
+          "id": "ekot-76",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Uppgifter: Forskaren Andreas Malm gripen i Frankrike",
@@ -58,7 +68,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-22",
+          "id": "aftonbladet-62",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Svensk aktivist gripen i Frankrike",
@@ -68,7 +78,7 @@
           "paywall": false
         },
         {
-          "id": "svd-19",
+          "id": "svd-60",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Uppgifter: Svensk aktivist gripen i Frankrike",
@@ -80,14 +90,14 @@
       ]
     },
     {
-      "id": "k-ekot-346",
+      "id": "k-ekot-386",
       "sources": 3,
       "latest": "2026-12-03T14:03:34.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/197e45d0-e2ab-4704-9889-145c01d32f5d.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-346",
+          "id": "ekot-386",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Svenska kraftnät: Pausar stora elanslutningar",
@@ -97,7 +107,7 @@
           "paywall": false
         },
         {
-          "id": "svd-338",
+          "id": "svd-378",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Stora anslutningar till elnätet pausas",
@@ -107,7 +117,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-278",
+          "id": "svt-inrikes-318",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Nya elanslutningar pausas: ”Risk för högre priser”",
@@ -119,14 +129,14 @@
       ]
     },
     {
-      "id": "k-ekot-302",
+      "id": "k-ekot-342",
       "sources": 3,
       "latest": "2026-12-03T12:58:45.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/128430e8-a9f3-3361-8095-286949563a0a?format=auto&w=1000&s=102d2efa2320feeacec4fd7a343e1654fe090a6c",
       "versions": [
         {
-          "id": "svd-306",
+          "id": "svd-346",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Högsta elpriset på flera år – företag släcker ner",
@@ -139,7 +149,7 @@
           ]
         },
         {
-          "id": "ekot-302",
+          "id": "ekot-342",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Elpriset rusar i söder – går över fem kronor",
@@ -149,7 +159,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-299",
+          "id": "svt-inrikes-339",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Jätterusning – högsta elpriset på flera år",
@@ -161,14 +171,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-410",
+      "id": "k-aftonbladet-450",
       "sources": 3,
       "latest": "2026-12-03T10:28:37.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/8535ab8b-b48e-3749-9876-15a0e1879953?format=auto&w=1000&s=df6818bba396b6dcff4633b3bdc40961b5d46fb1",
       "versions": [
         {
-          "id": "aftonbladet-410",
+          "id": "aftonbladet-450",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "SD nobbar borgerliga partiernas budget",
@@ -183,7 +193,7 @@
           ]
         },
         {
-          "id": "dn-397",
+          "id": "dn-437",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Sverigedemokraterna: Röstar inte på budgeten från M, KD och L",
@@ -193,7 +203,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-365",
+          "id": "svt-inrikes-405",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "SD nobbar borgerlig budget: ”För dålig”",
@@ -205,14 +215,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-395",
+      "id": "k-aftonbladet-435",
       "sources": 3,
       "latest": "2026-12-03T09:09:56.000Z",
       "category": "Lokalt",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svt-skane-411",
+          "id": "svt-skane-451",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Brand i lägenhetshus i Kristianstad – kvinna avliden",
@@ -222,7 +232,7 @@
           "paywall": false
         },
         {
-          "id": "p4-kristianstad-409",
+          "id": "p4-kristianstad-449",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Äldre kvinna död efter brand – började i köket",
@@ -232,7 +242,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-395",
+          "id": "aftonbladet-435",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kvinna död i lägenhetsbrand",
@@ -244,14 +254,14 @@
       ]
     },
     {
-      "id": "k-ekot-504",
+      "id": "k-ekot-544",
       "sources": 3,
       "latest": "2026-12-03T04:28:24.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/7f5b6081-e82c-4f2a-b67b-ad2d1f91c0f3.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-504",
+          "id": "ekot-544",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Riksbanken lade 16 000 på it-chefens plats på topplista",
@@ -261,7 +271,7 @@
           "paywall": false
         },
         {
-          "id": "svd-503",
+          "id": "svd-543",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Riksbanken betalade för chefs plats på topplista",
@@ -271,7 +281,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-488",
+          "id": "expressen-528",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Riksbanken betalade för it-chefs plats på topplista",
@@ -283,46 +293,136 @@
       ]
     },
     {
-      "id": "k-aftonbladet-3",
+      "id": "k-dn-9",
       "sources": 2,
-      "latest": "2026-12-04T07:35:35.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/d911681e-273f-3920-aeca-7e5cb481c3ee?format=auto&w=1000&s=5fbba705ebb3816a8979d00fa864501f51162f47",
+      "latest": "2026-12-04T09:11:02.000Z",
+      "category": "Lokalt",
+      "image": "https://static.bonniernews.se/ba/322b63d3-6137-4c10-812d-40a1b04c009a.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "aftonbladet-3",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Pourmokhtari slutar – får ny ministerpost",
-          "summary": "Den liberala profilen Romina Pourmokhtari lämnar jobbet som klimat- och miljöminister.",
-          "link": "https://www.aftonbladet.se/nyheter/a/nLAOWa/pourmokhtari-slutar-far-ny-ministerpost?utm_medium=rss",
-          "date": "2026-12-04T07:33:25.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
+          "id": "dn-9",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Detta är nya kulturministern Niels Paarup-Petersen",
+          "summary": "Niels Paarup-Petersen (C) blir kultur- och demokratiminister i den nya regeringen. Han efterträder Parisa Liljestrand (M) som blir infrastruktur- och bostadsminister. Paarup-Petersen har tidigare jobbat i Region Skåne, utbildningsutskottet och socialförsäkringsutskottet.",
+          "link": "https://www.dn.se/kultur/detta-ar-nya-kulturministern-niels-paarup-petersen/",
+          "date": "2026-12-04T09:06:03.000Z",
+          "paywall": true
         },
         {
-          "id": "expressen-2",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Romina Pourmokhtari slutar som klimatminister",
-          "summary": "Får ny roll, enligt TT",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=c8171855-fd05-4afb-9f62-7b9adfdeba49",
-          "date": "2026-12-04T07:35:35.000Z",
-          "paywall": false
+          "id": "nsk-3",
+          "source": "Norra Skåne",
+          "color": "#6a4c93",
+          "title": "Paarup-Petersen (C) ny kulturminister: ”Panik”",
+          "summary": "Centerpartisten Niels Paarup-Petersen blir Sveriges nya kulturminister. Tidigare kulturministern Parisa Liljestrand (M) blir i stället infrastrukturminister. – Det är en stor ära, det är den övergripande känslan. Och sen en smal känsla av panik, säger Paarup-Petersen till Sydsvenskan.",
+          "link": "https://www.nsk.se/noje/niels-paarup-petersen-c-ny-kulturminister/",
+          "date": "2026-12-04T09:11:02.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "Kristianstadsbladet"
+          ]
         }
       ]
     },
     {
-      "id": "k-expressen-33",
+      "id": "k-svd-25",
+      "sources": 2,
+      "latest": "2026-12-04T08:30:21.000Z",
+      "category": "Sverige",
+      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80836",
+      "versions": [
+        {
+          "id": "svd-25",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Michelinkock lagar årets Nobelmiddag",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80836&utm_medium=rss",
+          "date": "2026-12-04T08:27:12.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svt-inrikes-24",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "De lagar årets Nobelmat",
+          "summary": "Arv och innovation blir temat på årets Nobelfest. Michelinkocken Jacob Holmström och Frida Bäcke kommer att stå för det som serveras.",
+          "link": "https://www.svt.se/nyheter/inrikes/de-lagar-arets-nobelmat",
+          "date": "2026-12-04T08:30:21.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Aftonbladet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-dn-39",
+      "sources": 2,
+      "latest": "2026-12-04T07:49:39.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/9247a3ba-6520-4786-a035-a3d68275c76a.jpeg?crop=1918%2C1080%2Cx0%2Cy0",
+      "versions": [
+        {
+          "id": "expressen-90",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Läkare åtalas för förberedelse till mord på sina två barn",
+          "summary": "En läkare i 50-årsåldern åtalas för förberedelse till mord på sina två barn. Enligt åklagaren planerade kvinnan att döda barnen med hjälp av läkemedel.",
+          "link": "https://www.expressen.se/nyheter/sverige/lakare-atalas-for-forberedelse-till-mord-pa-sina-tva-barn/",
+          "date": "2026-12-04T05:02:06.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-39",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Läkare åtalas – planerat mord på sina barn",
+          "summary": "En kvinnlig läkare i Stockholmsområdet misstänks ha planerat mord på sina två barn. Nu åtalas hon för förberedelse till mord.",
+          "link": "https://www.dn.se/sverige/lakare-atalas-planerat-mord-pa-sina-barn/",
+          "date": "2026-12-04T07:49:39.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-99",
+      "sources": 2,
+      "latest": "2026-12-04T07:45:26.000Z",
+      "category": "Sverige",
+      "image": "https://aftonbladet.se/monorepo-api/og/nLABEB.png",
+      "versions": [
+        {
+          "id": "aftonbladet-99",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "”Nödsituation” på rysk atomanläggning – fem döda",
+          "summary": "En ”nödsituation med allvarliga konsekvenser” har uppstått på en kärnvapenanläggning i ryska Nizjnij…",
+          "link": "https://www.aftonbladet.se/nyheter/a/nLABEB/ryska-militarmal-uppges-skadade-i-dronarattack?utm_medium=rss",
+          "date": "2026-12-04T04:47:43.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-40",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "”Nödsituation” på rysk atomanläggning",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80832&utm_medium=rss",
+          "date": "2026-12-04T07:45:26.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-expressen-73",
       "sources": 2,
       "latest": "2026-12-04T05:44:24.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80827",
       "versions": [
         {
-          "id": "svd-42",
+          "id": "svd-82",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Kraftig brand i Södertälje – förskola håller stängt",
@@ -332,7 +432,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-33",
+          "id": "expressen-73",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kraftig brand i Södertälje – förskola stänger",
@@ -344,14 +444,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-384",
+      "id": "k-aftonbladet-424",
       "sources": 2,
       "latest": "2026-12-03T22:09:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bb173c49-96d2-376a-81ca-38113f49587c?format=auto&w=1000&s=8f2bffa64d499f6203618518e936ed44fa74e29c",
       "versions": [
         {
-          "id": "aftonbladet-384",
+          "id": "aftonbladet-424",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Myteri i israeliskt parti kan öppna för Eisenkot",
@@ -361,7 +461,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-105",
+          "id": "ekot-145",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Eisenkot redo bilda regering i Israel inom kort",
@@ -373,43 +473,14 @@
       ]
     },
     {
-      "id": "k-expressen-561",
-      "sources": 2,
-      "latest": "2026-12-03T20:59:15.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/18727807-f578-48ba-b184-71de417a4431.jpeg?crop=1918%2C1080%2Cx0%2Cy0",
-      "versions": [
-        {
-          "id": "expressen-561",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Kiev i lågor efter rysk attack – flera döda",
-          "summary": "Ny rysk attack • Ambassad och operahus träffade",
-          "link": "https://www.expressen.se/tv/nyheter/varlden/flera-doda-i-ryska-attacker-mot-kiev-",
-          "date": "2026-12-02T19:21:59.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-123",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Ambassader träffade – del av rysk strategi",
-          "summary": "Tyskland, Nederländerna och Storbritannien har fått sina ambassader skadade i ryska drönarattacker i…",
-          "link": "https://www.svd.se/a/GPa6L4/ambassader-i-kiev-traffade-expert-inte-otroligt-att-svenska-ambassaden-blir-mal?utm_medium=rss",
-          "date": "2026-12-03T20:59:15.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-287",
+      "id": "k-aftonbladet-327",
       "sources": 2,
       "latest": "2026-12-03T20:46:02.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c8e4eb76-8aed-3830-89cc-d89c451f6acb?format=auto&w=1000&s=c674b61103b94262914399258a7e8d3314eed12b",
       "versions": [
         {
-          "id": "aftonbladet-287",
+          "id": "aftonbladet-327",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trump: Nobelkommittén politiskt styrd",
@@ -419,7 +490,7 @@
           "paywall": false
         },
         {
-          "id": "dn-127",
+          "id": "dn-167",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Karin Eriksson: Därför är Trump skadeglad över norska Nobelkrisen",
@@ -431,14 +502,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-177",
+      "id": "k-aftonbladet-217",
       "sources": 2,
       "latest": "2026-12-03T18:24:26.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/02453a55-5f6d-323a-ae6d-a1fd0555ac27?format=auto&w=1000&s=e636a82ee5235f9fc2fc41e65b71efc1a3c2663b",
       "versions": [
         {
-          "id": "aftonbladet-177",
+          "id": "aftonbladet-217",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Extremväder lämnar dyr nota för Europa",
@@ -448,7 +519,7 @@
           "paywall": false
         },
         {
-          "id": "svd-168",
+          "id": "svd-208",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Dyr nota för extremväder i Europa",
@@ -460,14 +531,14 @@
       ]
     },
     {
-      "id": "k-nsk-245",
+      "id": "k-nsk-285",
       "sources": 2,
       "latest": "2026-12-03T15:28:50.000Z",
       "category": "Lokalt",
       "image": "https://image-api.sr.se/v1/static/AA/101/8463ade0-8175-45b5-92cb-c088c0ec0b5e.png?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "p4-kristianstad-282",
+          "id": "p4-kristianstad-322",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Attackerade valarbetare under dörrknackning – döms till rättspsyk",
@@ -477,7 +548,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-245",
+          "id": "nsk-285",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bromöllabon döms till rättspsyk – attackerade SSU-Theo",
@@ -492,14 +563,14 @@
       ]
     },
     {
-      "id": "k-dn-252",
+      "id": "k-dn-292",
       "sources": 2,
       "latest": "2026-12-03T15:09:05.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-288",
+          "id": "expressen-328",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Bluffannonser på Instagram och Facebook är olagliga",
@@ -509,7 +580,7 @@
           "paywall": false
         },
         {
-          "id": "dn-252",
+          "id": "dn-292",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Meta bryter mot EU-förordning när bluffannonser inte stoppas",
@@ -521,43 +592,14 @@
       ]
     },
     {
-      "id": "k-expressen-348",
-      "sources": 2,
-      "latest": "2026-12-03T10:58:32.000Z",
-      "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.48/0.37/42929863018ff28ea715a09a891b70a5c539c832365968d3692472db4924ceab",
-      "versions": [
-        {
-          "id": "svt-inrikes-356",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Inför regeringsförklaringen: Därför pratar alla om Ebba Busch (KD)",
-          "summary": "Inför att Ulf Kristersson ska presentera sin nya regering är det framför allt en tung post, och ett tungt namn, som de mesta spekulationerna handlar om. – Det alla pratar om i det politiska Sverige är om Ebba Busch kommer bli ny utrikesminister, säger SVT:s politikreporter Tomas Nordenskiöld i Aktuellt.",
-          "link": "https://www.svt.se/nyheter/inrikes/infor-regeringsforklaringen-darfor-pratar-alla-om-ebba-busch-kd",
-          "date": "2026-12-03T10:43:03.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-348",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Blir Ebba Busch utrikesminister nu?",
-          "summary": "Följ det senaste om regeringsbildningen i ”Politikrummet” live",
-          "link": "https://www.expressen.se/tv/politik/just-nu-folj-politikrummet-live",
-          "date": "2026-12-03T10:58:32.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-363",
+      "id": "k-dn-403",
       "sources": 2,
       "latest": "2026-12-03T10:34:53.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/b395dd71-9cde-4f15-aa13-bdaeccdb22b7.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-363",
+          "id": "dn-403",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Hovrätten dömer aktivister för skadegörelse på Nationalmuseum",
@@ -567,7 +609,7 @@
           "paywall": true
         },
         {
-          "id": "svd-361",
+          "id": "svd-401",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Fällande dom för konstattack överklagas",
@@ -579,14 +621,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-432",
+      "id": "k-aftonbladet-472",
       "sources": 2,
       "latest": "2026-12-03T06:54:22.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/8973d670-cf38-4ac0-8880-d636f54ad64f.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-508",
+          "id": "expressen-548",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Uppgifter: Trump har frågat allierade om potentiella ersättare för Hegseth",
@@ -596,7 +638,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-432",
+          "id": "aftonbladet-472",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Källor: Trump letar ersättare till Hegseth",
@@ -608,14 +650,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-480",
+      "id": "k-aftonbladet-520",
       "sources": 2,
       "latest": "2026-12-03T06:13:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c6fd128b-57a8-36db-9263-2792dd32b0d5?format=auto&w=1000&s=8e5eb31e39baed9e872c4e8269790aaff1370348",
       "versions": [
         {
-          "id": "aftonbladet-480",
+          "id": "aftonbladet-520",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nära 4 000 dödförklaras i Nepal",
@@ -625,7 +667,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-443",
+          "id": "ekot-483",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Myndigheter: Över 5 300 döda i Nepal",
@@ -637,14 +679,14 @@
       ]
     },
     {
-      "id": "k-expressen-458",
+      "id": "k-expressen-498",
       "sources": 2,
       "latest": "2026-12-03T05:31:37.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-458",
+          "id": "expressen-498",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Person hittad död efter bilbrand utanför Sjöbo",
@@ -654,42 +696,13 @@
           "paywall": false
         },
         {
-          "id": "svt-skane-456",
+          "id": "svt-skane-496",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Person död efter trafikolycka utanför Sjöbo",
           "summary": "En bil körde av vägen och in i ett träd på en mindre väg utanför Sjöbo och började brinna under onsdagskvällen. Personen i bilen anträffades död.",
           "link": "https://www.svt.se/nyheter/lokalt/skane/man-dod-efter-olycka-utanfor-sjobo-jn7m12",
           "date": "2026-12-03T05:31:37.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-545",
-      "sources": 2,
-      "latest": "2026-12-02T20:30:00.000Z",
-      "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.51/0.29/60a74fa0e7bc5971b54152fc7b2a149afdad295016c6260be17f9e0d299e7b04?template=bxwo2d",
-      "versions": [
-        {
-          "id": "svt-inrikes-582",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Två graders global uppvärmning för första månaden någonsin",
-          "summary": "Jordens medeltemperatur låg i november på 2 grader över förindustriella nivåer för första gången någonsin, enligt klimattjänsten Copernicus. Människors utsläpp av växthusgaser i kombination med en intensiv El Niño-period tros ligga bakom ökningen, enligt New Scientist.",
-          "link": "https://www.svt.se/nyheter/inrikes/tva-graders-global-uppvarmning-for-forsta-manaden-nagonsin",
-          "date": "2026-12-02T18:24:11.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-545",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Varmaste november någonsin – högst uppmätta globalt",
-          "summary": "November 2026 var den varmaste novembermånaden som uppmätts globalt, visar EU:s klimattjänst Copernicus. Den globala medeltemperaturen var 2,05 grader över den förindustriella nivån. Alltså rejält över Parisavtalets mål om en uppvärmning på som mest 1,5 grader, eller i alla fall en bra bit under 2 grader.",
-          "link": "https://www.sverigesradio.se/artikel/9354965",
-          "date": "2026-12-02T20:30:00.000Z",
           "paywall": false
         }
       ]
