@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-04T02:28:32.871Z",
+  "updated": "2026-12-04T04:28:06.485Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-82",
+      "id": "k-aftonbladet-95",
       "sources": 5,
       "latest": "2026-12-03T18:41:43.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/1889e29b-7369-44b4-a754-acff9aeb07f3.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-96",
+          "id": "ekot-109",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nvidias vd pressad i förhör: Nvidia-chip smugglas i datorer",
@@ -19,7 +19,7 @@
           "paywall": false
         },
         {
-          "id": "dn-83",
+          "id": "dn-96",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Huang pressad i senaten: ”Har ljugit för allmänheten”",
@@ -29,7 +29,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-82",
+          "id": "aftonbladet-95",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Märkliga frågan till Jensen Huang: ”Tror du Elvis lever?”",
@@ -39,7 +39,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-79",
+          "id": "expressen-92",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Jensen Huang grillades i senaten: ”Är du så naiv?”",
@@ -49,7 +49,7 @@
           "paywall": false
         },
         {
-          "id": "svd-77",
+          "id": "svd-90",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Huang erkänner: Nvidia utredde Megaspeed",
@@ -61,14 +61,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-577",
+      "id": "k-aftonbladet-590",
       "sources": 4,
       "latest": "2026-12-02T21:01:57.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/99a2242f-0110-36c1-b37d-fcb83179d098?format=auto&w=1000&s=d5a47b551d16767530127af12f98cba71710ee36",
       "versions": [
         {
-          "id": "aftonbladet-577",
+          "id": "aftonbladet-590",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Rödgröna styret i Göteborg bryter med Centern",
@@ -78,7 +78,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-566",
+          "id": "expressen-579",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Styret i Göteborg bryter med C",
@@ -88,7 +88,7 @@
           "paywall": false
         },
         {
-          "id": "dn-532",
+          "id": "dn-545",
           "source": "DN",
           "color": "#0f4c81",
           "title": "C-topp: ”Ser inte vad S vinner på att bränna broarna till oss”",
@@ -98,7 +98,7 @@
           "paywall": true
         },
         {
-          "id": "svd-454",
+          "id": "svd-467",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Går till attack efter S beslut: ”Agerar i affekt”",
@@ -110,66 +110,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-592",
-      "sources": 4,
-      "latest": "2026-12-02T14:59:00.000Z",
-      "category": "Lokalt",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/d05f65c42252fb78b3ba74b72b408c8c5e69e6b53f581265761d46778216d0f1",
-      "versions": [
-        {
-          "id": "svt-skane-595",
-          "source": "SVT Skåne",
-          "color": "#2a9d8f",
-          "title": "Större beslag av giftiga ecstasytabletter i Skåne",
-          "summary": "Tullverket gjorde i november ett större beslag av spetsade ecstasytabletter. Tabletterna upptäcktes på en postterminal i Skåne och innehöll den giftiga substansen PMMA.",
-          "link": "https://www.svt.se/nyheter/lokalt/skane/tullbeslag-av-giftiga-ecstasytabletter-pa-postterminal-i-skane",
-          "date": "2026-12-02T13:15:20.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-592",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Tullen varnar för spetsade ecstasytabletter",
-          "summary": "Tullverket har gjort beslag av ecstasytabletter som visat sig vara spetsade med det giftiga ämnet…",
-          "link": "https://www.aftonbladet.se/nyheter/a/kMRQzk/tullen-varnar-for-spetsade-ecstasytabletter?utm_medium=rss",
-          "date": "2026-12-02T13:19:14.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "expressen-578",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Varningen: Spetsade MDMA-tabletter i Sverige",
-          "summary": "Tullverket har gjort sitt första större tillslag där man hittat PMMA i stället för MDMA i ecstasytabletter. Nu vill man varna för tabletterna. – Den är mycket giftigare och mer svårdoserad, säger Jenny Åberg som är sakkunnig på Tullverkets laboratorium.",
-          "link": "https://www.expressen.se/nyheter/sverige/varningen-spetsade-mdma-tabletter-i-sverige/",
-          "date": "2026-12-02T14:00:27.000Z",
-          "paywall": false
-        },
-        {
-          "id": "p4-kristianstad-567",
-          "source": "P4 Kristianstad",
-          "color": "#e85d04",
-          "title": "Giftiga ecstasyn hittad i Skåne – tullen varnar",
-          "summary": "Tullverket varnar för ecstasytabletter med den mycket giftiga substansen PMMA efter ett större beslag på en postterminal i Skåne. PMMA har tidigare lett till dödsfall. Sedan i somras har flera EU-länder rapporterat om substansen, och Tullverket oroas över att tabletterna redan finns på marknaden.",
-          "link": "https://www.sverigesradio.se/artikel/9354761",
-          "date": "2026-12-02T14:59:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-105",
+      "id": "k-dn-118",
       "sources": 3,
       "latest": "2026-12-03T17:16:44.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/9ab958f0-f478-484f-ac36-39f2a7b7b798.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-219",
+          "id": "ekot-232",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Elpriset rusar i söder – går över fem kronor",
@@ -179,7 +127,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-216",
+          "id": "svt-inrikes-229",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Jätterusning – högsta elpriset på flera år",
@@ -189,7 +137,7 @@
           "paywall": false
         },
         {
-          "id": "dn-105",
+          "id": "dn-118",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Högsta elpriset på flera år – företag släcker ner",
@@ -204,14 +152,14 @@
       ]
     },
     {
-      "id": "k-ekot-262",
+      "id": "k-ekot-275",
       "sources": 3,
       "latest": "2026-12-03T14:03:34.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/197e45d0-e2ab-4704-9889-145c01d32f5d.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-262",
+          "id": "ekot-275",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Svenska kraftnät: Pausar stora elanslutningar",
@@ -221,7 +169,7 @@
           "paywall": false
         },
         {
-          "id": "svd-254",
+          "id": "svd-267",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Stora anslutningar till elnätet pausas",
@@ -231,7 +179,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-195",
+          "id": "svt-inrikes-208",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Nya elanslutningar pausas: ”Risk för högre priser”",
@@ -243,14 +191,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-326",
+      "id": "k-aftonbladet-339",
       "sources": 3,
       "latest": "2026-12-03T10:28:37.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/8535ab8b-b48e-3749-9876-15a0e1879953?format=auto&w=1000&s=df6818bba396b6dcff4633b3bdc40961b5d46fb1",
       "versions": [
         {
-          "id": "aftonbladet-326",
+          "id": "aftonbladet-339",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "SD nobbar borgerliga partiernas budget",
@@ -265,7 +213,7 @@
           ]
         },
         {
-          "id": "dn-313",
+          "id": "dn-326",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Sverigedemokraterna: Röstar inte på budgeten från M, KD och L",
@@ -275,7 +223,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-281",
+          "id": "svt-inrikes-294",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "SD nobbar borgerlig budget: ”För dålig”",
@@ -287,14 +235,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-311",
+      "id": "k-aftonbladet-324",
       "sources": 3,
       "latest": "2026-12-03T09:09:56.000Z",
       "category": "Lokalt",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svt-skane-327",
+          "id": "svt-skane-340",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Brand i lägenhetshus i Kristianstad – kvinna avliden",
@@ -304,7 +252,7 @@
           "paywall": false
         },
         {
-          "id": "p4-kristianstad-325",
+          "id": "p4-kristianstad-338",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Äldre kvinna död efter brand – började i köket",
@@ -314,7 +262,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-311",
+          "id": "aftonbladet-324",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kvinna död i lägenhetsbrand",
@@ -326,14 +274,14 @@
       ]
     },
     {
-      "id": "k-ekot-421",
+      "id": "k-ekot-434",
       "sources": 3,
       "latest": "2026-12-03T04:28:24.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/7f5b6081-e82c-4f2a-b67b-ad2d1f91c0f3.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-421",
+          "id": "ekot-434",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Riksbanken lade 16 000 på it-chefens plats på topplista",
@@ -343,7 +291,7 @@
           "paywall": false
         },
         {
-          "id": "svd-420",
+          "id": "svd-433",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Riksbanken betalade för chefs plats på topplista",
@@ -353,7 +301,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-405",
+          "id": "expressen-418",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Riksbanken betalade för it-chefs plats på topplista",
@@ -365,14 +313,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-408",
+      "id": "k-aftonbladet-421",
       "sources": 3,
       "latest": "2026-12-03T04:20:02.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/2250c86fa042ad2e96adcae4eeba2ce485431d1da4d0f11693b01514667c0df4",
       "versions": [
         {
-          "id": "svt-utrikes-519",
+          "id": "svt-utrikes-532",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Kongressen godkänner släpp av fler Epsteinfiler",
@@ -382,7 +330,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-508",
+          "id": "ekot-521",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ny lag gör det möjligt släppa fler Epstein-dokument",
@@ -392,7 +340,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-408",
+          "id": "aftonbladet-421",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Epsteins dödsbo i miljonförlikning",
@@ -404,14 +352,14 @@
       ]
     },
     {
-      "id": "k-dn-553",
+      "id": "k-dn-566",
       "sources": 3,
       "latest": "2026-12-02T20:30:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/bc8a0873-6d96-4514-b2e6-f57d2bbf1a21.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-553",
+          "id": "dn-566",
           "source": "DN",
           "color": "#0f4c81",
           "title": "November första månaden hittills med två graders uppvärmning",
@@ -421,7 +369,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-499",
+          "id": "svt-inrikes-512",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Två graders global uppvärmning för första månaden någonsin",
@@ -431,7 +379,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-462",
+          "id": "ekot-475",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Varmaste november någonsin – högst uppmätta globalt",
@@ -443,14 +391,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-300",
+      "id": "k-aftonbladet-313",
       "sources": 2,
       "latest": "2026-12-03T22:09:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bb173c49-96d2-376a-81ca-38113f49587c?format=auto&w=1000&s=8f2bffa64d499f6203618518e936ed44fa74e29c",
       "versions": [
         {
-          "id": "aftonbladet-300",
+          "id": "aftonbladet-313",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Myteri i israeliskt parti kan öppna för Eisenkot",
@@ -460,7 +408,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-20",
+          "id": "ekot-33",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Eisenkot redo bilda regering i Israel inom kort",
@@ -472,14 +420,14 @@
       ]
     },
     {
-      "id": "k-ekot-546",
+      "id": "k-ekot-559",
       "sources": 2,
       "latest": "2026-12-03T20:59:15.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/6caec6f5-0d44-44bb-9496-569b59c237fa.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-546",
+          "id": "ekot-559",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Drönarattacker mot Kyjiv – tyska ambassaden skadad",
@@ -489,7 +437,7 @@
           "paywall": false
         },
         {
-          "id": "svd-38",
+          "id": "svd-51",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Ambassader träffade – del av rysk strategi",
@@ -501,14 +449,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-204",
+      "id": "k-aftonbladet-217",
       "sources": 2,
       "latest": "2026-12-03T20:46:02.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c8e4eb76-8aed-3830-89cc-d89c451f6acb?format=auto&w=1000&s=c674b61103b94262914399258a7e8d3314eed12b",
       "versions": [
         {
-          "id": "aftonbladet-204",
+          "id": "aftonbladet-217",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trump: Nobelkommittén politiskt styrd",
@@ -518,7 +466,7 @@
           "paywall": false
         },
         {
-          "id": "dn-42",
+          "id": "dn-55",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Karin Eriksson: Därför är Trump skadeglad över norska Nobelkrisen",
@@ -530,14 +478,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-93",
+      "id": "k-aftonbladet-106",
       "sources": 2,
       "latest": "2026-12-03T18:24:26.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/02453a55-5f6d-323a-ae6d-a1fd0555ac27?format=auto&w=1000&s=e636a82ee5235f9fc2fc41e65b71efc1a3c2663b",
       "versions": [
         {
-          "id": "aftonbladet-93",
+          "id": "aftonbladet-106",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Extremväder lämnar dyr nota för Europa",
@@ -547,7 +495,7 @@
           "paywall": false
         },
         {
-          "id": "svd-84",
+          "id": "svd-97",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Dyr nota för extremväder i Europa",
@@ -559,14 +507,14 @@
       ]
     },
     {
-      "id": "k-ekot-574",
+      "id": "k-ekot-587",
       "sources": 2,
       "latest": "2026-12-03T17:56:17.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/72720a66-2b40-46f8-8486-6de347328fc4.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-574",
+          "id": "ekot-587",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nobelkommitténs ordförande ratas – första i historien",
@@ -576,7 +524,7 @@
           "paywall": false
         },
         {
-          "id": "svd-97",
+          "id": "svd-110",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Norska Nobelchefen petad – väcker frågor",
@@ -588,14 +536,14 @@
       ]
     },
     {
-      "id": "k-ekot-137",
+      "id": "k-ekot-150",
       "sources": 2,
       "latest": "2026-12-03T16:21:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/caf946c8-0cab-3df7-a288-cb36830dffed?format=auto&w=1000&s=0f964f2dde809d89de44077437b5661d9ff12e25",
       "versions": [
         {
-          "id": "svd-306",
+          "id": "svd-319",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "SKR: Förkortad arbetstid kommer med ett pris",
@@ -605,7 +553,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-137",
+          "id": "ekot-150",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "75 000 kan behöva nyanställas om arbetstiden kortas",
@@ -617,14 +565,14 @@
       ]
     },
     {
-      "id": "k-nsk-162",
+      "id": "k-nsk-175",
       "sources": 2,
       "latest": "2026-12-03T15:28:50.000Z",
       "category": "Lokalt",
       "image": "https://image-api.sr.se/v1/static/AA/101/8463ade0-8175-45b5-92cb-c088c0ec0b5e.png?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "p4-kristianstad-199",
+          "id": "p4-kristianstad-212",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Attackerade valarbetare under dörrknackning – döms till rättspsyk",
@@ -634,7 +582,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-162",
+          "id": "nsk-175",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bromöllabon döms till rättspsyk – attackerade SSU-Theo",
@@ -649,14 +597,14 @@
       ]
     },
     {
-      "id": "k-dn-169",
+      "id": "k-dn-182",
       "sources": 2,
       "latest": "2026-12-03T15:09:05.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-205",
+          "id": "expressen-218",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Bluffannonser på Instagram och Facebook är olagliga",
@@ -666,7 +614,7 @@
           "paywall": false
         },
         {
-          "id": "dn-169",
+          "id": "dn-182",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Meta bryter mot EU-förordning när bluffannonser inte stoppas",
@@ -678,14 +626,14 @@
       ]
     },
     {
-      "id": "k-dn-279",
+      "id": "k-dn-292",
       "sources": 2,
       "latest": "2026-12-03T10:34:53.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/b395dd71-9cde-4f15-aa13-bdaeccdb22b7.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-279",
+          "id": "dn-292",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Hovrätten dömer aktivister för skadegörelse på Nationalmuseum",
@@ -695,7 +643,7 @@
           "paywall": true
         },
         {
-          "id": "svd-277",
+          "id": "svd-290",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Fällande dom för konstattack överklagas",
@@ -707,14 +655,14 @@
       ]
     },
     {
-      "id": "k-kristianstadsbladet-372",
+      "id": "k-kristianstadsbladet-385",
       "sources": 2,
       "latest": "2026-12-03T08:34:13.000Z",
       "category": "Lokalt",
       "image": "https://www.kristianstadsbladet.se/assets/static/kb/og-image-logo.png",
       "versions": [
         {
-          "id": "kristianstadsbladet-372",
+          "id": "kristianstadsbladet-385",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "56-åring startar nytt företag i Hässleholm",
@@ -724,7 +672,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-322",
+          "id": "nsk-335",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "29-åring startar nytt företag i Hässleholm",
@@ -739,14 +687,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-348",
+      "id": "k-aftonbladet-361",
       "sources": 2,
       "latest": "2026-12-03T06:54:22.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/8973d670-cf38-4ac0-8880-d636f54ad64f.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-425",
+          "id": "expressen-438",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Uppgifter: Trump har frågat allierade om potentiella ersättare för Hegseth",
@@ -756,7 +704,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-348",
+          "id": "aftonbladet-361",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Källor: Trump letar ersättare till Hegseth",
@@ -768,14 +716,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-397",
+      "id": "k-aftonbladet-410",
       "sources": 2,
       "latest": "2026-12-03T06:13:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c6fd128b-57a8-36db-9263-2792dd32b0d5?format=auto&w=1000&s=8e5eb31e39baed9e872c4e8269790aaff1370348",
       "versions": [
         {
-          "id": "aftonbladet-397",
+          "id": "aftonbladet-410",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nära 4 000 dödförklaras i Nepal",
@@ -785,7 +733,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-359",
+          "id": "ekot-372",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Myndigheter: Över 5 300 döda i Nepal",
@@ -797,14 +745,14 @@
       ]
     },
     {
-      "id": "k-expressen-375",
+      "id": "k-expressen-388",
       "sources": 2,
       "latest": "2026-12-03T05:31:37.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-375",
+          "id": "expressen-388",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Person hittad död efter bilbrand utanför Sjöbo",
@@ -814,7 +762,7 @@
           "paywall": false
         },
         {
-          "id": "svt-skane-373",
+          "id": "svt-skane-386",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Person död efter trafikolycka utanför Sjöbo",
