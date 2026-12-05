@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-05T19:03:59.491Z",
+  "updated": "2026-12-05T20:03:49.057Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-160",
+      "id": "k-aftonbladet-179",
       "sources": 6,
       "latest": "2026-12-05T11:55:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/95af650d-758f-420e-9add-ae230a7e4862.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-166",
+          "id": "expressen-185",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Rödgröna slår tillbaka mot C: ”Inte blivit inbjudna”",
@@ -19,7 +19,7 @@
           "paywall": false
         },
         {
-          "id": "dn-164",
+          "id": "dn-183",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Ordbråk om budgeten: Ingen förhandling, enligt S",
@@ -29,7 +29,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-160",
+          "id": "aftonbladet-179",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Rödgröna förnekar budgetsamtal – ”är teater”",
@@ -44,7 +44,7 @@
           ]
         },
         {
-          "id": "svd-150",
+          "id": "svd-169",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Slår tillbaka mot C: ”Inte blivit inbjudna”",
@@ -54,7 +54,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-144",
+          "id": "svt-inrikes-163",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Rödgröna partierna nekar till samtal om budget med C",
@@ -64,7 +64,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-125",
+          "id": "ekot-144",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "MP om C-uttalandet: ”De förhandlar inte med oss”",
@@ -76,14 +76,77 @@
       ]
     },
     {
-      "id": "k-aftonbladet-232",
+      "id": "k-aftonbladet-11",
+      "sources": 5,
+      "latest": "2026-12-05T19:59:55.000Z",
+      "category": "Sverige",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.51/0.08/942e313df4c011d4d9eae6524fd27a8c35091cf4fb0bee0c7d74fc426009e550",
+      "versions": [
+        {
+          "id": "svt-utrikes-60",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "I dag ska Fort Hood-skytten avrättas – första sedan 1945",
+          "summary": "På lördag kväll ska Nidal Hasan skjutas till döds. Det blir den första avrättningen av sitt slag sedan 1945. Den dödsdömde mördaren låg bakom skjutningen på Fort Hood.",
+          "link": "https://www.svt.se/nyheter/utrikes/i-dag-ska-fort-hood-skytten-avrattas-forsta-sedan-1945",
+          "date": "2026-12-05T17:12:26.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-15",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Nidal Hasan avrättad – första militära arkebuseringen sedan andra världskriget",
+          "summary": "I USA har militären genomfört den första avrättningen genom arkebusering sedan andra världskriget. Den avrättade är Nidal Hasan som dödade 13 personer och skadade trettio vid en militärbas i Texas 2009.",
+          "link": "https://www.sverigesradio.se/artikel/9356901",
+          "date": "2026-12-05T19:24:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-12",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Efter 17 år – nu har Nidal Hasan avrättats",
+          "summary": "För 17 år sedan mördade han 13 av sina kolleger i ett terrordåd. På lördagen avrättades Nidal Hasan, 56, genom arkebusering. – Jag vill bara att det ska vara över, säger mamman till ett av offren.",
+          "link": "https://www.expressen.se/nyheter/varlden/efter-17-ar-nu-ska-nidal-hasan-avrattas/",
+          "date": "2026-12-05T19:25:57.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-11",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Uppmärksammad avrättning i Texas genomförd",
+          "summary": "Den dömde massmördaren Nidal Hasan har avrättats genom arkebusering, uppger nyhetsbyrån AP.",
+          "link": "https://www.aftonbladet.se/nyheter/a/4E1l76/uppmarksammad-avrattning-i-texas-genomford?utm_medium=rss",
+          "date": "2026-12-05T19:27:19.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD",
+            "SVT Utrikes"
+          ]
+        },
+        {
+          "id": "svd-1",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Fort Hood-skytten Nidal Hasan avrättad i USA",
+          "summary": "Den uppmärksammade avrättningen av Nidal Hasan har genomförts. Han arkebuserades på militärbasen…",
+          "link": "https://www.svd.se/a/OyQXn3/nidal-hasan-avrattad-med-arkebusering-pa-militarbasen-fort-hood?utm_medium=rss",
+          "date": "2026-12-05T19:59:55.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-251",
       "sources": 5,
       "latest": "2026-12-05T08:48:07.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/d1139edc-6d5a-458f-8c0d-bb1d97ee2677.jpeg?crop=1975%2C1111%2Cx476%2Cy162",
       "versions": [
         {
-          "id": "expressen-234",
+          "id": "expressen-253",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Michael Waltz blir Vita husets nye pressekreterare",
@@ -93,7 +156,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-232",
+          "id": "aftonbladet-251",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "FN-ambassadör ny presstalesperson i Vita huset",
@@ -103,7 +166,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-226",
+          "id": "ekot-245",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Mike Waltz blir Vita husets nya pressekreterare",
@@ -113,7 +176,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-223",
+          "id": "svt-utrikes-242",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Trump har utsett en ny presstalesperson – Michael Waltz får jobbet",
@@ -123,7 +186,7 @@
           "paywall": false
         },
         {
-          "id": "dn-165",
+          "id": "dn-184",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Vita husets nya pressekreterare skapade militär läcka",
@@ -135,14 +198,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-359",
+      "id": "k-aftonbladet-378",
       "sources": 5,
       "latest": "2026-12-04T21:47:00.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.48/0.39/006fa78ac3a6b43c310af3c850bf2ad1b992d1fc9ca5326976fa2549827351d0",
       "versions": [
         {
-          "id": "svt-utrikes-363",
+          "id": "svt-utrikes-382",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Tidigare Trump-rådgivaren John Bolton döms",
@@ -152,7 +215,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-359",
+          "id": "aftonbladet-378",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trumps förre rådgivare dömd till fängelse",
@@ -162,7 +225,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-334",
+          "id": "expressen-353",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Tidigare Trump-toppen får fängelse",
@@ -172,7 +235,7 @@
           "paywall": false
         },
         {
-          "id": "dn-315",
+          "id": "dn-334",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Karl Dalén: Straffet mot Bolton är hårt – men begripligt",
@@ -182,7 +245,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-292",
+          "id": "ekot-311",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Trumps tidigare säkerhetsrådgivare döms till fängelse",
@@ -194,14 +257,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-400",
+      "id": "k-aftonbladet-419",
       "sources": 5,
       "latest": "2026-12-04T16:56:05.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-539",
+          "id": "expressen-558",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Överens om budgeten",
@@ -211,7 +274,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-530",
+          "id": "ekot-549",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Gamla Tidöpartierna överens: Röstar på övergångsbudgeten",
@@ -221,7 +284,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-475",
+          "id": "svt-inrikes-494",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "M, L, KD och SD överens om övergångsbudgeten",
@@ -231,7 +294,7 @@
           "paywall": false
         },
         {
-          "id": "svd-423",
+          "id": "svd-442",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Uppgift: C drog sig ur förhandling om budget",
@@ -241,7 +304,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-400",
+          "id": "aftonbladet-419",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Uppgifter: Stor budgetspricka – Ådahl vägrar förhandla",
@@ -253,63 +316,61 @@
       ]
     },
     {
-      "id": "k-aftonbladet-597",
-      "sources": 4,
-      "latest": "2026-12-05T18:26:45.000Z",
+      "id": "k-aftonbladet-10",
+      "sources": 3,
+      "latest": "2026-12-05T19:36:07.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/b1235207-b400-35c5-aae2-7a7e13dc6062?format=auto&w=1000&s=09c4f6ebf2f6c061f83506713cd22fa7d0360a62",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/ad92ece41a35c8501fa1c26d8ca8a70c977b50d875e5724ba6af7e78840768fb",
       "versions": [
         {
-          "id": "aftonbladet-597",
+          "id": "svt-inrikes-18",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Regeringen överens om budget",
+          "summary": "Regeringen har kommit överens om en budget, enligt Elisabeth Svantesson (M). Det bekräftar hennes pressekreterare.",
+          "link": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
+          "date": "2026-12-05T19:21:22.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "aftonbladet-10",
           "source": "Aftonbladet",
           "color": "#c8102e",
-          "title": "De blir ministrar i Kristerssons nya regering",
-          "summary": "KD-ledaren Ebba Busch blir utrikesminister i Ulf Kristerssons nya regering.",
-          "link": "https://www.aftonbladet.se/nyheter/a/7PK4xK/de-blir-ministrar-i-kristerssons-nya-regering?utm_medium=rss",
-          "date": "2026-12-04T08:36:06.000Z",
-          "paywall": false
+          "title": "Svantesson: Regeringen överens om budget",
+          "summary": "M, KD, L och C är överens om en budget, enligt finansminister Elisabeth Svantesson (M).",
+          "link": "https://www.aftonbladet.se/nyheter/a/WmOXRk/svantesson-regeringen-overens-om-budget?utm_medium=rss",
+          "date": "2026-12-05T19:28:45.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD",
+            "Norra Skåne",
+            "Kristianstadsbladet"
+          ]
         },
         {
-          "id": "svd-449",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "För första gången är Ebba Busch nervös",
-          "summary": "PODD | Ska UD nöta ner även denna utrikesminister?",
-          "link": "https://www.svd.se/a/g3Wy2q/svd-s-podd-politiken-for-forsta-gangen-ar-ebba-busch-nervos?utm_medium=rss",
-          "date": "2026-12-04T15:18:40.000Z",
-          "paywall": true
-        },
-        {
-          "id": "dn-92",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Nya utrikesministern hyllas i Israel efter bilden: ”Israelvän”",
-          "summary": "Ebba Busch beskrivs vara pro-Israel i israeliska och arabiska medier efter att hon på fredagen utnämndes till utrikesminister. Anledningen är bland annat bilden på Busch iklädd försvarsmaktens, IDF, tröja – som hon tagit avstånd från.",
-          "link": "https://www.dn.se/sverige/nya-utrikesministern-hyllas-i-israel-efter-bilden-israelvan/",
-          "date": "2026-12-05T14:12:25.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-11",
+          "id": "expressen-6",
           "source": "Expressen",
           "color": "#d2232a",
-          "title": "Busch (KD) beskrivs som Israelvän i utländska medier",
-          "summary": "En Israelvän – och Ukrainas nya ”utrikespolitiska förälskelse”. Så reagerar omvärlden på Sveriges nya utrikesminister Ebba Busch (KD).",
-          "link": "https://www.expressen.se/nyheter/politik/busch-kd-beskrivs-som-israelvan-i-utlandska-medier-/",
-          "date": "2026-12-05T18:26:45.000Z",
+          "title": "Elisabeth Svantesson: Regeringen överens om ny budget",
+          "summary": "Regeringen är överens om en ny budget. Det uppger finansminister Elisabeth Svantesson (M). ”Efter att den nya regeringen tillträdde i går eftermiddag så har regeringspartierna nu kommit överens om en budget som vi tror har goda förutsättningar att få ett brett stöd i riksdagen”, skriver hon i ett uttalande.",
+          "link": "https://www.expressen.se/nyheter/politik/elisabeth-svantesson-regeringen-overens-om-ny-budget/",
+          "date": "2026-12-05T19:36:07.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-dn-90",
+      "id": "k-dn-109",
       "sources": 3,
       "latest": "2026-12-05T14:19:49.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/7284e5895f192044a0e359a15bd7979a7d65da4e5417d9ea12e615d477c7e34a",
       "versions": [
         {
-          "id": "svt-sport-108",
+          "id": "svt-sport-127",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Linn Svahn vinner sprinten i Trondheim",
@@ -319,7 +380,7 @@
           "paywall": false
         },
         {
-          "id": "svd-106",
+          "id": "svd-125",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Linn Svahn vinner igen",
@@ -329,7 +390,7 @@
           "paywall": true
         },
         {
-          "id": "dn-90",
+          "id": "dn-109",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Skräll när svenska sviten bröts: \"En dröm\"",
@@ -341,14 +402,53 @@
       ]
     },
     {
-      "id": "k-aftonbladet-193",
+      "id": "k-dn-111",
+      "sources": 3,
+      "latest": "2026-12-05T14:12:25.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/4e5fb34a-b397-45ec-a5d7-5535b9835216.jpeg?crop=1704%2C959%2Cx536%2Cy419",
+      "versions": [
+        {
+          "id": "expressen-591",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Ebba Busch blir utrikesminister – svarar om bilden",
+          "summary": "Ebba Busch (KD) är ny utrikesminister. Samtidigt sprids bilder på henne när hon poserar iklädd en t-shirt med israeliska IDF:s logga på. – Jag skulle i dag och sedan många år tillbaka aldrig ta på mig ett annat lands försvarsmakts märke på något vis, säger hon till Expressen.",
+          "link": "https://www.expressen.se/nyheter/politik/ebba-busch-blir-utrikesminister-svarar-om-bilden/",
+          "date": "2026-12-04T09:51:16.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-543",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Busch: ”Skulle aldrig ta på mig det i dag”",
+          "summary": "Den nya utrikesministern Ebba Busch poserade 2009 i en IDF-tröja och säger att hon ”aldrig” skulle…",
+          "link": "https://www.svd.se/a/vkAzRX/busch-blir-ny-utrikesminister-svarar-om-gammal-idf-bild?utm_medium=rss",
+          "date": "2026-12-04T12:02:30.000Z",
+          "paywall": true
+        },
+        {
+          "id": "dn-111",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Nya utrikesministern hyllas i Israel efter bilden: ”Israelvän”",
+          "summary": "Ebba Busch beskrivs vara pro-Israel i israeliska och arabiska medier efter att hon på fredagen utnämndes till utrikesminister. Anledningen är bland annat bilden på Busch iklädd försvarsmaktens, IDF, tröja – som hon tagit avstånd från.",
+          "link": "https://www.dn.se/sverige/nya-utrikesministern-hyllas-i-israel-efter-bilden-israelvan/",
+          "date": "2026-12-05T14:12:25.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-212",
       "sources": 3,
       "latest": "2026-12-05T06:22:03.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/c50240a7-bd22-4243-bcba-e109568c00d3.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-224",
+          "id": "ekot-243",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Amanda Lind (MP): Historiskt svek från Centern",
@@ -358,7 +458,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-210",
+          "id": "expressen-229",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Lind (MP): Därför sprack förhandlingarna",
@@ -368,7 +468,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-193",
+          "id": "aftonbladet-212",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Amanda Lind om regeringsfiaskot: ”Varit märkligt”",
@@ -380,14 +480,14 @@
       ]
     },
     {
-      "id": "k-ekot-373",
+      "id": "k-ekot-392",
       "sources": 3,
       "latest": "2026-12-04T19:11:15.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svt-utrikes-375",
+          "id": "svt-utrikes-394",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Åtta skadade i skjutning i USA",
@@ -397,7 +497,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-373",
+          "id": "ekot-392",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Skjutning i USA – tre barn skadade",
@@ -407,7 +507,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-350",
+          "id": "expressen-369",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Flera poliser skjutna i USA",
@@ -419,14 +519,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-366",
+      "id": "k-aftonbladet-385",
       "sources": 3,
       "latest": "2026-12-04T18:34:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/8ee34576-1fa5-4f6e-a0b5-5512cc13f06f.jpeg?crop=2557%2C1436%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-372",
+          "id": "expressen-391",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Jysk återkallar tomte – kan innehålla asbest",
@@ -436,7 +536,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-366",
+          "id": "aftonbladet-385",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tomte kan innehålla asbest – återkallas",
@@ -446,7 +546,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-362",
+          "id": "ekot-381",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Jysk återkallar dekorationstomte",
@@ -458,63 +558,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-560",
-      "sources": 3,
-      "latest": "2026-12-04T16:09:00.000Z",
-      "category": "Sport",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.41/0.23/d34b912b85ea9d39b9a5a23bd9a1f48d153e7a5c726cdbb4ce17e5c9e561c8dd",
-      "versions": [
-        {
-          "id": "svt-sport-581",
-          "source": "SVT Sport",
-          "color": "#1a1a1a",
-          "title": "Nike Örbrink (KD) blir idrottsminister",
-          "summary": "När statsminister Ulf Kristersson presenterade sin regering stod det klart att Nike Örbrink (KD) blir idrottsminister.",
-          "link": "https://www.svt.se/sport/artikel/nike-orbrink-kd-blir-idrottsminister",
-          "date": "2026-12-04T09:20:14.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-560",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Hon blir idrottsminister – använde falskleg",
-          "summary": "Den tidigare KDU-ordföranden Nike Örbrink blir barn- och idrottsminister.",
-          "link": "https://www.aftonbladet.se/nyheter/a/0vKXmA/hon-blir-idrottsminister-anvande-falskleg?utm_medium=rss",
-          "date": "2026-12-04T10:27:02.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-421",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Barn- och idrottsminister: Nike Örbrink (KD)",
-          "summary": "Kristdemokraten Nike Öbrink blir barn- och idrottsminister. Det är en ny kombinerad roll, där idrottsministern nu även får ansvar för barn. Rollen fanns inte i den tidigare Kristersson-regeringen.",
-          "link": "https://www.sverigesradio.se/artikel/9356316",
-          "date": "2026-12-04T16:09:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-434",
+      "id": "k-dn-492",
       "sources": 3,
       "latest": "2026-12-04T15:59:00.000Z",
-      "category": "Lokalt",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/924bcbba3d4a49a1810b057f9221839acce0be4b046953550912d23815c4d79d",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/9b21d107-6307-32db-b772-561f5f7f2a02?format=auto&w=1000&s=7836e8f86ef2d6bbce1534f376ed82013aba3da5",
       "versions": [
         {
-          "id": "svt-skane-596",
-          "source": "SVT Skåne",
-          "color": "#2a9d8f",
-          "title": "Malmöpolitikern Niels Paarup-Petersen (C) blir kulturminister",
-          "summary": "Centerpartisten Niels Paarup-Petersen, riksdagsledamot från Malmö, blir kultur- och demokratiminister i den nya regeringen. Det meddelande tillträdande statsminister Ulf Kristersson (M) under fredagen.",
-          "link": "https://www.svt.se/nyheter/lokalt/skane/nils-paarup-petersen-c-blir-kulturminister",
-          "date": "2026-12-04T08:37:09.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-578",
+          "id": "svd-597",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Nye ministern: ”Inte här för att kulturkriga”",
@@ -528,7 +579,17 @@
           ]
         },
         {
-          "id": "ekot-434",
+          "id": "dn-492",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Leo Gerdén: Någon lär behöva sätta munkavle på nya ministern",
+          "summary": "Den nya kulturministern står framför en omöjlig balansgång. Motviljan mot Niels Paarup-Petersen kan komma att förena vänstern med Sverigedemokraterna, skriver centerpolitikern Leo Gerdén.",
+          "link": "https://www.dn.se/kultur/leo-gerden-nagon-lar-behova-satta-munkavle-pa-nya-ministern/",
+          "date": "2026-12-04T14:15:52.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-453",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Kulturminister: Niels Paarup-Petersen (C)",
@@ -540,43 +601,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-35",
-      "sources": 2,
-      "latest": "2026-12-05T17:14:36.000Z",
-      "category": "Världen",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.51/0.08/942e313df4c011d4d9eae6524fd27a8c35091cf4fb0bee0c7d74fc426009e550",
-      "versions": [
-        {
-          "id": "svt-utrikes-37",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "I dag ska Fort Hood-skytten avrättas – första sedan 1945",
-          "summary": "På lördag kväll ska Nidal Hasan skjutas till döds. Det blir den första avrättningen av sitt slag sedan 1945. Den dödsdömde mördaren låg bakom skjutningen på Fort Hood.",
-          "link": "https://www.svt.se/nyheter/utrikes/i-dag-ska-fort-hood-skytten-avrattas-forsta-sedan-1945",
-          "date": "2026-12-05T17:12:26.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-35",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Arkebuseringen skulle livesändas – nu ska Fort Hood-skytten avrättas",
-          "summary": "USA:s försvarsminister ville livesända hans död. Och Högsta domstolen avslog att skjuta upp den. Nu ska soldatmördaren Nidal Hasan, 56, avrättas.",
-          "link": "https://www.aftonbladet.se/nyheter/a/WmOWga/arkebuseringen-skulle-livesandas-nu-ska-fort-hood-skytten-avrattas?utm_medium=rss",
-          "date": "2026-12-05T17:14:36.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-96",
+      "id": "k-aftonbladet-115",
       "sources": 2,
       "latest": "2026-12-05T17:13:52.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/5e6cbd80-e7ec-35d8-8dd0-58c4152b302b?format=auto&w=1000&s=1d5d3af9bdc5319d61007f55d1f5b283862d6a97",
       "versions": [
         {
-          "id": "aftonbladet-96",
+          "id": "aftonbladet-115",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Skyskrapor bombas – Saudiarabien tonar ner kriget",
@@ -589,7 +621,7 @@
           ]
         },
         {
-          "id": "dn-36",
+          "id": "dn-59",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Expert: Striderna med huthierna ett existentiellt hot för Saudiarabien",
@@ -601,14 +633,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-131",
+      "id": "k-aftonbladet-150",
       "sources": 2,
       "latest": "2026-12-05T15:59:57.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/1767cce1-ef72-30e8-a352-4d20ebd6637b?format=auto&w=1000&s=8b02e87777b2640a5c3d711da8ffac8ec74518cb",
       "versions": [
         {
-          "id": "aftonbladet-131",
+          "id": "aftonbladet-150",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Hundratals samlade för AI-demonstration",
@@ -618,7 +650,7 @@
           "paywall": false
         },
         {
-          "id": "svd-61",
+          "id": "svd-80",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "”AI-risker att jämföra med kärnvapen”",
@@ -630,14 +662,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-89",
+      "id": "k-aftonbladet-108",
       "sources": 2,
       "latest": "2026-12-05T14:22:16.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-95",
+          "id": "expressen-114",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Skärmflygolycka i Kungsbacka",
@@ -647,7 +679,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-89",
+          "id": "aftonbladet-108",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Skärmflygare till sjukhus efter olycka",
@@ -659,14 +691,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-103",
+      "id": "k-aftonbladet-122",
       "sources": 2,
       "latest": "2026-12-05T13:27:01.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.47/1fb7517a42222b47078a9d874b0fd4e50491db654c115793da4e949d219c3bb1",
       "versions": [
         {
-          "id": "svt-inrikes-236",
+          "id": "svt-inrikes-255",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Nu ska nya larmsystemet testas i hela landet",
@@ -676,7 +708,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-103",
+          "id": "aftonbladet-122",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nya larmet testas – nu ska alla telefoner tjuta",
@@ -691,14 +723,14 @@
       ]
     },
     {
-      "id": "k-expressen-198",
+      "id": "k-expressen-217",
       "sources": 2,
       "latest": "2026-12-05T11:35:40.000Z",
       "category": "Sport",
       "image": "https://static.bonniernews.se/ba/3765c8e9-2a01-42a5-9f4c-55c4e1d30e00.jpeg?crop=1884%2C1058%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-198",
+          "id": "expressen-217",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Albert Svanberg sjuk i obotlig cancer",
@@ -708,7 +740,7 @@
           "paywall": false
         },
         {
-          "id": "svt-sport-129",
+          "id": "svt-sport-148",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Albert Svanberg obotligt sjuk i cancer",
@@ -720,14 +752,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-175",
+      "id": "k-aftonbladet-200",
+      "sources": 2,
+      "latest": "2026-12-05T10:39:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/59d36e6e-969d-38b2-8acf-ef845a0075ae?format=auto&w=1000&s=1051953a3cd06eb888dda7fb773c1f0b3aac30e8",
+      "versions": [
+        {
+          "id": "aftonbladet-200",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Thand Ringqvist får lägst förtroende i mätning",
+          "summary": "Efter högersvängen får ministern och Centerledaren Elisabeth Thand Ringqvist bottenbetyg av väljarna.",
+          "link": "https://www.aftonbladet.se/nyheter/a/1vB8kq/thand-ringqvist-far-lagst-fortroende-i-matning?utm_medium=rss",
+          "date": "2026-12-05T07:16:05.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-162",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Thand Ringqvist (C) tappar i förtroende i Novus-mätning",
+          "summary": "Förtroendet går ner för Centerpartiets ledare och numera vice statsminister Elisabeth Thand Ringqvist, enligt en ny mätning från Novus som TV4 Nyheterna och GP beställt. Hon tappar åtta procentenheter på en månad, och ligger nu på tio procents förtroende.",
+          "link": "https://www.sverigesradio.se/artikel/9356785",
+          "date": "2026-12-05T10:39:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-194",
       "sources": 2,
       "latest": "2026-12-05T08:18:21.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/mMBWR4.png",
       "versions": [
         {
-          "id": "aftonbladet-175",
+          "id": "aftonbladet-194",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "En död efter brand i lastbil på E4",
@@ -737,7 +798,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-169",
+          "id": "expressen-188",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Lastbil i brand – en död vid rastplats på E4",
@@ -749,14 +810,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-256",
+      "id": "k-aftonbladet-275",
       "sources": 2,
       "latest": "2026-12-05T05:38:55.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/81c6c56a-021a-33d8-90cf-4ed84eb2126e?format=auto&w=1000&s=4aeb935363bc8573ed60a19e247f415dbacf5b29",
       "versions": [
         {
-          "id": "aftonbladet-256",
+          "id": "aftonbladet-275",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Minst fyra döda efter ”massiv” rysk attack",
@@ -766,7 +827,7 @@
           "paywall": false
         },
         {
-          "id": "svd-209",
+          "id": "svd-228",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Minst två döda i ryska attacker",
@@ -778,14 +839,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-260",
+      "id": "k-aftonbladet-279",
       "sources": 2,
       "latest": "2026-12-05T05:25:36.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/9aae2942-9e11-3ca1-8e35-d0d2c0f7bd48?format=auto&w=1000&s=45a07982a188ea9e899763c3310cc0418386ba82",
       "versions": [
         {
-          "id": "aftonbladet-260",
+          "id": "aftonbladet-279",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nytt skabbfall på Chalmers – byggnad stängs",
@@ -795,7 +856,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-218",
+          "id": "expressen-237",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Nytt skabbfall på Chalmers",
@@ -807,14 +868,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-240",
+      "id": "k-aftonbladet-259",
       "sources": 2,
       "latest": "2026-12-05T04:35:10.000Z",
       "category": "Världen",
       "image": "https://aftonbladet.se/monorepo-api/og/dJlPXJ.png",
       "versions": [
         {
-          "id": "aftonbladet-240",
+          "id": "aftonbladet-259",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Gruvattack i Pakistan: Fem döda – flera gisslan",
@@ -824,7 +885,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-235",
+          "id": "svt-utrikes-254",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Gruvattack i Pakistan – flera gisslantagna",
@@ -836,14 +897,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-335",
+      "id": "k-aftonbladet-354",
       "sources": 2,
       "latest": "2026-12-05T03:35:36.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/3ce0572c-485c-39a0-bc3a-06c511c94067?format=auto&w=1000&s=1f3249d75e1f6f2945f0a22f41b688964ed5c070",
       "versions": [
         {
-          "id": "aftonbladet-335",
+          "id": "aftonbladet-354",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Flygplan släppte flygblad över Kuba",
@@ -853,7 +914,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-253",
+          "id": "svt-utrikes-272",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Mystiska flygblad över Havanna – kräver demokrati",
@@ -865,14 +926,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-259",
+      "id": "k-aftonbladet-278",
       "sources": 2,
       "latest": "2026-12-05T03:29:51.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/56f15fe0-809e-371b-85a6-25ab20d40259?format=auto&w=1000&s=80b8f60c419966cb904de13c86218cb5386eb791",
       "versions": [
         {
-          "id": "aftonbladet-259",
+          "id": "aftonbladet-278",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Föraren flydde brinnande släp – 26 döda i tunnel",
@@ -882,7 +943,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-254",
+          "id": "svt-utrikes-273",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "26 döda i tunnelbrand i Kina – förare flydde",
@@ -894,14 +955,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-264",
+      "id": "k-aftonbladet-283",
       "sources": 2,
       "latest": "2026-12-05T03:23:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/38be7275-20d1-3e3b-8774-2b680a9f2a53?format=auto&w=1000&s=a2f470638b0dc9005355656a74453cbf1098842f",
       "versions": [
         {
-          "id": "aftonbladet-264",
+          "id": "aftonbladet-283",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ryssland uppmanas förhandla ”utan dröjsmål”",
@@ -911,7 +972,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-255",
+          "id": "ekot-274",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Uppmaningen till Ryssland: Sätt datum för fredssamtal",
@@ -923,14 +984,14 @@
       ]
     },
     {
-      "id": "k-dn-338",
+      "id": "k-dn-357",
       "sources": 2,
       "latest": "2026-12-04T22:16:30.000Z",
       "category": "Sport",
       "image": "https://static.bonniernews.se/ba/40c92fc3-6e73-4fcd-8c1f-e20faef2477e.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-338",
+          "id": "dn-357",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Känslosamt när Baryards drottning sadlades av",
@@ -940,7 +1001,7 @@
           "paywall": true
         },
         {
-          "id": "svt-sport-286",
+          "id": "svt-sport-305",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Malin Baryard-Johnsson i tårar när Indiana tackades av",
@@ -952,14 +1013,14 @@
       ]
     },
     {
-      "id": "k-expressen-485",
+      "id": "k-expressen-504",
       "sources": 2,
       "latest": "2026-12-04T21:10:12.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/85b8119d-70be-40ca-b2bd-dead321c9a96.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-485",
+          "id": "expressen-504",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kvinnan i Coldplay-skandalen: Nvidia-vd:n borde avgått",
@@ -969,7 +1030,7 @@
           "paywall": false
         },
         {
-          "id": "svd-303",
+          "id": "svd-322",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Coldplay-kvinnan: ”Fel att Huang får återvända”",
@@ -981,14 +1042,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-318",
+      "id": "k-aftonbladet-337",
       "sources": 2,
       "latest": "2026-12-04T21:09:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/PvRme0.png",
       "versions": [
         {
-          "id": "aftonbladet-318",
+          "id": "aftonbladet-337",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Båt sjönk – över 20 migranter hittade döda",
@@ -998,7 +1059,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-304",
+          "id": "ekot-323",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Minst 23 migranter har dött i Medelhavet",
@@ -1010,14 +1071,14 @@
       ]
     },
     {
-      "id": "k-ekot-349",
+      "id": "k-ekot-368",
       "sources": 2,
       "latest": "2026-12-04T19:13:00.000Z",
       "category": "Lokalt",
       "image": "https://image-api.sr.se/v1/static/AA/101/ca64dbd7-9196-4238-a6f4-dac65d456053.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "p4-kristianstad-541",
+          "id": "p4-kristianstad-560",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Skenande elpriser – pappersbruk stoppar produktionen",
@@ -1027,7 +1088,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-349",
+          "id": "ekot-368",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Högsta elpriserna i södra Sverige sedan 2022: ”Jättedyrt”",
@@ -1039,14 +1100,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-447",
+      "id": "k-aftonbladet-466",
       "sources": 2,
       "latest": "2026-12-04T17:46:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bd3a86ce-7bee-39b8-801c-e127c8ec4a36?format=auto&w=1000&s=cf7143742cd9185547ed3d822eff0bae5180de9d",
       "versions": [
         {
-          "id": "aftonbladet-447",
+          "id": "aftonbladet-466",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Djup kris i Osse: ”Vår organisation står på spel”",
@@ -1059,7 +1120,7 @@
           ]
         },
         {
-          "id": "ekot-384",
+          "id": "ekot-403",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "OSSE i kris – organisationen riskerar att lamslås",
@@ -1071,14 +1132,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-496",
+      "id": "k-aftonbladet-515",
       "sources": 2,
       "latest": "2026-12-04T16:38:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bb3cfaec-af36-31f4-b170-8739099be4bd?format=auto&w=1000&s=27463509427f59bedc7896401d5c50487d66c37e",
       "versions": [
         {
-          "id": "aftonbladet-496",
+          "id": "aftonbladet-515",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Israels Eisenkot: Goda nyheter kommer",
@@ -1092,7 +1153,7 @@
           ]
         },
         {
-          "id": "ekot-405",
+          "id": "ekot-424",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Netanyahus försök att behålla makten i Israel",
@@ -1104,14 +1165,43 @@
       ]
     },
     {
-      "id": "k-ekot-430",
+      "id": "k-aftonbladet-579",
+      "sources": 2,
+      "latest": "2026-12-04T16:09:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/2c9780b5-b608-34f9-90f0-e0f33b460204?format=auto&w=1000&s=f36b55c2c0d628525a4225ce3ad4d8932440b763",
+      "versions": [
+        {
+          "id": "aftonbladet-579",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Hon blir idrottsminister – använde falskleg",
+          "summary": "Den tidigare KDU-ordföranden Nike Örbrink blir barn- och idrottsminister.",
+          "link": "https://www.aftonbladet.se/nyheter/a/0vKXmA/hon-blir-idrottsminister-anvande-falskleg?utm_medium=rss",
+          "date": "2026-12-04T10:27:02.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-440",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Barn- och idrottsminister: Nike Örbrink (KD)",
+          "summary": "Kristdemokraten Nike Öbrink blir barn- och idrottsminister. Det är en ny kombinerad roll, där idrottsministern nu även får ansvar för barn. Rollen fanns inte i den tidigare Kristersson-regeringen.",
+          "link": "https://www.sverigesradio.se/artikel/9356316",
+          "date": "2026-12-04T16:09:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-ekot-449",
       "sources": 2,
       "latest": "2026-12-04T16:01:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/f962bc83-2dd5-4798-aa46-1e2c2dc8c6cb.jpeg?crop=2557%2C1439%2Cx0%2Cy124",
       "versions": [
         {
-          "id": "expressen-489",
+          "id": "expressen-508",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Nya C-ministern Magnus Demervalls kampanj: Fuck facket",
@@ -1121,7 +1211,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-430",
+          "id": "ekot-449",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Arbetsmarknadsminister: Magnus Demervall (C)",
@@ -1133,14 +1223,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-540",
+      "id": "k-aftonbladet-559",
       "sources": 2,
       "latest": "2026-12-04T15:56:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/0c949fc4-b19a-36c0-9407-48d843ea7461?format=auto&w=1000&s=6ac87f693a2c822e4a64e57aec12756800585a9c",
       "versions": [
         {
-          "id": "aftonbladet-540",
+          "id": "aftonbladet-559",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nya klimatministern: Inga illusioner om SD",
@@ -1153,7 +1243,7 @@
           ]
         },
         {
-          "id": "ekot-436",
+          "id": "ekot-455",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Miljö- och klimatminister: Emma Ytterell (C)",
@@ -1165,14 +1255,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-458",
+      "id": "k-aftonbladet-477",
       "sources": 2,
       "latest": "2026-12-04T15:01:53.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a7b7369a-1c8c-3bc1-ab32-03b2faf349d6?format=auto&w=1000&s=9efe06705a6e8409da24139976e483f1d73c4556",
       "versions": [
         {
-          "id": "aftonbladet-458",
+          "id": "aftonbladet-477",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "LO-basens hot mot nya ministern: ”Stort motstånd”",
@@ -1182,7 +1272,7 @@
           "paywall": false
         },
         {
-          "id": "svd-457",
+          "id": "svd-476",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "LO-basens hot: ”Då blir han inte långvarig”",
@@ -1194,14 +1284,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-499",
+      "id": "k-aftonbladet-518",
       "sources": 2,
       "latest": "2026-12-04T13:27:23.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a01a8b1f-4b27-3657-a077-840d7885f26d?format=auto&w=1000&s=50a223e61e616bb5945f4c9999e6ce4965458b2c",
       "versions": [
         {
-          "id": "aftonbladet-499",
+          "id": "aftonbladet-518",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Schweiz vädjar: Hjälp oss identifiera alpmumie",
@@ -1211,7 +1301,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-493",
+          "id": "expressen-512",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Mumifierad man hittad i Alperna",
@@ -1223,14 +1313,14 @@
       ]
     },
     {
-      "id": "k-expressen-577",
+      "id": "k-expressen-596",
       "sources": 2,
       "latest": "2026-12-04T12:55:24.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/eaaac6a2-220c-436c-be2e-07ab744ba12c.jpeg?crop=2557%2C1438%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-577",
+          "id": "expressen-596",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Jimmie Åkessons och Magdalena Anderssons kritik mot nya regeringen",
@@ -1240,7 +1330,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-504",
+          "id": "svt-inrikes-523",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Orden som gör Åkesson orolig: ”Förödande”",
@@ -1252,14 +1342,14 @@
       ]
     },
     {
-      "id": "k-ekot-559",
+      "id": "k-ekot-578",
       "sources": 2,
       "latest": "2026-12-04T11:17:29.000Z",
       "category": "Världen",
       "image": "https://image-api.sr.se/v1/static/AA/83/8b8b99bd-a0ac-424d-aa84-c7369b11044b.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-559",
+          "id": "ekot-578",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Två svenskar gripna för mordplaner på Cypern",
@@ -1272,7 +1362,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-542",
+          "id": "svt-utrikes-561",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Svenskar häktade för mordplaner på Cypern",
