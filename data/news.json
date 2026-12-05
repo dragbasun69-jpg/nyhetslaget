@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:04:27.947Z",
+  "updated": "2026-12-05T11:04:12.337Z",
   "sources": [
     {
       "id": "svt-inrikes",
@@ -58,8 +58,8 @@
     {
       "id": "nsk",
       "name": "Norra Skåne",
-      "ok": false,
-      "error": "This operation was aborted"
+      "ok": true,
+      "count": 20
     },
     {
       "id": "kristianstadsbladet",
@@ -100,6 +100,256 @@
   ],
   "items": [
     {
+      "title": "Spionchefens AI-larm",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/spionchefens-ai-larm",
+      "summary": "M16-chefen pekar ut nytt trippelhot: ”Katastrofala risker”",
+      "date": "2026-12-05T10:57:47.000Z",
+      "image": "https://static.bonniernews.se/images/12/19/1219bfa6e51a4151b99980e27482dff9/16x9/original.jpg",
+      "sourceId": "expressen",
+      "source": "Expressen",
+      "color": "#d2232a",
+      "category": "Sverige",
+      "paywall": false,
+      "id": "expressen-0"
+    },
+    {
+      "title": "Frigg för tuffa för Hovet – förlust med 7-13",
+      "link": "https://www.nsk.se/sport/frigg-for-tuffa-for-hovet-forlust-med-7-13/",
+      "summary": "",
+      "date": "2026-12-05T10:55:43.000Z",
+      "image": "https://static.bonniernews.se/ba/d10378fa-4da5-4b0d-a300-70fd3442b382.png?width=600",
+      "sourceId": "nsk",
+      "source": "Norra Skåne",
+      "color": "#6a4c93",
+      "category": "Lokalt",
+      "paywall": true,
+      "id": "nsk-1",
+      "alsoAt": [
+        "Kristianstadsbladet"
+      ]
+    },
+    {
+      "title": "Stjärnkocken drar ner på kvällspassen – för personalens skull",
+      "link": "https://www.sverigesradio.se/artikel/9354383",
+      "summary": "Restaurangbranschen präglas ofta av kvällsarbete, helgpass och hög arbetsbelastning. För många innebär det att balansen mellan arbete och privatliv kan bli en utmaning. Stjärnkocken Daniel Berlins restaurang utanför Brantevik är en av flera som nu väljer att dra ner på kvälls- och helgpassen.",
+      "date": "2026-12-05T10:55:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/101/7bc98a46-ea9b-46fe-a608-12448299e005.jpg?w=1200&h=675&q=75",
+      "sourceId": "p4-kristianstad",
+      "source": "P4 Kristianstad",
+      "color": "#e85d04",
+      "category": "Lokalt",
+      "paywall": false,
+      "id": "p4-kristianstad-2"
+    },
+    {
+      "title": "Larm om rykande bil i Näsum: ”Ingen brand”",
+      "link": "https://www.nsk.se/bromolla/larm-om-bilbrand-i-nasum/",
+      "summary": "SOS larmades om att det brann i en personbil på Öllers väg i Näsum vid 11.30-tiden på lördagen.",
+      "date": "2026-12-05T10:51:56.000Z",
+      "image": "https://www.nsk.se/assets/static/nsk/og-image-logo.png",
+      "sourceId": "nsk",
+      "source": "Norra Skåne",
+      "color": "#6a4c93",
+      "category": "Lokalt",
+      "paywall": true,
+      "id": "nsk-3",
+      "alsoAt": [
+        "Kristianstadsbladet"
+      ]
+    },
+    {
+      "title": "Lina Lund: Från medvind till ”största förlorarna” – så tappade S greppet om Europa",
+      "link": "https://www.dn.se/varlden/lina-lund-fran-medvind-till-storsta-forlorarna-sa-tappade-s-greppet-om-europa/",
+      "summary": "S-ledarna faller som furor när väljarna går till höger. Snart sitter bara två socialdemokrater med vid bordet i unionens verkliga maktcentrum, där de 27 EU-ledarna fattar avgörande beslut om Europas framtid.",
+      "date": "2026-12-05T10:50:48.000Z",
+      "image": "https://static.bonniernews.se/ba/b1880738-fc8d-44fe-9334-b1c6d596179c.jpeg?io=1&width=1000",
+      "sourceId": "dn",
+      "source": "DN",
+      "color": "#0f4c81",
+      "category": "Sverige",
+      "paywall": true,
+      "id": "dn-4"
+    },
+    {
+      "title": "Socialdemokratin på reträtt när EU-länderna vrider åt höger",
+      "link": "https://www.dn.se/varlden/socialdemokratin-pa-retratt-nar-eu-landerna-vrider-at-hoger/",
+      "summary": "BERLIN/PARIS/STOCKHOLM. Socialdemokraterna backar och högerpartierna går framåt. Efter Spaniens Pedro Sánchez valförlust försvinner ytterligare en röd röst från EU:s maktländer. DN:s utrikesreportrar reder ut – så blåser de politiska vindarna i EU.",
+      "date": "2026-12-05T10:50:41.000Z",
+      "image": "https://static.bonniernews.se/ba/10f7340e-19d7-4133-bdcd-a7ff79584366.jpeg?io=1&width=1000",
+      "sourceId": "dn",
+      "source": "DN",
+      "color": "#0f4c81",
+      "category": "Sverige",
+      "paywall": true,
+      "id": "dn-5"
+    },
+    {
+      "title": "En gudabenådad toppståuppare med allt som krävs",
+      "link": "https://www.dn.se/kultur/en-gudabenadad-toppstauppare-med-allt-som-kravs/",
+      "summary": "Nour El Refai visar i sin nya ståupp-föreställning att hon har allt som krävs för scenen. Men när innehållet är 100 procent självbiografiskt blir frågan till slut hur intresserad publiken är av att höra om upphovspersonens liv, skriver DN:s Niklas Wahllöf.",
+      "date": "2026-12-05T10:45:19.000Z",
+      "image": "https://static.bonniernews.se/ba/de9dd754-33db-4a8a-8404-dbfa6b8fb152.jpeg?io=1&width=1000",
+      "sourceId": "dn",
+      "source": "DN",
+      "color": "#0f4c81",
+      "category": "Sverige",
+      "paywall": true,
+      "id": "dn-6"
+    },
+    {
+      "title": "Sanna, 38, vill prata sex – med dig: ”Måste våga”",
+      "link": "https://www.nsk.se/familj/sanna-38-vill-prata-sex-med-dig-maste-vaga/",
+      "summary": "Sexualitet är något av det mest naturliga i världen. I alla fall för Sanna Hundersmarck, 38. Hon är sexolog – en av tre i nordöstra Skåne – och önskar att fler delar hennes intresse för människans sexualitet och vågar sätta ord på det. Både när det funkar och när det inte gör det. – Sexualitet är inte bara lust.",
+      "date": "2026-12-05T10:45:00.000Z",
+      "image": "https://static.bonniernews.se/ba/bb1fa62d-bf07-44cf-8aa3-b8058e7ab3e0.jpeg?width=600",
+      "sourceId": "nsk",
+      "source": "Norra Skåne",
+      "color": "#6a4c93",
+      "category": "Lokalt",
+      "paywall": true,
+      "id": "nsk-7",
+      "alsoAt": [
+        "Kristianstadsbladet"
+      ]
+    },
+    {
+      "title": "Analys: ”Novembers globala värmerekord chockar – men nya data kan ge hopp”",
+      "link": "https://www.svt.se/nyheter/utrikes/analys-novembers-globala-varmerekord-chockar-men-nya-data-kan-ge-hopp",
+      "summary": "Rekordtemperaturen i november chockerade forskarna. Samtidigt finns nu nya siffror på vad boomen för sol- och vindkraft och elbilar faktiskt har gjort för att bromsa klimatförändringarna.",
+      "date": "2026-12-05T10:41:32.000Z",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.8/0.31/e1135f28968d85a6665f1e26e0dbe43751df51fdf03fc9c3ee7eacbb027a6a6c",
+      "sourceId": "svt-utrikes",
+      "source": "SVT Utrikes",
+      "color": "#1a1a1a",
+      "category": "Världen",
+      "paywall": false,
+      "id": "svt-utrikes-8"
+    },
+    {
+      "title": "Här lyckas han med omtalade slaget: ”Det är ett genidrag”",
+      "link": "https://www.svt.se/sport/bordtennis/har-lyckas-han-med-omtalade-slaget-det-ar-ett-genidrag",
+      "summary": "Här lyckas Josh Chua med bordtennisens mest omtalade slag. Klippet på hans fräckis hyllas på sociala medier. ”Det är ett genidrag”, skriver franska tidningen L'Équipe.",
+      "date": "2026-12-05T10:39:44.000Z",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/b1119b69f3c5e7c9807ccd0be76cd7bbea70357d8a73a60dec5f71306589d361",
+      "sourceId": "svt-sport",
+      "source": "SVT Sport",
+      "color": "#1a1a1a",
+      "category": "Sport",
+      "paywall": false,
+      "id": "svt-sport-9"
+    },
+    {
+      "title": "Thand Ringqvist (C) tappar i förtroende i Novus-mätning",
+      "link": "https://www.sverigesradio.se/artikel/9356785",
+      "summary": "Förtroendet går ner för Centerpartiets ledare och numera vice statsminister Elisabeth Thand Ringqvist, enligt en ny mätning från Novus som TV4 Nyheterna och GP beställt. Hon tappar åtta procentenheter på en månad, och ligger nu på tio procents förtroende.",
+      "date": "2026-12-05T10:39:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/83/7af884f7-4977-4943-a692-ddb4e7f86525.jpg?w=1200&h=675&q=75",
+      "sourceId": "ekot",
+      "source": "Ekot",
+      "color": "#1d4e89",
+      "category": "Sverige",
+      "paywall": false,
+      "id": "ekot-10",
+      "cluster": "k-aftonbladet-50",
+      "clusterSize": 2
+    },
+    {
+      "title": "Rödgröna partierna nekar till samtal om budget med C",
+      "link": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
+      "summary": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det förnekas nu av S, V och MP. – Pågår någon förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
+      "date": "2026-12-05T10:32:34.000Z",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.51/0.5/640517d13af9996254f95feb10585bafa056dec75aef47df30b379f573bf4f5b",
+      "sourceId": "svt-inrikes",
+      "source": "SVT Nyheter",
+      "color": "#1a1a1a",
+      "category": "Sverige",
+      "paywall": false,
+      "id": "svt-inrikes-11",
+      "cluster": "k-aftonbladet-29",
+      "clusterSize": 5
+    },
+    {
+      "title": "Misstänkte seriemördaren kan kopplas till fler försvunna kvinnor",
+      "link": "https://www.aftonbladet.se/nyheter/a/dJljEB/misstankte-seriemordaren-kan-kopplas-till-fler-forsvunna-kvinnor?utm_medium=rss",
+      "summary": "Kan finnas fler offer",
+      "date": "2026-12-05T10:29:19.000Z",
+      "image": "https://akamai.vgc.no/v2/images/92222d84-63c9-3092-ad3c-17e1a6df9591?format=auto&w=1000&s=a877e7a60d79e07f66addbb96e98c62cc8022eae",
+      "sourceId": "aftonbladet",
+      "source": "Aftonbladet",
+      "color": "#c8102e",
+      "category": "Sverige",
+      "paywall": false,
+      "id": "aftonbladet-12"
+    },
+    {
+      "title": "Larm om brand i Åhus var torrkokning",
+      "link": "https://www.nsk.se/kristianstad/larm-om-brand-i-lagenhet-i-ahus-4x-lc/",
+      "summary": "Räddningstjänsten larmades till en bostad på Kavrövägen i Åhus vid 10.15-tiden på lördagen.",
+      "date": "2026-12-05T10:20:59.000Z",
+      "image": "https://www.nsk.se/assets/static/nsk/og-image-logo.png",
+      "sourceId": "nsk",
+      "source": "Norra Skåne",
+      "color": "#6a4c93",
+      "category": "Lokalt",
+      "paywall": true,
+      "id": "nsk-13",
+      "alsoAt": [
+        "Kristianstadsbladet"
+      ]
+    },
+    {
+      "title": "Alla svenska herrar vidare i sprinten – norsk miss",
+      "link": "https://www.svt.se/sport/langdskidor/alla-svenska-herrar-vidare-i-sprinten-norsk-miss",
+      "summary": "Fler svenska herrar än norska i sprintfinalerna. Det slår vi fast efter kvalet i Trondheim.",
+      "date": "2026-12-05T10:17:38.000Z",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.66/0.39/98f1d0c8b47df5342a1ac72f12d1895627b4a035f1da715776254461c204fbe4",
+      "sourceId": "svt-sport",
+      "source": "SVT Sport",
+      "color": "#1a1a1a",
+      "category": "Sport",
+      "paywall": false,
+      "id": "svt-sport-14"
+    },
+    {
+      "title": "Hit går Buschs första resa som utrikesminister",
+      "link": "https://www.expressen.se/nyheter/politik/hit-gar-buschs-forsta-resa-som-utrikesminister/",
+      "summary": "Första samtalet gick till Ukraina. Men första resan som utrikesminister gör Ebba Busch (KD) – föga förvånande – till Finland. – Det blir redan på måndag, säger hon i TV4:s ”Nyhetsmorgon”.",
+      "date": "2026-12-05T10:11:21.000Z",
+      "image": "https://static.bonniernews.se/ba/3352dd65-bbbc-405a-9c53-8b337d6d5fcd.jpeg?crop=1647%2C927%2Cx705%2Cy162",
+      "sourceId": "expressen",
+      "source": "Expressen",
+      "color": "#d2232a",
+      "category": "Sverige",
+      "paywall": false,
+      "id": "expressen-15"
+    },
+    {
+      "title": "Fyra hotorden till Putin",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/natos-fyra-hotord-till-putin",
+      "summary": "Riktar in sig på ryska flottan • 40 ländernas löfte",
+      "date": "2026-12-05T10:10:42.000Z",
+      "image": "https://static.bonniernews.se/images/f3/4c/f34cc200d88546f9ab571cc99b850f40/16x9/original.jpg",
+      "sourceId": "expressen",
+      "source": "Expressen",
+      "color": "#d2232a",
+      "category": "Sverige",
+      "paywall": false,
+      "id": "expressen-16"
+    },
+    {
+      "title": "Mytisk och mäktig samisk skulptur på Moderna museet",
+      "link": "https://www.dn.se/kultur/mytisk-och-maktig-samisk-skulptur-pa-moderna-museet/",
+      "summary": "Moderna museet tillägnar nu den samiska konstnären Aage Gaup sin hittills största soloutställning. Både som skulptör och scenograf var han nyskapande och mångdimensionell, tycker Birgitta Rubin.",
+      "date": "2026-12-05T10:09:27.000Z",
+      "image": "https://static.bonniernews.se/ba/472948cb-b975-47d3-9aaf-710a92097266.jpeg?io=1&width=1000",
+      "sourceId": "dn",
+      "source": "DN",
+      "color": "#0f4c81",
+      "category": "Sverige",
+      "paywall": true,
+      "id": "dn-17"
+    },
+    {
       "title": "Bara dumsnåla drar in julborden",
       "link": "https://www.svd.se/a/OyQqAV/darfor-vacker-indragna-julbord-starka-kanslor?utm_medium=rss",
       "summary": "Politiker underskattar värdet av våra traditioner.",
@@ -110,7 +360,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-0"
+      "id": "svd-18"
     },
     {
       "title": "Slår tillbaka mot C: ”Inte blivit inbjudna”",
@@ -123,9 +373,9 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-1",
-      "cluster": "k-aftonbladet-12",
-      "clusterSize": 4
+      "id": "svd-19",
+      "cluster": "k-aftonbladet-29",
+      "clusterSize": 5
     },
     {
       "title": "Bildt om ryska fejksamtalet: ”Mer farlig hållning”",
@@ -138,12 +388,12 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-2",
-      "cluster": "k-aftonbladet-464",
+      "id": "expressen-20",
+      "cluster": "k-aftonbladet-481",
       "clusterSize": 2
     },
     {
-      "title": "”Det finns ju inte något blodprov för adhd”",
+      "title": "Nobelpriset visar något otroligt",
       "link": "https://www.svd.se/a/4E17M9/anders-hansen-finns-ju-inte-nagot-blodprov-for-adhd?utm_medium=rss",
       "summary": "",
       "date": "2026-12-05T09:48:41.000Z",
@@ -153,7 +403,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-3"
+      "id": "svd-21"
     },
     {
       "title": "Forskare: Därför har vi övergett smartklockan",
@@ -166,12 +416,12 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-4"
+      "id": "svd-22"
     },
     {
       "title": "Sara Junevik missar lördagens VM-final – har ryggskott",
       "link": "https://www.svt.se/sport/simning/sara-junevik-missar-lordagens-vm-final-har-ryggskott",
-      "summary": "Sara Junevik skulle kommit till start i damernas final i 100 meter fjäril. Men det blir ingen final för den nyblivna VM-silvermedaljören – på grund av ryggskott. – Vi vill inte ta några onödiga risker med Saras fortsatta säsong och viktiga år i åtanke, säger förbundskaptenen Martina Aronsson till SVT Sport.",
+      "summary": "Sara Junevik skulle kommit till start i damernas final i 100 meter fjäril. Men det blir ingen final för den nyblivna VM-silvermedaljören – på grund av ryggskott. – Vi vill inte ta några onödiga risker med Saras fortsatta säsong och viktiga år i åtanke, säger förbundskapten Martina Aronsson till SVT Sport.",
       "date": "2026-12-05T09:47:34.000Z",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.41/0.37/ad241d3ae0162d2fb0ef8bf337ecff37f703773854ce7288125a31168ed10a97",
       "sourceId": "svt-sport",
@@ -179,20 +429,23 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-5"
+      "id": "svt-sport-23"
     },
     {
       "title": "Bloodstains metal på Biljardkompaniet",
-      "link": "https://www.kristianstadsbladet.se/noje/bloodstains-metal-pa-biljardkompaniet/",
+      "link": "https://www.nsk.se/noje/bloodstains-metal-pa-biljardkompaniet/",
       "summary": "Metalbandet Bloodstain som Sweden Rock-debuterade förra året, och som senare varit på support-turné med Dark Tranquility, kommer till Kristianstad i februari.",
       "date": "2026-12-05T09:45:00.000Z",
       "image": "https://static.bonniernews.se/ba/db4c92f6-560b-4620-bf4d-3bc6e7551362.jpeg?width=600",
-      "sourceId": "kristianstadsbladet",
-      "source": "Kristianstadsbladet",
-      "color": "#264653",
+      "sourceId": "nsk",
+      "source": "Norra Skåne",
+      "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "kristianstadsbladet-6"
+      "id": "nsk-24",
+      "alsoAt": [
+        "Kristianstadsbladet"
+      ]
     },
     {
       "title": "Det här blev faktiskt inte alls underbart",
@@ -205,7 +458,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-7"
+      "id": "svd-25"
     },
     {
       "title": "Linn Svahn snabbast i sprintkvalet",
@@ -218,20 +471,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-8"
-    },
-    {
-      "title": "Larm om brand i Åhus var torrkokning",
-      "link": "https://www.kristianstadsbladet.se/kristianstad/larm-om-brand-i-lagenhet-i-ahus-77R2l/",
-      "summary": "Räddningstjänsten larmades till en bostad på Kavrövägen i Åhus vid 10.15-tiden på lördagen.",
-      "date": "2026-12-05T09:34:46.000Z",
-      "image": "https://www.kristianstadsbladet.se/assets/static/kb/og-image-logo.png",
-      "sourceId": "kristianstadsbladet",
-      "source": "Kristianstadsbladet",
-      "color": "#264653",
-      "category": "Lokalt",
-      "paywall": true,
-      "id": "kristianstadsbladet-9"
+      "id": "svt-sport-26"
     },
     {
       "title": "Skötarens farväl: ”Vi har tagit hand om varandra”",
@@ -244,7 +484,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-10"
+      "id": "dn-27"
     },
     {
       "title": "Vd:n glider som en majsorm och grenslar den anställda",
@@ -257,38 +497,27 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-11"
+      "id": "dn-28"
     },
     {
       "title": "Rödgröna förnekar budgetsamtal – \"är teater\"",
       "link": "https://www.aftonbladet.se/nyheter/a/9BO0pq/thand-ringqvist-om-budgeten-forhandlingar-pagar?utm_medium=rss",
       "summary": "Centerledaren Elisabeth Thand Ringqvist uppger att budgetförhandlingar pågår under helgen med ”alla…",
       "date": "2026-12-05T09:11:49.000Z",
-      "image": "https://akamai.vgc.no/v2/images/a78c26fe-e4b1-3727-9710-f7a2649fcdf4?format=auto&w=1000&s=ef2a06e6b222367cc7845909254e54f6693244d9",
+      "image": "https://akamai.vgc.no/v2/images/f774d99c-7e5e-32e6-8b5c-faf953e594d0?format=auto&w=1000&s=aeeb5c31a185b983165e8e56c9b620b270e60d82",
       "sourceId": "aftonbladet",
       "source": "Aftonbladet",
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-12",
+      "id": "aftonbladet-29",
       "alsoAt": [
-        "SvD"
+        "SvD",
+        "Norra Skåne",
+        "Kristianstadsbladet"
       ],
-      "cluster": "k-aftonbladet-12",
-      "clusterSize": 4
-    },
-    {
-      "title": "Fyra hotorden till Putin",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/natos-fyra-hotord-till-putin",
-      "summary": "Riktar in sig på ryska flottan • 40 ländernas löfte",
-      "date": "2026-12-05T09:02:55.000Z",
-      "image": "https://static.bonniernews.se/images/f3/4c/f34cc200d88546f9ab571cc99b850f40/16x9/original.jpg",
-      "sourceId": "expressen",
-      "source": "Expressen",
-      "color": "#d2232a",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "expressen-13"
+      "cluster": "k-aftonbladet-29",
+      "clusterSize": 5
     },
     {
       "title": "Kvinna fick både lön och sjukpenning – döms till fängelse",
@@ -301,7 +530,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-14",
+      "id": "nsk-30",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -317,7 +546,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-15",
+      "id": "nsk-31",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -333,7 +562,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-16"
+      "id": "expressen-32"
     },
     {
       "title": "Ordbråk om budgeten: Ingen förhandling, enligt S",
@@ -346,9 +575,9 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-17",
-      "cluster": "k-aftonbladet-12",
-      "clusterSize": 4
+      "id": "dn-33",
+      "cluster": "k-aftonbladet-29",
+      "clusterSize": 5
     },
     {
       "title": "Vita husets nya pressekreterare skapade militär läcka",
@@ -361,8 +590,8 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-18",
-      "cluster": "k-aftonbladet-85",
+      "id": "dn-34",
+      "cluster": "k-aftonbladet-101",
       "clusterSize": 5
     },
     {
@@ -376,9 +605,9 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-19",
-      "cluster": "k-aftonbladet-12",
-      "clusterSize": 4
+      "id": "expressen-35",
+      "cluster": "k-aftonbladet-29",
+      "clusterSize": 5
     },
     {
       "title": "Kjell, 73, startar stiftelse – för att rädda sjön: ”Mår inte bra”",
@@ -391,7 +620,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-20",
+      "id": "nsk-36",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -407,7 +636,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-21"
+      "id": "svd-37"
     },
     {
       "title": "Lastbil i brand – en död vid rastplats på E4",
@@ -420,8 +649,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-22",
-      "cluster": "k-aftonbladet-28",
+      "id": "expressen-38",
+      "cluster": "k-aftonbladet-44",
       "clusterSize": 2
     },
     {
@@ -435,7 +664,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-23"
+      "id": "svt-sport-39"
     },
     {
       "title": "Här är de fem bästa spelarna i SHL just nu – enligt SVT:s expert",
@@ -448,7 +677,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-24"
+      "id": "svt-sport-40"
     },
     {
       "title": "Så födde fyra bestialiska mord en helt ny litteraturform",
@@ -461,7 +690,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-25"
+      "id": "dn-41"
     },
     {
       "title": "Skotska Dropkick kommer till Grïsen",
@@ -474,7 +703,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-26",
+      "id": "nsk-42",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -490,7 +719,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-27"
+      "id": "expressen-43"
     },
     {
       "title": "En död efter brand i lastbil på E4",
@@ -503,8 +732,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-28",
-      "cluster": "k-aftonbladet-28",
+      "id": "aftonbladet-44",
+      "cluster": "k-aftonbladet-44",
       "clusterSize": 2
     },
     {
@@ -518,7 +747,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-29"
+      "id": "dn-45"
     },
     {
       "title": "Thand Ringqvist: Budgetförhandlingar pågår i helgen",
@@ -531,7 +760,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-30"
+      "id": "aftonbladet-46"
     },
     {
       "title": "Här är kulturministerns Spotifylistor",
@@ -544,7 +773,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-31"
+      "id": "aftonbladet-47"
     },
     {
       "title": "Tio år efter hajpen – vad hände med ”Pokémon go”?",
@@ -557,7 +786,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-32"
+      "id": "dn-48"
     },
     {
       "title": "Janssons ord om uppbrottet med Rydström: ”Tappade bort sig”",
@@ -570,7 +799,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-33"
+      "id": "svt-sport-49"
     },
     {
       "title": "Thand Ringqvist får lägst förtroende i mätning",
@@ -583,7 +812,9 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-34"
+      "id": "aftonbladet-50",
+      "cluster": "k-aftonbladet-50",
+      "clusterSize": 2
     },
     {
       "title": "Jensen Huang upprepade orden – över 200 gånger",
@@ -596,7 +827,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-35"
+      "id": "expressen-51"
     },
     {
       "title": "Massören tafsade på Elsa, 26: ”Kände mig smutsig”",
@@ -609,7 +840,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-36"
+      "id": "aftonbladet-52"
     },
     {
       "title": "Zelenskyjs hån",
@@ -622,7 +853,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-37"
+      "id": "expressen-53"
     },
     {
       "title": "Bildts pik till Trump",
@@ -635,7 +866,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-38"
+      "id": "expressen-54"
     },
     {
       "title": "Öppnar bakluckan – tror inte sina ögon",
@@ -648,7 +879,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-39"
+      "id": "expressen-55"
     },
     {
       "title": "Hemtjänsten i Näsum får egna lokaler: ”Inte optimalt tidigare”",
@@ -661,7 +892,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-40",
+      "id": "nsk-56",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -677,7 +908,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-41",
+      "id": "aftonbladet-57",
       "alsoAt": [
         "SvD"
       ]
@@ -693,7 +924,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-42"
+      "id": "expressen-58"
     },
     {
       "title": "EKG: Jag överlevde black week – men inte Hammarby",
@@ -706,7 +937,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-43"
+      "id": "dn-59"
     },
     {
       "title": "Ledare: Det märks att Kristersson inte trodde att han skulle bli statsminister igen",
@@ -719,7 +950,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-44"
+      "id": "dn-60"
     },
     {
       "title": "Ivar Stenberg upp i topp i rookie-poängligan",
@@ -732,7 +963,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-45"
+      "id": "svt-sport-61"
     },
     {
       "title": "Amanda Lind om regeringsfiaskot: ”Varit märkligt”",
@@ -745,8 +976,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-46",
-      "cluster": "k-aftonbladet-46",
+      "id": "aftonbladet-62",
+      "cluster": "k-aftonbladet-62",
       "clusterSize": 3
     },
     {
@@ -760,7 +991,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-47"
+      "id": "dn-63"
     },
     {
       "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”",
@@ -773,7 +1004,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-48",
+      "id": "aftonbladet-64",
       "alsoAt": [
         "SvD",
         "Norra Skåne",
@@ -791,7 +1022,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-49"
+      "id": "aftonbladet-65"
     },
     {
       "title": "Så har Sverige förberett sig för straffdramatik – EM-traumat ska inte upprepas",
@@ -804,7 +1035,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-50"
+      "id": "dn-66"
     },
     {
       "title": "Albert Svanberg sjuk i obotlig cancer",
@@ -817,7 +1048,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-51"
+      "id": "expressen-67"
     },
     {
       "title": "Kaoset – stönar om och om igen",
@@ -830,7 +1061,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-52"
+      "id": "expressen-68"
     },
     {
       "title": "Överläkare varnar för ”ful-ecstasy” – slår ut organen",
@@ -843,7 +1074,7 @@
       "color": "#e85d04",
       "category": "Lokalt",
       "paywall": false,
-      "id": "p4-kristianstad-53"
+      "id": "p4-kristianstad-69"
     },
     {
       "title": "Större bråk på Möllevången – en person förd till sjukhus",
@@ -856,7 +1087,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-54"
+      "id": "svt-skane-70"
     },
     {
       "title": "35-åring startar nytt företag i Hässleholm",
@@ -869,7 +1100,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-55",
+      "id": "nsk-71",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -885,7 +1116,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-56",
+      "id": "nsk-72",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -901,7 +1132,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-57"
+      "id": "dn-73"
     },
     {
       "title": "20-åring startar nytt företag i Hässleholm",
@@ -914,7 +1145,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-58",
+      "id": "nsk-74",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -930,7 +1161,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-59"
+      "id": "aftonbladet-75"
     },
     {
       "title": "37-åring startar nytt företag i Osby",
@@ -943,7 +1174,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-60",
+      "id": "nsk-76",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -959,7 +1190,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-61"
+      "id": "svd-77"
     },
     {
       "title": "Minst två döda i ryska attacker",
@@ -972,8 +1203,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-62",
-      "cluster": "k-aftonbladet-108",
+      "id": "svd-78",
+      "cluster": "k-aftonbladet-125",
       "clusterSize": 2
     },
     {
@@ -987,8 +1218,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-63",
-      "cluster": "k-aftonbladet-46",
+      "id": "expressen-79",
+      "cluster": "k-aftonbladet-62",
       "clusterSize": 3
     },
     {
@@ -1002,7 +1233,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-64"
+      "id": "expressen-80"
     },
     {
       "title": "Professorn: ”Utnyttja åldrandets sweet spot”",
@@ -1015,7 +1246,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-65"
+      "id": "svd-81"
     },
     {
       "title": "Blev mobbad – ”fick skydd av skinheads”",
@@ -1028,7 +1259,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-66"
+      "id": "svd-82"
     },
     {
       "title": "”Måste släppa röda linjerna omedelbart”",
@@ -1041,7 +1272,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-67"
+      "id": "svd-83"
     },
     {
       "title": "Deras dröm föll samman – på 78 dagar: ”Ett svek”",
@@ -1054,7 +1285,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-68"
+      "id": "aftonbladet-84"
     },
     {
       "title": "36-åring startar nytt företag i Hässleholm",
@@ -1067,7 +1298,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-69",
+      "id": "nsk-85",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1083,7 +1314,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-70"
+      "id": "svt-sport-86"
     },
     {
       "title": "Nytt skabbfall på Chalmers",
@@ -1096,8 +1327,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-71",
-      "cluster": "k-aftonbladet-112",
+      "id": "expressen-87",
+      "cluster": "k-aftonbladet-129",
       "clusterSize": 2
     },
     {
@@ -1111,7 +1342,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-72",
+      "id": "nsk-88",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1127,7 +1358,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-73"
+      "id": "ekot-89"
     },
     {
       "title": "Expert: Trump har hjälpt Kina öka sitt inflytande",
@@ -1140,7 +1371,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-74"
+      "id": "ekot-90"
     },
     {
       "title": "Amerikanskt stridsflyg har kraschat nära Iran",
@@ -1153,7 +1384,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-75"
+      "id": "expressen-91"
     },
     {
       "title": "Trump har utsett en ny presstalesperson – Michael Waltz får jobbet",
@@ -1166,8 +1397,8 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-76",
-      "cluster": "k-aftonbladet-85",
+      "id": "svt-utrikes-92",
+      "cluster": "k-aftonbladet-101",
       "clusterSize": 5
     },
     {
@@ -1181,8 +1412,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-77",
-      "cluster": "k-aftonbladet-46",
+      "id": "ekot-93",
+      "cluster": "k-aftonbladet-62",
       "clusterSize": 3
     },
     {
@@ -1196,7 +1427,7 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-78"
+      "id": "svt-utrikes-94"
     },
     {
       "title": "Mike Waltz blir Vita husets nya pressekreterare",
@@ -1209,8 +1440,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-79",
-      "cluster": "k-aftonbladet-85",
+      "id": "ekot-95",
+      "cluster": "k-aftonbladet-101",
       "clusterSize": 5
     },
     {
@@ -1224,7 +1455,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-80"
+      "id": "dn-96"
     },
     {
       "title": "Saffran – gott till mer än bara lussekatter",
@@ -1237,7 +1468,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-81"
+      "id": "dn-97"
     },
     {
       "title": "Så kan vi få mer liv i demokratin",
@@ -1250,7 +1481,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-82"
+      "id": "svd-98"
     },
     {
       "title": "”Politiker måste ställa krav på nya datacenter”",
@@ -1263,7 +1494,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-83"
+      "id": "svd-99"
     },
     {
       "title": "Rådet i influensatider: Inte för sent att smittsäkra julen",
@@ -1276,7 +1507,7 @@
       "color": "#e85d04",
       "category": "Lokalt",
       "paywall": false,
-      "id": "p4-kristianstad-84"
+      "id": "p4-kristianstad-100"
     },
     {
       "title": "FN-ambassadör ny presstalesperson i Vita huset",
@@ -1289,8 +1520,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-85",
-      "cluster": "k-aftonbladet-85",
+      "id": "aftonbladet-101",
+      "cluster": "k-aftonbladet-101",
       "clusterSize": 5
     },
     {
@@ -1304,7 +1535,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-86"
+      "id": "svt-inrikes-102"
     },
     {
       "title": "Michael Waltz blir Vita husets nye pressekreterare",
@@ -1317,8 +1548,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-87",
-      "cluster": "k-aftonbladet-85",
+      "id": "expressen-103",
+      "cluster": "k-aftonbladet-101",
       "clusterSize": 5
     },
     {
@@ -1332,8 +1563,8 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-88",
-      "cluster": "k-aftonbladet-93",
+      "id": "svt-utrikes-104",
+      "cluster": "k-aftonbladet-109",
       "clusterSize": 2
     },
     {
@@ -1347,7 +1578,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-89"
+      "id": "svt-inrikes-105"
     },
     {
       "title": "Företagaren sågar elområdena: ”Skulle stått ändlöst med bilar på motorvägen”",
@@ -1360,7 +1591,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-90"
+      "id": "svt-skane-106"
     },
     {
       "title": "Josefine har gjort nissebus i nio år: ”Bidrar till julmagin”",
@@ -1373,7 +1604,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-91"
+      "id": "svt-skane-107"
     },
     {
       "title": "Lista: Josephines bästa tips på Nissebus",
@@ -1386,7 +1617,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-92"
+      "id": "svt-skane-108"
     },
     {
       "title": "Gruvattack i Pakistan: Fem döda – flera gisslan",
@@ -1399,8 +1630,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-93",
-      "cluster": "k-aftonbladet-93",
+      "id": "aftonbladet-109",
+      "cluster": "k-aftonbladet-109",
       "clusterSize": 2
     },
     {
@@ -1414,7 +1645,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-94"
+      "id": "dn-110"
     },
     {
       "title": "Bosse Andersson: ”Hinn gärna med lite bus”",
@@ -1427,7 +1658,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-95"
+      "id": "dn-111"
     },
     {
       "title": "Insändare. Vem får makten när miljardärer skänker bort sina förmögenheter?",
@@ -1440,7 +1671,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-96"
+      "id": "dn-112"
     },
     {
       "title": "Amanda Sokolnicki: Anders Borgs förtäckta hot visar hur illa ute Centern är",
@@ -1453,7 +1684,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-97"
+      "id": "dn-113"
     },
     {
       "title": "Julhaverikommissionen: Triad släpper ”Tänd ett ljus” 1987",
@@ -1466,7 +1697,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-98"
+      "id": "dn-114"
     },
     {
       "title": "Uppgifter: Kraschat USA-flyg kan ha blivit nedskjutet",
@@ -1479,7 +1710,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-99"
+      "id": "ekot-115"
     },
     {
       "title": "”Per” styr upp gangbangs: Kvinnorna bestämmer",
@@ -1492,12 +1723,12 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-100"
+      "id": "expressen-116"
     },
     {
       "title": "Lucka 5: En studie i luftslott",
       "link": "https://www.svd.se/a/QrmMKW/lucka-5-en-studie-i-luftslott?utm_medium=rss",
-      "summary": "Skoningslös uppgörelse med en affärsstrategi.",
+      "summary": "Skoningslös uppgörelse med en diskutabel affärsstrategi.",
       "date": "2026-12-05T04:00:00.000Z",
       "image": "https://akamai.vgc.no/v2/images/5214b179-c20a-3cb9-9919-8ffa5dc063e2?format=auto&w=360&s=c7eccaa242fd4ed99ab893dd0ccba03bdbed31f2",
       "sourceId": "svd",
@@ -1505,7 +1736,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-101"
+      "id": "svd-117"
     },
     {
       "title": "Tiotusentals skånska jobb hotas av elkrisen",
@@ -1518,7 +1749,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-102",
+      "id": "nsk-118",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1534,7 +1765,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-103",
+      "id": "nsk-119",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1550,7 +1781,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-104",
+      "id": "nsk-120",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1566,7 +1797,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-105"
+      "id": "aftonbladet-121"
     },
     {
       "title": "Mystiska flygblad över Havanna – kräver demokrati",
@@ -1579,8 +1810,23 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-106",
-      "cluster": "k-aftonbladet-188",
+      "id": "svt-utrikes-122",
+      "cluster": "k-aftonbladet-205",
+      "clusterSize": 2
+    },
+    {
+      "title": "26 döda i tunnelbrand i Kina – förare flydde",
+      "link": "https://www.svt.se/nyheter/utrikes/minst-22-doda-i-tunnelbrand-i-kina",
+      "summary": "Minst 26 personer har omkommit i samband med en brand på en motorväg i östra Kina, rapporterar statliga kinesiska medier. Det klassas som den dödligaste vägtunnelbranden i världen på flera år.",
+      "date": "2026-12-05T03:29:51.000Z",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
+      "sourceId": "svt-utrikes",
+      "source": "SVT Utrikes",
+      "color": "#1a1a1a",
+      "category": "Världen",
+      "paywall": false,
+      "id": "svt-utrikes-123",
+      "cluster": "k-aftonbladet-128",
       "clusterSize": 2
     },
     {
@@ -1594,23 +1840,23 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-107",
-      "cluster": "k-aftonbladet-116",
+      "id": "ekot-124",
+      "cluster": "k-aftonbladet-133",
       "clusterSize": 2
     },
     {
-      "title": "Minst två döda efter ryska attacker",
+      "title": "Minst fyra döda efter ”massiv” rysk attack",
       "link": "https://www.aftonbladet.se/nyheter/a/r8gXqm/minst-tva-doda-efter-ryska-attacker?utm_medium=rss",
-      "summary": "Flera explosioner har hörts i Ukrainas huvudstad under fredagskvällen och den efterföljande natten.",
+      "summary": "Minst fyra personer har dödats i attacker mot Ukrainas huvudstad under fredagskvällen och den…",
       "date": "2026-12-05T03:08:02.000Z",
-      "image": "https://aftonbladet.se/monorepo-api/og/r8gXqm.png",
+      "image": "https://akamai.vgc.no/v2/images/a7194f9c-01e0-3b8b-9a84-95a1867e00da?format=auto&w=1000&s=2c9b6e8f269bb983759c88c7d416725f086461b0",
       "sourceId": "aftonbladet",
       "source": "Aftonbladet",
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-108",
-      "cluster": "k-aftonbladet-108",
+      "id": "aftonbladet-125",
+      "cluster": "k-aftonbladet-125",
       "clusterSize": 2
     },
     {
@@ -1624,7 +1870,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-109",
+      "id": "nsk-126",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1640,26 +1886,25 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-110",
+      "id": "nsk-127",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
     },
     {
-      "title": "26 döda i tunnelbrand i Kina – förare flydde",
+      "title": "Föraren flydde brinnande släp – 26 döda i tunnel",
       "link": "https://www.aftonbladet.se/nyheter/a/g3WjMB/minst-22-doda-i-tunnelbrand-i-kina?utm_medium=rss",
       "summary": "Minst 26 personer har omkommit i samband med en brand på en motorväg i östra Kina, rapporterar…",
       "date": "2026-12-05T02:35:48.000Z",
-      "image": "https://aftonbladet.se/monorepo-api/og/g3WjMB.png",
+      "image": "https://akamai.vgc.no/v2/images/56f15fe0-809e-371b-85a6-25ab20d40259?format=auto&w=1000&s=80b8f60c419966cb904de13c86218cb5386eb791",
       "sourceId": "aftonbladet",
       "source": "Aftonbladet",
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-111",
-      "alsoAt": [
-        "SVT Utrikes"
-      ]
+      "id": "aftonbladet-128",
+      "cluster": "k-aftonbladet-128",
+      "clusterSize": 2
     },
     {
       "title": "Nytt skabbfall på Chalmers – byggnad stängs",
@@ -1672,8 +1917,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-112",
-      "cluster": "k-aftonbladet-112",
+      "id": "aftonbladet-129",
+      "cluster": "k-aftonbladet-129",
       "clusterSize": 2
     },
     {
@@ -1687,7 +1932,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-113"
+      "id": "aftonbladet-130"
     },
     {
       "title": "Tunnelbrand i Kina – minst 22 döda",
@@ -1700,7 +1945,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-114"
+      "id": "ekot-131"
     },
     {
       "title": "Trump om hotet mot ”nästan alla länder i Europa”",
@@ -1713,7 +1958,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-115"
+      "id": "expressen-132"
     },
     {
       "title": "Ryssland uppmanas förhandla ”utan dröjsmål”",
@@ -1726,8 +1971,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-116",
-      "cluster": "k-aftonbladet-116",
+      "id": "aftonbladet-133",
+      "cluster": "k-aftonbladet-133",
       "clusterSize": 2
     },
     {
@@ -1741,7 +1986,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-117"
+      "id": "ekot-134"
     },
     {
       "title": "Nvidia medger brister",
@@ -1754,7 +1999,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-118"
+      "id": "svd-135"
     },
     {
       "title": "Oklart varför USA-plan störtade vid Hormuz",
@@ -1767,7 +2012,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-119",
+      "id": "aftonbladet-136",
       "alsoAt": [
         "SvD"
       ]
@@ -1783,7 +2028,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-120"
+      "id": "aftonbladet-137"
     },
     {
       "title": "Tåget öppnar dörren till nya upplevelser",
@@ -1796,7 +2041,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-121"
+      "id": "svd-138"
     },
     {
       "title": "”Mot slutet gråter vi båda två”",
@@ -1809,7 +2054,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-122"
+      "id": "svd-139"
     },
     {
       "title": "Flygkrasch nära sundet – piloten räddad ur vattnet",
@@ -1822,7 +2067,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-123"
+      "id": "aftonbladet-140"
     },
     {
       "title": "Huang vittnar igen nästa vecka",
@@ -1835,7 +2080,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-124"
+      "id": "svd-141"
     },
     {
       "title": "Marmorstein: Tre ministrar som får det tufft",
@@ -1848,7 +2093,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-125"
+      "id": "svt-inrikes-142"
     },
     {
       "title": "Namn och Nytt: Svetsloppa och fotbollshalsduk",
@@ -1861,7 +2106,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-126"
+      "id": "dn-143"
     },
     {
       "title": "Klimatomställningen ruinerar skattebetalarna!",
@@ -1874,7 +2119,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-127",
+      "id": "nsk-144",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1890,7 +2135,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-128",
+      "id": "nsk-145",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1906,7 +2151,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-129",
+      "id": "nsk-146",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1922,7 +2167,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-130",
+      "id": "nsk-147",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1938,7 +2183,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-131",
+      "id": "nsk-148",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1954,7 +2199,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-132",
+      "id": "nsk-149",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1970,7 +2215,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-133",
+      "id": "nsk-150",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -1986,7 +2231,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-134"
+      "id": "expressen-151"
     },
     {
       "title": "Nyheten om gripna svenskar skakar Mallorca: ”Otäckt”",
@@ -1999,7 +2244,7 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-135"
+      "id": "svt-utrikes-152"
     },
     {
       "title": "Fantastiskt fint – om det inte vore för konsertlokalen",
@@ -2012,7 +2257,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-136"
+      "id": "dn-153"
     },
     {
       "title": "Kaths gigantiska vinst – efter lotten kastades",
@@ -2025,7 +2270,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-137"
+      "id": "expressen-154"
     },
     {
       "title": "Ryska luftattacker i Kyjiv – ukrainskt public service-bolag har träffats",
@@ -2038,7 +2283,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-138"
+      "id": "ekot-155"
     },
     {
       "title": "Malin Baryard-Johnsson i tårar när Indiana tackades av",
@@ -2051,8 +2296,8 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-139",
-      "cluster": "k-dn-191",
+      "id": "svt-sport-156",
+      "cluster": "k-dn-208",
       "clusterSize": 2
     },
     {
@@ -2066,7 +2311,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-140"
+      "id": "expressen-157"
     },
     {
       "title": "Tre döms för mord på modell",
@@ -2079,7 +2324,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-141"
+      "id": "aftonbladet-158"
     },
     {
       "title": "Experten: Buschs Israelutspel kan slå tillbaka",
@@ -2092,7 +2337,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-142"
+      "id": "aftonbladet-159"
     },
     {
       "title": "S om Buschs utspel: Måste ta avstånd",
@@ -2105,7 +2350,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-143"
+      "id": "aftonbladet-160"
     },
     {
       "title": "Åhus med uddamålsseger i derbyt mot IF: ”Onödigt”",
@@ -2118,7 +2363,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-144",
+      "id": "nsk-161",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2134,8 +2379,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-145",
-      "cluster": "k-aftonbladet-212",
+      "id": "ekot-162",
+      "cluster": "k-aftonbladet-229",
       "clusterSize": 5
     },
     {
@@ -2149,7 +2394,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-146"
+      "id": "expressen-163"
     },
     {
       "title": "Expertens tre utropstecken efter Sveriges EM-premiär",
@@ -2162,7 +2407,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-147"
+      "id": "svt-sport-164"
     },
     {
       "title": "IFK tappar segern i derbyt – oavgjort hemma mot OV",
@@ -2175,7 +2420,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-148",
+      "id": "nsk-165",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2191,7 +2436,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-149"
+      "id": "dn-166"
     },
     {
       "title": "Lennartsson och Rosander målskyttar när Tollarp IBK förlorade",
@@ -2204,7 +2449,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-150",
+      "id": "nsk-167",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2220,7 +2465,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-151"
+      "id": "svd-168"
     },
     {
       "title": "Gates kusliga AI-varning – formulerar sju krav",
@@ -2233,7 +2478,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-152"
+      "id": "aftonbladet-169"
     },
     {
       "title": "Stark seger för Lönsboda mot Höllviken",
@@ -2246,7 +2491,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-153",
+      "id": "nsk-170",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2262,7 +2507,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-154",
+      "id": "nsk-171",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2278,7 +2523,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-155",
+      "id": "nsk-172",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2294,8 +2539,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-156",
-      "cluster": "k-expressen-338",
+      "id": "svd-173",
+      "cluster": "k-expressen-355",
       "clusterSize": 2
     },
     {
@@ -2309,8 +2554,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-157",
-      "cluster": "k-aftonbladet-171",
+      "id": "ekot-174",
+      "cluster": "k-aftonbladet-188",
       "clusterSize": 2
     },
     {
@@ -2324,7 +2569,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-158"
+      "id": "svd-175"
     },
     {
       "title": "Michael Winiarski: Därför trappar Putin upp propagandan mot Europa",
@@ -2337,7 +2582,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-159"
+      "id": "dn-176"
     },
     {
       "title": "De ryska och ukrainska drönarna slåss om samma kabel",
@@ -2350,7 +2595,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-160"
+      "id": "dn-177"
     },
     {
       "title": "Gratis filmvisning om Uno Karlsson: Kyrkans man i 40 år",
@@ -2363,7 +2608,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-161",
+      "id": "nsk-178",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2379,7 +2624,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-162",
+      "id": "nsk-179",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2395,7 +2640,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-163",
+      "id": "nsk-180",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2411,7 +2656,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-164"
+      "id": "ekot-181"
     },
     {
       "title": "Tele 2:s kontantkort i ryska drönare: ”Mycket allvarligt”",
@@ -2424,7 +2669,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-165"
+      "id": "expressen-182"
     },
     {
       "title": "Biel Nilsen efter flytt och poängtapp: ”Varit i vägen”",
@@ -2437,7 +2682,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-166",
+      "id": "nsk-183",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2453,7 +2698,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-167",
+      "id": "nsk-184",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2469,8 +2714,8 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-168",
-      "cluster": "k-aftonbladet-212",
+      "id": "dn-185",
+      "cluster": "k-aftonbladet-229",
       "clusterSize": 5
     },
     {
@@ -2484,7 +2729,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-169"
+      "id": "svt-sport-186"
     },
     {
       "title": "Experterna om Kristerssons nya regering: ”Var en skräll”",
@@ -2497,7 +2742,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-170"
+      "id": "expressen-187"
     },
     {
       "title": "Båt sjönk – över 20 migranter hittade döda",
@@ -2510,8 +2755,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-171",
-      "cluster": "k-aftonbladet-171",
+      "id": "aftonbladet-188",
+      "cluster": "k-aftonbladet-188",
       "clusterSize": 2
     },
     {
@@ -2525,7 +2770,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-172"
+      "id": "svt-sport-189"
     },
     {
       "title": "Formstarka Osby tog ny seger",
@@ -2538,7 +2783,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-173",
+      "id": "nsk-190",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2554,7 +2799,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-174"
+      "id": "svt-sport-191"
     },
     {
       "title": "Mystiskt plan över huvudstaden – släpper flygblad",
@@ -2567,7 +2812,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-175"
+      "id": "expressen-192"
     },
     {
       "title": "Statsvetaren: ”Tror Centern är väldigt nöjda”",
@@ -2580,7 +2825,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-176"
+      "id": "svt-inrikes-193"
     },
     {
       "title": "Succé för JVM-stjärnan – hjälte för Kalmar efter konstmål",
@@ -2593,7 +2838,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-177"
+      "id": "svt-sport-194"
     },
     {
       "title": "15-åringens snabba färd stoppad – blev av med A-traktorn",
@@ -2606,7 +2851,7 @@
       "color": "#264653",
       "category": "Lokalt",
       "paywall": true,
-      "id": "kristianstadsbladet-178"
+      "id": "kristianstadsbladet-195"
     },
     {
       "title": "Eurovisionlegendar har gått bort",
@@ -2619,7 +2864,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-179"
+      "id": "svd-196"
     },
     {
       "title": "Polisens miss: Letade i huset – missade kroppen",
@@ -2632,7 +2877,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-180"
+      "id": "aftonbladet-197"
     },
     {
       "title": "Kinas rymdvapen försökte skjuta ner robot från satellit",
@@ -2645,7 +2890,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-181"
+      "id": "dn-198"
     },
     {
       "title": "Här julhandlar folk 10 meter under marken: ”Upplevelse”",
@@ -2658,7 +2903,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-182",
+      "id": "nsk-199",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2674,7 +2919,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-183"
+      "id": "svt-sport-200"
     },
     {
       "title": "4 december: Missa inte dagens nyheter",
@@ -2687,7 +2932,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-184"
+      "id": "dn-201"
     },
     {
       "title": "Kaffe och kontanter stals vid inbrott på konditori",
@@ -2700,7 +2945,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-185",
+      "id": "nsk-202",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2716,7 +2961,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-186",
+      "id": "nsk-203",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2732,8 +2977,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-187",
-      "cluster": "k-aftonbladet-212",
+      "id": "expressen-204",
+      "cluster": "k-aftonbladet-229",
       "clusterSize": 5
     },
     {
@@ -2747,8 +2992,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-188",
-      "cluster": "k-aftonbladet-188",
+      "id": "aftonbladet-205",
+      "cluster": "k-aftonbladet-205",
       "clusterSize": 2
     },
     {
@@ -2762,7 +3007,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-189"
+      "id": "dn-206"
     },
     {
       "title": "Filippinernas vicepresident ställs inför riksrätt",
@@ -2775,7 +3020,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-190"
+      "id": "ekot-207"
     },
     {
       "title": "Känslosamt när Baryards drottning sadlades av",
@@ -2788,8 +3033,8 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-191",
-      "cluster": "k-dn-191",
+      "id": "dn-208",
+      "cluster": "k-dn-208",
       "clusterSize": 2
     },
     {
@@ -2803,7 +3048,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-192",
+      "id": "nsk-209",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2819,7 +3064,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-193",
+      "id": "nsk-210",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -2835,7 +3080,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-194"
+      "id": "svt-skane-211"
     },
     {
       "title": "Planen i Kina: Stoppa intimitet med robotar",
@@ -2848,7 +3093,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-195"
+      "id": "svd-212"
     },
     {
       "title": "Trumps förre rådgivare döms till fängelse",
@@ -2861,7 +3106,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-196"
+      "id": "dn-213"
     },
     {
       "title": "Olika bud om budgeten: ”Nu fortsätter samtalen”",
@@ -2874,7 +3119,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-197"
+      "id": "aftonbladet-214"
     },
     {
       "title": "Saga inför idolfinalen: ”Nu tar vi hem det för Skåne”",
@@ -2887,7 +3132,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-198"
+      "id": "svt-skane-215"
     },
     {
       "title": "Sverige föll i EM-premiären: ”Irriterad”",
@@ -2900,7 +3145,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-199"
+      "id": "dn-216"
     },
     {
       "title": "”Hellre ta skiten än att inte ha kompisar”",
@@ -2913,7 +3158,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-200"
+      "id": "svd-217"
     },
     {
       "title": "Den gudomliga vulkanen dödar och skapar",
@@ -2926,7 +3171,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-201"
+      "id": "svd-218"
     },
     {
       "title": "Högsta elpriserna i södra Sverige sedan 2022: ”Jättedyrt”",
@@ -2939,8 +3184,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-202",
-      "cluster": "k-ekot-202",
+      "id": "ekot-219",
+      "cluster": "k-ekot-219",
       "clusterSize": 2
     },
     {
@@ -2954,8 +3199,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-203",
-      "cluster": "k-ekot-226",
+      "id": "expressen-220",
+      "cluster": "k-ekot-243",
       "clusterSize": 3
     },
     {
@@ -2969,7 +3214,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-204"
+      "id": "svt-inrikes-221"
     },
     {
       "title": "Krabbtaska och Alfred Nobels favoritvin på årets meny",
@@ -2982,7 +3227,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-205"
+      "id": "dn-222"
     },
     {
       "title": "Stort stöd för Iraks nye premiärminister: ”Idag börjar en ny era”",
@@ -2995,7 +3240,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-206"
+      "id": "ekot-223"
     },
     {
       "title": "DN Debatt. ”Avgörande klimatbeslut måste fattas senast nästa år”",
@@ -3008,7 +3253,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-207"
+      "id": "dn-224"
     },
     {
       "title": "Experten om JVM-truppen: ”Sverige är inte guldfavoriter”",
@@ -3021,7 +3266,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-208"
+      "id": "svt-sport-225"
     },
     {
       "title": "Karfs första ord efter gripandet: ”En chock”",
@@ -3034,7 +3279,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-209"
+      "id": "expressen-226"
     },
     {
       "title": "Andreas Carlson (KD) petad som minister – nya jobbet",
@@ -3047,7 +3292,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-210"
+      "id": "expressen-227"
     },
     {
       "title": "De nya ministrarnas skelett i garderoben: Cannabis och kolkraftverk",
@@ -3060,7 +3305,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-211"
+      "id": "svt-inrikes-228"
     },
     {
       "title": "Trumps förre rådgivare dömd till fängelse",
@@ -3073,8 +3318,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-212",
-      "cluster": "k-aftonbladet-212",
+      "id": "aftonbladet-229",
+      "cluster": "k-aftonbladet-229",
       "clusterSize": 5
     },
     {
@@ -3088,7 +3333,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-213"
+      "id": "aftonbladet-230"
     },
     {
       "title": "Tung svensk förlust i EM-premiären",
@@ -3101,7 +3346,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-214"
+      "id": "svt-sport-231"
     },
     {
       "title": "Jysk återkallar dekorationstomte",
@@ -3114,8 +3359,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-215",
-      "cluster": "k-aftonbladet-219",
+      "id": "ekot-232",
+      "cluster": "k-aftonbladet-236",
       "clusterSize": 3
     },
     {
@@ -3129,8 +3374,8 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-216",
-      "cluster": "k-aftonbladet-212",
+      "id": "svt-utrikes-233",
+      "cluster": "k-aftonbladet-229",
       "clusterSize": 5
     },
     {
@@ -3144,7 +3389,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-217"
+      "id": "dn-234"
     },
     {
       "title": "AI ger en skarpare bild av Sveriges skogar",
@@ -3157,7 +3402,7 @@
       "color": "#3a7d44",
       "category": "Vetenskap",
       "paywall": false,
-      "id": "forskning-218"
+      "id": "forskning-235"
     },
     {
       "title": "Tomte kan innehålla asbest – återkallas",
@@ -3170,8 +3415,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-219",
-      "cluster": "k-aftonbladet-219",
+      "id": "aftonbladet-236",
+      "cluster": "k-aftonbladet-236",
       "clusterSize": 3
     },
     {
@@ -3185,7 +3430,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-220"
+      "id": "dn-237"
     },
     {
       "title": "Vances drag – härmar Trump mitt på scen",
@@ -3198,7 +3443,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-221"
+      "id": "expressen-238"
     },
     {
       "title": "Patient fick ingen säng – satt hel dag med spruckna revben",
@@ -3211,7 +3456,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-222",
+      "id": "nsk-239",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -3227,7 +3472,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-223"
+      "id": "svt-sport-240"
     },
     {
       "title": "Storpublik väntar i playoffavgörandet: ”Det har vi förtjänat”",
@@ -3240,7 +3485,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-224"
+      "id": "dn-241"
     },
     {
       "title": "Jysk återkallar tomte – kan innehålla asbest",
@@ -3253,8 +3498,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-225",
-      "cluster": "k-aftonbladet-219",
+      "id": "expressen-242",
+      "cluster": "k-aftonbladet-236",
       "clusterSize": 3
     },
     {
@@ -3268,8 +3513,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-226",
-      "cluster": "k-ekot-226",
+      "id": "ekot-243",
+      "cluster": "k-ekot-243",
       "clusterSize": 3
     },
     {
@@ -3283,7 +3528,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-227",
+      "id": "nsk-244",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -3299,8 +3544,8 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-228",
-      "cluster": "k-ekot-226",
+      "id": "svt-utrikes-245",
+      "cluster": "k-ekot-243",
       "clusterSize": 3
     },
     {
@@ -3314,7 +3559,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-229"
+      "id": "ekot-246"
     },
     {
       "title": "Ryssland: Lavrov leder ryska G20-delegation",
@@ -3327,7 +3572,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-230"
+      "id": "aftonbladet-247"
     },
     {
       "title": "Kunder ser rött efter Black Friday – anmälningarna ökar",
@@ -3340,7 +3585,7 @@
       "color": "#e85d04",
       "category": "Lokalt",
       "paywall": false,
-      "id": "p4-kristianstad-231"
+      "id": "p4-kristianstad-248"
     },
     {
       "title": "Försvaret kan stoppa Kirunagruva",
@@ -3353,7 +3598,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-232"
+      "id": "svd-249"
     },
     {
       "title": "Nya regeringen vill ha breddad elbilspremie",
@@ -3366,7 +3611,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-233"
+      "id": "expressen-250"
     },
     {
       "title": "B/A Grill: Stjärnkocken går sin egen väg – vågar utmana köttrenden",
@@ -3379,7 +3624,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-234"
+      "id": "dn-251"
     },
     {
       "title": "Nya ministern Niels Paarup-Petersen (C): ”Jag är dansk”",
@@ -3392,7 +3637,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-235"
+      "id": "expressen-252"
     },
     {
       "title": "Krogkommissionen tipsar om gömda pärlor i Stockholm",
@@ -3405,7 +3650,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-236"
+      "id": "dn-253"
     },
     {
       "title": "OSSE i kris – organisationen riskerar att lamslås",
@@ -3418,8 +3663,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-237",
-      "cluster": "k-aftonbladet-300",
+      "id": "ekot-254",
+      "cluster": "k-aftonbladet-317",
       "clusterSize": 2
     },
     {
@@ -3433,7 +3678,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-238"
+      "id": "aftonbladet-255"
     },
     {
       "title": "Man swishade tia – åtalas efter sexfråga",
@@ -3446,7 +3691,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-239"
+      "id": "aftonbladet-256"
     },
     {
       "title": "Tyringe tar emot topplaget – se mötet med Borås här",
@@ -3459,7 +3704,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-240",
+      "id": "nsk-257",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -3475,7 +3720,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-241"
+      "id": "dn-258"
     },
     {
       "title": "Hiss och diss av nya regeringen",
@@ -3488,7 +3733,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-242"
+      "id": "svd-259"
     },
     {
       "title": "Kristersson petade sju – kan få miljonersättning",
@@ -3501,7 +3746,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-243"
+      "id": "expressen-260"
     },
     {
       "title": "Hyresjätte lämnar förhandling – 4 000 hushåll drabbas",
@@ -3514,7 +3759,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-244"
+      "id": "aftonbladet-261"
     },
     {
       "title": "”Stort grattis” på Hägerstensåsens medborgarhus: ”Vi är i en förälskelsefas”",
@@ -3527,7 +3772,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-245"
+      "id": "dn-262"
     },
     {
       "title": "Trumps mediebolag pressas av skulder och utredningar",
@@ -3540,7 +3785,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-246"
+      "id": "dn-263"
     },
     {
       "title": "Ministrarnas miljoninkomster – här är hela listan",
@@ -3553,7 +3798,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-247"
+      "id": "aftonbladet-264"
     },
     {
       "title": "Blåtunga hittad i kalvfoster",
@@ -3566,7 +3811,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-248"
+      "id": "aftonbladet-265"
     },
     {
       "title": "Nya klimatministern: Måste samarbeta med alla partier",
@@ -3579,7 +3824,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-249"
+      "id": "dn-266"
     },
     {
       "title": "Tomas Ramberg: Ingen fredspipa om energin",
@@ -3592,7 +3837,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-250"
+      "id": "dn-267"
     },
     {
       "title": "Stort kulturpris till Lilith: ”Konstnärskap med humor, mod och fantasi”",
@@ -3605,7 +3850,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-251",
+      "id": "nsk-268",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -3621,7 +3866,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-252"
+      "id": "aftonbladet-269"
     },
     {
       "title": "Uppgifter: Stor budgetspricka – Ådahl vägrar förhandla",
@@ -3634,8 +3879,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-253",
-      "cluster": "k-aftonbladet-253",
+      "id": "aftonbladet-270",
+      "cluster": "k-aftonbladet-270",
       "clusterSize": 5
     },
     {
@@ -3649,7 +3894,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-254",
+      "id": "nsk-271",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -3665,7 +3910,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-255"
+      "id": "ekot-272"
     },
     {
       "title": "Succé för Frida Westman – tar första världscupsegern",
@@ -3678,7 +3923,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-256"
+      "id": "svt-sport-273"
     },
     {
       "title": "Utgivaren: Ta politikernas kritik med en stor nypa salt",
@@ -3691,7 +3936,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-257"
+      "id": "svt-inrikes-274"
     },
     {
       "title": "Netanyahus försök att behålla makten i Israel",
@@ -3704,8 +3949,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-258",
-      "cluster": "k-aftonbladet-349",
+      "id": "ekot-275",
+      "cluster": "k-aftonbladet-366",
       "clusterSize": 2
     },
     {
@@ -3719,7 +3964,7 @@
       "color": "#3a7d44",
       "category": "Vetenskap",
       "paywall": false,
-      "id": "forskning-259"
+      "id": "forskning-276"
     },
     {
       "title": "Rysk ilska mot Frankrike och Storbritannien",
@@ -3732,7 +3977,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-260"
+      "id": "expressen-277"
     },
     {
       "title": "Här är åttabarns­mamman i rätten efter två och ett halvt år på flykt",
@@ -3745,7 +3990,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-261"
+      "id": "aftonbladet-278"
     },
     {
       "title": "Man dömd för mord inspirerat av tv-serie",
@@ -3758,7 +4003,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-262"
+      "id": "aftonbladet-279"
     },
     {
       "title": "Nytt hus i klassisk stil på gång i Majorna",
@@ -3771,7 +4016,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-263"
+      "id": "aftonbladet-280"
     },
     {
       "title": "Folkets krav på den nya regeringen: ”Rättvisa elpriser”",
@@ -3784,7 +4029,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-264"
+      "id": "ekot-281"
     },
     {
       "title": "Nya kulturministern om extra stöd till public service: ”Kommer att visa sig”",
@@ -3797,7 +4042,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-265"
+      "id": "dn-282"
     },
     {
       "title": "Gård i Osby får ny ägare",
@@ -3810,7 +4055,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-266",
+      "id": "nsk-283",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -3826,7 +4071,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-267"
+      "id": "svd-284"
     },
     {
       "title": "Lider du också av ”Waldens syndrom”?",
@@ -3839,7 +4084,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-268"
+      "id": "svd-285"
     },
     {
       "title": "Tyskland återlämnar föremål som nazisterna tog",
@@ -3852,7 +4097,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-269"
+      "id": "aftonbladet-286"
     },
     {
       "title": "Furtenbach: ”Högsta post Moderaterna kunde tänka sig att släppa”",
@@ -3865,7 +4110,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-270"
+      "id": "ekot-287"
     },
     {
       "title": "Rasar efter larmet – miljarder kan frysas",
@@ -3878,7 +4123,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-271"
+      "id": "svd-288"
     },
     {
       "title": "Ovanliga scener när Hizbollah försöker väcka sin rörelse",
@@ -3891,7 +4136,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-272"
+      "id": "dn-289"
     },
     {
       "title": "Facklig oro för nya arbetsmarknadsministern",
@@ -3904,7 +4149,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-273"
+      "id": "ekot-290"
     },
     {
       "title": "Barn- och idrottsminister: Nike Örbrink (KD)",
@@ -3917,8 +4162,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-274",
-      "cluster": "k-aftonbladet-413",
+      "id": "ekot-291",
+      "cluster": "k-aftonbladet-430",
       "clusterSize": 3
     },
     {
@@ -3932,7 +4177,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-275"
+      "id": "expressen-292"
     },
     {
       "title": "Uppgift: C drog sig ur förhandling om budget",
@@ -3945,8 +4190,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-276",
-      "cluster": "k-aftonbladet-253",
+      "id": "svd-293",
+      "cluster": "k-aftonbladet-270",
       "clusterSize": 5
     },
     {
@@ -3960,7 +4205,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-277"
+      "id": "ekot-294"
     },
     {
       "title": "Insändare. Noterat av DN:s läsare den 4 december",
@@ -3973,7 +4218,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-278"
+      "id": "dn-295"
     },
     {
       "title": "Landsbygdsminister: Hanna Wagenius (C)",
@@ -3986,7 +4231,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-279"
+      "id": "ekot-296"
     },
     {
       "title": "Ministrarnas skelett i garderoben: Gräs, böter och fejkleg",
@@ -3999,7 +4244,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-280"
+      "id": "dn-297"
     },
     {
       "title": "Socialminister: Lina Nordquist (L)",
@@ -4012,7 +4257,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-281"
+      "id": "ekot-298"
     },
     {
       "title": "Utmaningen: ”Hålla Åkesson på gott humör utan att C imploderar”",
@@ -4025,7 +4270,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-282"
+      "id": "svt-inrikes-299"
     },
     {
       "title": "Arbetsmarknadsminister: Magnus Demervall (C)",
@@ -4038,8 +4283,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-283",
-      "cluster": "k-ekot-283",
+      "id": "ekot-300",
+      "cluster": "k-ekot-300",
       "clusterSize": 2
     },
     {
@@ -4053,7 +4298,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-284"
+      "id": "svd-301"
     },
     {
       "title": "Lindell med ljudet av Memphis och Muscle Shoals",
@@ -4066,7 +4311,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-285",
+      "id": "nsk-302",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4082,7 +4327,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-286"
+      "id": "aftonbladet-303"
     },
     {
       "title": "Kulturminister: Niels Paarup-Petersen (C)",
@@ -4095,8 +4340,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-287",
-      "cluster": "k-ekot-287",
+      "id": "ekot-304",
+      "cluster": "k-ekot-304",
       "clusterSize": 3
     },
     {
@@ -4110,7 +4355,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-288"
+      "id": "ekot-305"
     },
     {
       "title": "Miljö- och klimatminister: Emma Ytterell (C)",
@@ -4123,8 +4368,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-289",
-      "cluster": "k-aftonbladet-393",
+      "id": "ekot-306",
+      "cluster": "k-aftonbladet-410",
       "clusterSize": 2
     },
     {
@@ -4138,7 +4383,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-290"
+      "id": "ekot-307"
     },
     {
       "title": "Hårda orden mot Alvar Myhlback från Norge",
@@ -4151,7 +4396,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-291"
+      "id": "svt-sport-308"
     },
     {
       "title": "De blir C-nykomlingarna i regeringen: ”Håll gränsen”",
@@ -4164,7 +4409,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-292"
+      "id": "dn-309"
     },
     {
       "title": "Ebba Busch: Vi kommer fortsätta att fördöma Israel",
@@ -4177,7 +4422,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-293"
+      "id": "dn-310"
     },
     {
       "title": "Förskollärarnas larm: ”Räcker inte till”",
@@ -4190,7 +4435,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-294"
+      "id": "aftonbladet-311"
     },
     {
       "title": "Fem döda efter explosion med ”allvarliga konsekvenser” på rysk kärnanläggning",
@@ -4203,8 +4448,8 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-295",
-      "cluster": "k-aftonbladet-531",
+      "id": "dn-312",
+      "cluster": "k-aftonbladet-548",
       "clusterSize": 4
     },
     {
@@ -4218,7 +4463,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-296"
+      "id": "svd-313"
     },
     {
       "title": "Regeringen pekar i rätt riktning",
@@ -4231,7 +4476,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-297",
+      "id": "nsk-314",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4247,7 +4492,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-298",
+      "id": "nsk-315",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4263,7 +4508,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-299"
+      "id": "svt-skane-316"
     },
     {
       "title": "Djup kris i Osse: ”Vår organisation står på spel”",
@@ -4276,11 +4521,11 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-300",
+      "id": "aftonbladet-317",
       "alsoAt": [
         "SvD"
       ],
-      "cluster": "k-aftonbladet-300",
+      "cluster": "k-aftonbladet-317",
       "clusterSize": 2
     },
     {
@@ -4294,7 +4539,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-301"
+      "id": "expressen-318"
     },
     {
       "title": "För första gången är Ebba Busch nervös",
@@ -4307,8 +4552,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-302",
-      "cluster": "k-aftonbladet-450",
+      "id": "svd-319",
+      "cluster": "k-aftonbladet-467",
       "clusterSize": 3
     },
     {
@@ -4322,7 +4567,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-303",
+      "id": "nsk-320",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4338,7 +4583,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-304"
+      "id": "dn-321"
     },
     {
       "title": "DN väljer: Veckans bästa låtar, vecka 49",
@@ -4351,7 +4596,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-305"
+      "id": "dn-322"
     },
     {
       "title": "Tomas Axnér reagerar på omtalade videon från 2015: ”Var jävligt sur”",
@@ -4364,7 +4609,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-306"
+      "id": "svt-sport-323"
     },
     {
       "title": "”Går in i Man United – loser”",
@@ -4377,7 +4622,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-307"
+      "id": "svd-324"
     },
     {
       "title": "Öppen konflikt inom Moderaterna i Lomma – ordförande kuppades in",
@@ -4390,7 +4635,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-308"
+      "id": "svt-skane-325"
     },
     {
       "title": "Skrällar och skelett i garderoben – så blir nya regeringen",
@@ -4403,7 +4648,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-309"
+      "id": "dn-326"
     },
     {
       "title": "LO-basens hot: ”Då blir han inte långvarig”",
@@ -4416,8 +4661,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-310",
-      "cluster": "k-aftonbladet-311",
+      "id": "svd-327",
+      "cluster": "k-aftonbladet-328",
       "clusterSize": 2
     },
     {
@@ -4431,8 +4676,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-311",
-      "cluster": "k-aftonbladet-311",
+      "id": "aftonbladet-328",
+      "cluster": "k-aftonbladet-328",
       "clusterSize": 2
     },
     {
@@ -4446,7 +4691,7 @@
       "color": "#e85d04",
       "category": "Lokalt",
       "paywall": false,
-      "id": "p4-kristianstad-312"
+      "id": "p4-kristianstad-329"
     },
     {
       "title": "Nya bud om skolbeslut – kallar till extra politiskt möte",
@@ -4459,7 +4704,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-313",
+      "id": "nsk-330",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4475,7 +4720,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-314"
+      "id": "svt-sport-331"
     },
     {
       "title": "Fastighet i Kristianstad har fått ny ägare",
@@ -4488,7 +4733,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-315",
+      "id": "nsk-332",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4504,7 +4749,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-316"
+      "id": "expressen-333"
     },
     {
       "title": "Yrkeshögskolan Syd firar 30: ”Vi lyckas väldigt bra”",
@@ -4517,7 +4762,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-317",
+      "id": "nsk-334",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4533,7 +4778,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-318"
+      "id": "svd-335"
     },
     {
       "title": "Bakslag för Martin Ponsiluoma: ”Förvånad att det inte är bättre”",
@@ -4546,7 +4791,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-319"
+      "id": "svt-sport-336"
     },
     {
       "title": "Poliser utklädda till Uber Eats-bud grep Andreas Malm: ”Angrepp på yttrandefriheten”",
@@ -4559,7 +4804,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-320"
+      "id": "dn-337"
     },
     {
       "title": "Nästa Buschhållplats: Världen",
@@ -4572,7 +4817,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-321"
+      "id": "aftonbladet-338"
     },
     {
       "title": "Bedragare fjärrstyrde mans dator – shoppade loss för 40 000",
@@ -4585,7 +4830,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-322",
+      "id": "nsk-339",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4601,7 +4846,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-323"
+      "id": "dn-340"
     },
     {
       "title": "Söker kontakt med Putin – via Abramovitj",
@@ -4614,7 +4859,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-324"
+      "id": "aftonbladet-341"
     },
     {
       "title": "Axnérs varning inför EM: Sverige måste hitta tillbaka",
@@ -4627,7 +4872,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-325"
+      "id": "dn-342"
     },
     {
       "title": "Leo Gerdén: Någon lär behöva sätta munkavle på nya ministern",
@@ -4640,7 +4885,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-326"
+      "id": "dn-343"
     },
     {
       "title": "Därför slåss Frankrike om två obebodda öar i Stilla havet",
@@ -4653,7 +4898,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-327"
+      "id": "dn-344"
     },
     {
       "title": "M, L, KD och SD överens om övergångsbudgeten",
@@ -4666,8 +4911,8 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-328",
-      "cluster": "k-aftonbladet-253",
+      "id": "svt-inrikes-345",
+      "cluster": "k-aftonbladet-270",
       "clusterSize": 5
     },
     {
@@ -4681,7 +4926,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-329"
+      "id": "svt-sport-346"
     },
     {
       "title": "”Planetär tryckkokare” – november slår alla rekord",
@@ -4694,7 +4939,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-330",
+      "id": "aftonbladet-347",
       "alsoAt": [
         "SvD",
         "Norra Skåne",
@@ -4712,7 +4957,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-331"
+      "id": "dn-348"
     },
     {
       "title": "Ritade Sirius klubbmärke – bor i Yngsjö: ”Var hedervärt”",
@@ -4725,7 +4970,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-332",
+      "id": "nsk-349",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4741,8 +4986,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-333",
-      "cluster": "k-aftonbladet-494",
+      "id": "expressen-350",
+      "cluster": "k-aftonbladet-511",
       "clusterSize": 4
     },
     {
@@ -4756,7 +5001,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-334"
+      "id": "svd-351"
     },
     {
       "title": "Modos supertalang får chansen i JVM-truppen",
@@ -4769,7 +5014,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-335"
+      "id": "dn-352"
     },
     {
       "title": "Biologisk mångfald möjlig även i täta städer",
@@ -4782,7 +5027,7 @@
       "color": "#3a7d44",
       "category": "Vetenskap",
       "paywall": false,
-      "id": "forskning-336"
+      "id": "forskning-353"
     },
     {
       "title": "Häll krossade det svenska rekordet – och skrev historia",
@@ -4795,7 +5040,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-337"
+      "id": "dn-354"
     },
     {
       "title": "Kvinnan i Coldplay-skandalen: Nvidia-vd:n borde avgått",
@@ -4808,8 +5053,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-338",
-      "cluster": "k-expressen-338",
+      "id": "expressen-355",
+      "cluster": "k-expressen-355",
       "clusterSize": 2
     },
     {
@@ -4823,7 +5068,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-339"
+      "id": "aftonbladet-356"
     },
     {
       "title": "Beata Olsson visar straffknepet: ”Ser lite dum ut”",
@@ -4836,7 +5081,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-340"
+      "id": "svt-sport-357"
     },
     {
       "title": "Mumie hittad i Alperna",
@@ -4849,7 +5094,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-341"
+      "id": "svd-358"
     },
     {
       "title": "Nya C-ministern Magnus Demervalls kampanj: Fuck facket",
@@ -4862,8 +5107,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-342",
-      "cluster": "k-ekot-283",
+      "id": "expressen-359",
+      "cluster": "k-ekot-300",
       "clusterSize": 2
     },
     {
@@ -4877,7 +5122,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-343"
+      "id": "dn-360"
     },
     {
       "title": "Väl övertydligt om 17-åring i porrbranschen",
@@ -4890,7 +5135,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-344"
+      "id": "svd-361"
     },
     {
       "title": "”Mitt parti har kallats för rasister i 20 år”",
@@ -4903,7 +5148,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-345"
+      "id": "svd-362"
     },
     {
       "title": "Mumifierad man hittad i Alperna",
@@ -4916,8 +5161,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-346",
-      "cluster": "k-aftonbladet-352",
+      "id": "expressen-363",
+      "cluster": "k-aftonbladet-369",
       "clusterSize": 2
     },
     {
@@ -4931,7 +5176,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-347"
+      "id": "svt-sport-364"
     },
     {
       "title": "47-åring ny ägare till hus",
@@ -4944,7 +5189,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-348",
+      "id": "nsk-365",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -4960,12 +5205,12 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-349",
+      "id": "aftonbladet-366",
       "alsoAt": [
         "DN",
         "SvD"
       ],
-      "cluster": "k-aftonbladet-349",
+      "cluster": "k-aftonbladet-366",
       "clusterSize": 2
     },
     {
@@ -4979,7 +5224,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-350"
+      "id": "aftonbladet-367"
     },
     {
       "title": "Kan bara sluta på ett enda sätt?",
@@ -4992,7 +5237,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-351"
+      "id": "expressen-368"
     },
     {
       "title": "Schweiz vädjar: Hjälp oss identifiera alpmumie",
@@ -5005,8 +5250,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-352",
-      "cluster": "k-aftonbladet-352",
+      "id": "aftonbladet-369",
+      "cluster": "k-aftonbladet-369",
       "clusterSize": 2
     },
     {
@@ -5020,7 +5265,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-353"
+      "id": "svt-skane-370"
     },
     {
       "title": "Kristersson: Folket vill se samarbete i politiken",
@@ -5033,7 +5278,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-354",
+      "id": "aftonbladet-371",
       "alsoAt": [
         "SvD",
         "Norra Skåne",
@@ -5051,7 +5296,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-355",
+      "id": "nsk-372",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5067,7 +5312,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-356"
+      "id": "svt-sport-373"
     },
     {
       "title": "Orden som gör Åkesson orolig: ”Förödande”",
@@ -5080,8 +5325,8 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-357",
-      "cluster": "k-expressen-430",
+      "id": "svt-inrikes-374",
+      "cluster": "k-expressen-447",
       "clusterSize": 2
     },
     {
@@ -5095,7 +5340,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-358"
+      "id": "dn-375"
     },
     {
       "title": "Fem fartyg stoppade i Hormuzsundet",
@@ -5108,7 +5353,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-359"
+      "id": "aftonbladet-376"
     },
     {
       "title": "AI-hotet mot bitcoin: Har mest att förlora",
@@ -5121,7 +5366,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-360"
+      "id": "svd-377"
     },
     {
       "title": "Shiamuslimsk ledare samlar folkmassor i Bagdad",
@@ -5134,7 +5379,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-361"
+      "id": "aftonbladet-378"
     },
     {
       "title": "Ukraina: Ryskt sabotagenätverk avslöjat",
@@ -5147,7 +5392,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-362"
+      "id": "aftonbladet-379"
     },
     {
       "title": "Tidigare Tidöpartierna överens om budgeten",
@@ -5160,7 +5405,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-363",
+      "id": "aftonbladet-380",
       "alsoAt": [
         "SvD",
         "Norra Skåne",
@@ -5178,7 +5423,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-364",
+      "id": "aftonbladet-381",
       "alsoAt": [
         "SvD"
       ]
@@ -5194,7 +5439,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-365"
+      "id": "svd-382"
     },
     {
       "title": "Kritik mot Kristerssons regeringsförklaring: ”Tom på satsningar”",
@@ -5207,7 +5452,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-366"
+      "id": "dn-383"
     },
     {
       "title": "Snart kan Apple Watch lyssna på allt hela tiden",
@@ -5220,7 +5465,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-367"
+      "id": "expressen-384"
     },
     {
       "title": "Regeringspartier i budget­förhandling – med SD",
@@ -5233,7 +5478,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-368"
+      "id": "aftonbladet-385"
     },
     {
       "title": "Tjuvar kånkade iväg 30 16 kilo tunga säckar i nattlig Ballingslöv-räd",
@@ -5246,7 +5491,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-369",
+      "id": "nsk-386",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5262,7 +5507,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-370",
+      "id": "nsk-387",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5278,7 +5523,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-371"
+      "id": "svt-skane-388"
     },
     {
       "title": "Alvar Myhlback tillbaka efter sjukdom – bäste svensk långt efter norrmännen",
@@ -5291,7 +5536,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-372"
+      "id": "svt-sport-389"
     },
     {
       "title": "Mårten Blomkvist: Fotografen Jörgen Persson gjorde Sveriges vackraste färgfilm",
@@ -5304,7 +5549,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-373"
+      "id": "dn-390"
     },
     {
       "title": "Uppgifter: Han är IFK-spelaren som presenteras ikväll",
@@ -5317,7 +5562,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-374",
+      "id": "nsk-391",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5333,7 +5578,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-375"
+      "id": "dn-392"
     },
     {
       "title": "Mer skärmtid för förskolebarn på helgen",
@@ -5346,7 +5591,7 @@
       "color": "#3a7d44",
       "category": "Vetenskap",
       "paywall": false,
-      "id": "forskning-376"
+      "id": "forskning-393"
     },
     {
       "title": "Busch: ”Skulle aldrig ta på mig det i dag”",
@@ -5359,7 +5604,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-377"
+      "id": "svd-394"
     },
     {
       "title": "Källor: C drog sig ur budgetförhandlingarna i sista stund",
@@ -5372,7 +5617,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-378"
+      "id": "dn-395"
     },
     {
       "title": "Bohlin har ingen tid att förlora",
@@ -5385,7 +5630,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-379"
+      "id": "svd-396"
     },
     {
       "title": "Därför hade Östra Göinge dyr konferens på spahotell",
@@ -5398,7 +5643,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-380",
+      "id": "nsk-397",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5414,7 +5659,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-381"
+      "id": "dn-398"
     },
     {
       "title": "Carl-Oskar Bohlin får ny roll – egna orden",
@@ -5427,7 +5672,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-382"
+      "id": "expressen-399"
     },
     {
       "title": "Gamla Tidöpartierna överens: Röstar på övergångsbudgeten",
@@ -5440,8 +5685,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-383",
-      "cluster": "k-aftonbladet-253",
+      "id": "ekot-400",
+      "cluster": "k-aftonbladet-270",
       "clusterSize": 5
     },
     {
@@ -5455,7 +5700,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-384"
+      "id": "ekot-401"
     },
     {
       "title": "Bankernas tips till nya regeringen: Mindre fokus på hushållens ekonomi",
@@ -5468,7 +5713,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-385"
+      "id": "ekot-402"
     },
     {
       "title": "Dadgostar om Busch som utrikesminister: ”Djupt anmärkningsvärt”",
@@ -5481,7 +5726,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-386"
+      "id": "ekot-403"
     },
     {
       "title": "155 kvadratmeter stort hus i Åhus sålt",
@@ -5494,7 +5739,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-387",
+      "id": "nsk-404",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5510,7 +5755,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-388",
+      "id": "nsk-405",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5526,7 +5771,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-389"
+      "id": "expressen-406"
     },
     {
       "title": "Tidöpartierna överens om budget",
@@ -5539,7 +5784,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-390"
+      "id": "aftonbladet-407"
     },
     {
       "title": "Gamla Tidöpartierna överens om budgeten",
@@ -5552,7 +5797,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-391"
+      "id": "svd-408"
     },
     {
       "title": "Överens om budgeten",
@@ -5565,8 +5810,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-392",
-      "cluster": "k-aftonbladet-253",
+      "id": "expressen-409",
+      "cluster": "k-aftonbladet-270",
       "clusterSize": 5
     },
     {
@@ -5580,11 +5825,11 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-393",
+      "id": "aftonbladet-410",
       "alsoAt": [
         "SvD"
       ],
-      "cluster": "k-aftonbladet-393",
+      "cluster": "k-aftonbladet-410",
       "clusterSize": 2
     },
     {
@@ -5598,8 +5843,8 @@
       "color": "#e85d04",
       "category": "Lokalt",
       "paywall": false,
-      "id": "p4-kristianstad-394",
-      "cluster": "k-ekot-202",
+      "id": "p4-kristianstad-411",
+      "cluster": "k-ekot-219",
       "clusterSize": 2
     },
     {
@@ -5613,8 +5858,8 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-395",
-      "cluster": "k-ekot-412",
+      "id": "svt-utrikes-412",
+      "cluster": "k-ekot-429",
       "clusterSize": 2
     },
     {
@@ -5628,7 +5873,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-396"
+      "id": "dn-413"
     },
     {
       "title": "Elvira Öberg sköt bort sig: ”Går helt åt helvete”",
@@ -5641,7 +5886,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-397"
+      "id": "svt-sport-414"
     },
     {
       "title": "JUST NU: Nya ministerns kalendermiss",
@@ -5654,7 +5899,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-398"
+      "id": "expressen-415"
     },
     {
       "title": "Här är de nya ministrarna",
@@ -5667,7 +5912,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-399"
+      "id": "ekot-416"
     },
     {
       "title": "Ny svensk trippel – trots skandaltyskans jättelopp",
@@ -5680,12 +5925,12 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-400",
+      "id": "dn-417",
       "alsoAt": [
         "Norra Skåne",
         "Kristianstadsbladet"
       ],
-      "cluster": "k-dn-400",
+      "cluster": "k-dn-417",
       "clusterSize": 2
     },
     {
@@ -5699,7 +5944,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-401"
+      "id": "dn-418"
     },
     {
       "title": "Kårkampen är tillbaka – skolor gör upp om prispott",
@@ -5712,7 +5957,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-402",
+      "id": "nsk-419",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5728,7 +5973,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-403"
+      "id": "dn-420"
     },
     {
       "title": "Ebba Anderssons smäll i spåret: ”Kände inte armar och ben”",
@@ -5741,7 +5986,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-404"
+      "id": "svt-sport-421"
     },
     {
       "title": "”Uppskattat att läsa Carl-Oskar Bohlin på X”",
@@ -5754,7 +5999,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-405"
+      "id": "svd-422"
     },
     {
       "title": "Nya klimat- och miljöministern Emma Ytterell (C): ”Kommer bli tufft”",
@@ -5767,7 +6012,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-406"
+      "id": "svt-inrikes-423"
     },
     {
       "title": "Ex-man och före detta svärfar döms till livstid efter mordet på Abby Choi",
@@ -5780,7 +6025,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-407"
+      "id": "dn-424"
     },
     {
       "title": "De nya C-ministrarnas hårda ord om SD och Kristersson",
@@ -5793,7 +6038,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-408"
+      "id": "dn-425"
     },
     {
       "title": "En oväntad ommöblering",
@@ -5806,7 +6051,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-409"
+      "id": "svd-426"
     },
     {
       "title": "Supertalangen lämnar KDFF – ryktas till Hammarby IF",
@@ -5819,7 +6064,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-410",
+      "id": "nsk-427",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5835,7 +6080,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-411"
+      "id": "expressen-428"
     },
     {
       "title": "Två svenskar gripna för mordplaner på Cypern",
@@ -5848,11 +6093,11 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-412",
+      "id": "ekot-429",
       "alsoAt": [
         "Aftonbladet"
       ],
-      "cluster": "k-ekot-412",
+      "cluster": "k-ekot-429",
       "clusterSize": 2
     },
     {
@@ -5866,8 +6111,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-413",
-      "cluster": "k-aftonbladet-413",
+      "id": "aftonbladet-430",
+      "cluster": "k-aftonbladet-430",
       "clusterSize": 3
     },
     {
@@ -5881,7 +6126,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-414"
+      "id": "svd-431"
     },
     {
       "title": "Välfångat hur skräcken äter sig in i deras liv",
@@ -5894,7 +6139,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-415"
+      "id": "svd-432"
     },
     {
       "title": "Slöjförbud i skolor i Azerbajdzjan",
@@ -5907,7 +6152,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-416"
+      "id": "aftonbladet-433"
     },
     {
       "title": "Nick Cave till Malmö 2027",
@@ -5920,7 +6165,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-417"
+      "id": "svt-skane-434"
     },
     {
       "title": "KDFF värvar isländska: ”En rutinerad mittfältare”",
@@ -5933,7 +6178,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-418",
+      "id": "nsk-435",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5949,7 +6194,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-419"
+      "id": "svd-436"
     },
     {
       "title": "Hus på 147 kvm såldes för 2 miljoner",
@@ -5962,7 +6207,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-420",
+      "id": "nsk-437",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -5978,7 +6223,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-421"
+      "id": "expressen-438"
     },
     {
       "title": "Lööfs hyllning till Peps – ny poster till konserthelgen",
@@ -5991,7 +6236,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-422",
+      "id": "nsk-439",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6007,7 +6252,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-423",
+      "id": "nsk-440",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6023,7 +6268,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-424"
+      "id": "svt-sport-441"
     },
     {
       "title": "Ebba Busch blir utrikesminister – svarar om bilden",
@@ -6036,8 +6281,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-425",
-      "cluster": "k-aftonbladet-450",
+      "id": "expressen-442",
+      "cluster": "k-aftonbladet-467",
       "clusterSize": 3
     },
     {
@@ -6051,7 +6296,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-426"
+      "id": "aftonbladet-443"
     },
     {
       "title": "Beslutet klart – Min barnmorska i Region Skåne läggs ner",
@@ -6064,7 +6309,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-427"
+      "id": "svt-skane-444"
     },
     {
       "title": "Björn Wiman: En dansk som kulturminister – kan det verkligen gå väl?",
@@ -6077,7 +6322,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-428"
+      "id": "dn-445"
     },
     {
       "title": "Andersson: ”Kristersson saknar plan”",
@@ -6090,8 +6335,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-429",
-      "cluster": "k-aftonbladet-429",
+      "id": "aftonbladet-446",
+      "cluster": "k-aftonbladet-446",
       "clusterSize": 2
     },
     {
@@ -6105,8 +6350,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-430",
-      "cluster": "k-expressen-430",
+      "id": "expressen-447",
+      "cluster": "k-expressen-447",
       "clusterSize": 2
     },
     {
@@ -6120,12 +6365,12 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-431",
+      "id": "svd-448",
       "alsoAt": [
         "Norra Skåne",
         "Kristianstadsbladet"
       ],
-      "cluster": "k-ekot-287",
+      "cluster": "k-ekot-304",
       "clusterSize": 3
     },
     {
@@ -6139,8 +6384,8 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-432",
-      "cluster": "k-dn-400",
+      "id": "svt-sport-449",
+      "cluster": "k-dn-417",
       "clusterSize": 2
     },
     {
@@ -6154,7 +6399,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-433"
+      "id": "ekot-450"
     },
     {
       "title": "Nike Örbrink (KD) blir idrottsminister",
@@ -6167,8 +6412,8 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-434",
-      "cluster": "k-aftonbladet-413",
+      "id": "svt-sport-451",
+      "cluster": "k-aftonbladet-430",
       "clusterSize": 3
     },
     {
@@ -6182,7 +6427,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-435",
+      "id": "nsk-452",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6198,7 +6443,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-436"
+      "id": "ekot-453"
     },
     {
       "title": "Helena Gissén: Ebba Busch är en slugger",
@@ -6211,7 +6456,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-437"
+      "id": "ekot-454"
     },
     {
       "title": "Inflationen stiger: ”Ingen dramatik”",
@@ -6224,7 +6469,7 @@
       "color": "#0f4c81",
       "category": "Ekonomi",
       "paywall": true,
-      "id": "dn-ekonomi-438"
+      "id": "dn-ekonomi-455"
     },
     {
       "title": "Gissén: Fokusskifte i regeringsförklaringen",
@@ -6237,7 +6482,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-439"
+      "id": "ekot-456"
     },
     {
       "title": "Här är ministrarna i den nya regeringen",
@@ -6250,8 +6495,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-440",
-      "cluster": "k-ekot-554",
+      "id": "svd-457",
+      "cluster": "k-ekot-571",
       "clusterSize": 2
     },
     {
@@ -6265,7 +6510,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-441"
+      "id": "dn-458"
     },
     {
       "title": "Här är nya regeringen – ministrarna möter pressen",
@@ -6278,7 +6523,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-442"
+      "id": "expressen-459"
     },
     {
       "title": "Miniguide: Här är helgens julmarknader",
@@ -6291,7 +6536,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-443",
+      "id": "nsk-460",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6307,7 +6552,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-444"
+      "id": "dn-461"
     },
     {
       "title": "Quiz: Testa dig på veckans nyheter",
@@ -6320,7 +6565,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-445"
+      "id": "aftonbladet-462"
     },
     {
       "title": "God jul, Kristersson – nu börjar eländet",
@@ -6333,7 +6578,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-446"
+      "id": "expressen-463"
     },
     {
       "title": "Nya regeringen presenterad – här är alla nya ministrar",
@@ -6346,7 +6591,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-447"
+      "id": "svt-inrikes-464"
     },
     {
       "title": "Nytt dna-verktyg ökar kunskapen om hotade kungsörnen",
@@ -6359,7 +6604,7 @@
       "color": "#3a7d44",
       "category": "Vetenskap",
       "paywall": false,
-      "id": "forskning-448"
+      "id": "forskning-465"
     },
     {
       "title": "Malmöpolitikern Niels Paarup-Petersen (C) blir kulturminister",
@@ -6372,8 +6617,8 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-449",
-      "cluster": "k-ekot-287",
+      "id": "svt-skane-466",
+      "cluster": "k-ekot-304",
       "clusterSize": 3
     },
     {
@@ -6387,8 +6632,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-450",
-      "cluster": "k-aftonbladet-450",
+      "id": "aftonbladet-467",
+      "cluster": "k-aftonbladet-467",
       "clusterSize": 3
     },
     {
@@ -6402,7 +6647,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-451",
+      "id": "nsk-468",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6418,7 +6663,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-452"
+      "id": "aftonbladet-469"
     },
     {
       "title": "Poromaa sjuk – missar dagens världscup",
@@ -6431,7 +6676,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-453",
+      "id": "nsk-470",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6447,7 +6692,7 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-454"
+      "id": "svt-inrikes-471"
     },
     {
       "title": "De lagar årets Nobelmat",
@@ -6460,8 +6705,8 @@
       "color": "#1a1a1a",
       "category": "Sverige",
       "paywall": false,
-      "id": "svt-inrikes-455",
-      "cluster": "k-aftonbladet-460",
+      "id": "svt-inrikes-472",
+      "cluster": "k-aftonbladet-477",
       "clusterSize": 3
     },
     {
@@ -6475,8 +6720,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-456",
-      "cluster": "k-aftonbladet-460",
+      "id": "svd-473",
+      "cluster": "k-aftonbladet-477",
       "clusterSize": 3
     },
     {
@@ -6490,7 +6735,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-457"
+      "id": "dn-474"
     },
     {
       "title": "Filmlistan vecka 49: Danska succén ”Dubbelfel” är ny på bio",
@@ -6503,7 +6748,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-458"
+      "id": "dn-475"
     },
     {
       "title": "De blir årets Nobelkockar",
@@ -6516,7 +6761,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-459"
+      "id": "expressen-476"
     },
     {
       "title": "”Bortglömt skaldjur” på årets Nobeltallrik",
@@ -6529,8 +6774,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-460",
-      "cluster": "k-aftonbladet-460",
+      "id": "aftonbladet-477",
+      "cluster": "k-aftonbladet-477",
       "clusterSize": 3
     },
     {
@@ -6544,8 +6789,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-461",
-      "cluster": "k-aftonbladet-429",
+      "id": "expressen-478",
+      "cluster": "k-aftonbladet-446",
       "clusterSize": 2
     },
     {
@@ -6559,7 +6804,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-462"
+      "id": "expressen-479"
     },
     {
       "title": "Stormar Putins fartyg",
@@ -6572,7 +6817,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-463"
+      "id": "expressen-480"
     },
     {
       "title": "Kallar upp Ryssland efter fejksamtal: ”Löjligt”",
@@ -6585,13 +6830,13 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-464",
+      "id": "aftonbladet-481",
       "alsoAt": [
         "SvD",
         "Norra Skåne",
         "Kristianstadsbladet"
       ],
-      "cluster": "k-aftonbladet-464",
+      "cluster": "k-aftonbladet-481",
       "clusterSize": 2
     },
     {
@@ -6605,7 +6850,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-465"
+      "id": "aftonbladet-482"
     },
     {
       "title": "Lärarfacket till politikerna: Lägg inte ner fungerande skolor",
@@ -6618,7 +6863,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-466",
+      "id": "nsk-483",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6634,7 +6879,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-467"
+      "id": "dn-484"
     },
     {
       "title": "Nya ministrarna – Kristersson presenterar regeringen",
@@ -6647,7 +6892,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-468"
+      "id": "expressen-485"
     },
     {
       "title": "Utrikesminister Busch: Sverige ska räta på ryggen",
@@ -6660,7 +6905,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-469",
+      "id": "aftonbladet-486",
       "alsoAt": [
         "SvD",
         "Norra Skåne",
@@ -6678,8 +6923,8 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-470",
-      "cluster": "k-dn-470",
+      "id": "dn-487",
+      "cluster": "k-dn-487",
       "clusterSize": 2
     },
     {
@@ -6693,8 +6938,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-471",
-      "cluster": "k-aftonbladet-531",
+      "id": "svd-488",
+      "cluster": "k-aftonbladet-548",
       "clusterSize": 4
     },
     {
@@ -6708,7 +6953,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-472"
+      "id": "svd-489"
     },
     {
       "title": "Pourmokhtari slutar – får ny ministerpost",
@@ -6721,7 +6966,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-473"
+      "id": "aftonbladet-490"
     },
     {
       "title": "Här är företagen som startades i ditt område",
@@ -6734,7 +6979,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-474",
+      "id": "nsk-491",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6750,7 +6995,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-475",
+      "id": "nsk-492",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6766,8 +7011,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-476",
-      "cluster": "k-expressen-476",
+      "id": "expressen-493",
+      "cluster": "k-expressen-493",
       "clusterSize": 2
     },
     {
@@ -6781,8 +7026,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-477",
-      "cluster": "k-expressen-476",
+      "id": "svd-494",
+      "cluster": "k-expressen-493",
       "clusterSize": 2
     },
     {
@@ -6796,7 +7041,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-478",
+      "id": "nsk-495",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6812,7 +7057,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-479"
+      "id": "svd-496"
     },
     {
       "title": "Poliserna larmar om passkaos: ”Ser en risk”",
@@ -6825,7 +7070,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-480"
+      "id": "expressen-497"
     },
     {
       "title": "Nödläge på rysk kärnvapenanläggning – fem döda",
@@ -6838,8 +7083,8 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-481",
-      "cluster": "k-aftonbladet-531",
+      "id": "svt-utrikes-498",
+      "cluster": "k-aftonbladet-548",
       "clusterSize": 4
     },
     {
@@ -6853,7 +7098,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-482"
+      "id": "aftonbladet-499"
     },
     {
       "title": "Inflationen steg till 1,9 procent i november",
@@ -6866,7 +7111,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-483"
+      "id": "ekot-500"
     },
     {
       "title": "Inflationen steg i november",
@@ -6879,7 +7124,7 @@
       "color": "#1a1a1a",
       "category": "Ekonomi",
       "paywall": false,
-      "id": "svt-ekonomi-484"
+      "id": "svt-ekonomi-501"
     },
     {
       "title": "Inflationen steg till 1,9 procent",
@@ -6892,7 +7137,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-485"
+      "id": "svd-502"
     },
     {
       "title": "Lägre inflation än väntat – räntehöjning kan dröja",
@@ -6905,7 +7150,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-486"
+      "id": "svd-503"
     },
     {
       "title": "Hus på 122 kvm såldes för 1,7 miljoner",
@@ -6918,7 +7163,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-487",
+      "id": "nsk-504",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6934,7 +7179,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-488"
+      "id": "aftonbladet-505"
     },
     {
       "title": "Inflationen stiger enligt SCB:s senaste prognos",
@@ -6947,7 +7192,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-489"
+      "id": "expressen-506"
     },
     {
       "title": "Dubbla Karlstadsresor för HIF och KFC: ”Bara glada”",
@@ -6960,7 +7205,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-490",
+      "id": "nsk-507",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6976,7 +7221,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-491",
+      "id": "nsk-508",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -6992,8 +7237,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-492",
-      "cluster": "k-aftonbladet-494",
+      "id": "svd-509",
+      "cluster": "k-aftonbladet-511",
       "clusterSize": 4
     },
     {
@@ -7007,7 +7252,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-493"
+      "id": "svd-510"
     },
     {
       "title": "Svensk aktivist gripen i Frankrike",
@@ -7020,8 +7265,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-494",
-      "cluster": "k-aftonbladet-494",
+      "id": "aftonbladet-511",
+      "cluster": "k-aftonbladet-511",
       "clusterSize": 4
     },
     {
@@ -7035,7 +7280,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-495",
+      "id": "nsk-512",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7051,7 +7296,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-496"
+      "id": "aftonbladet-513"
     },
     {
       "title": "Säverman: En bortglömd kålrot gav mig favoriten tillbaka",
@@ -7064,7 +7309,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-497"
+      "id": "dn-514"
     },
     {
       "title": "Här nätar svenske NHL-målvakten Jesper Wallstedt",
@@ -7077,7 +7322,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-498"
+      "id": "svt-sport-515"
     },
     {
       "title": "Minst 62 dödade i kravaller i Indonesien",
@@ -7090,7 +7335,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-499"
+      "id": "ekot-516"
     },
     {
       "title": "Vaccinet mot vinterinfluensan är försenat",
@@ -7103,7 +7348,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-500"
+      "id": "ekot-517"
     },
     {
       "title": "Raymond Chandler går igen i briljant animerat deckardrama",
@@ -7116,7 +7361,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-501"
+      "id": "dn-518"
     },
     {
       "title": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
@@ -7129,7 +7374,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-502"
+      "id": "dn-519"
     },
     {
       "title": "I dessa oroliga tider är kultur den bästa medicinen",
@@ -7142,7 +7387,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-503",
+      "id": "nsk-520",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7158,7 +7403,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-504"
+      "id": "aftonbladet-521"
     },
     {
       "title": "Kraftig brand i Södertälje – förskola stänger",
@@ -7171,8 +7416,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-505",
-      "cluster": "k-expressen-505",
+      "id": "expressen-522",
+      "cluster": "k-expressen-522",
       "clusterSize": 2
     },
     {
@@ -7186,7 +7431,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-506"
+      "id": "expressen-523"
     },
     {
       "title": "Ukrainarna: Vore ett hån om Ryssland får spela VM",
@@ -7199,7 +7444,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-507"
+      "id": "ekot-524"
     },
     {
       "title": "Uppgifter: Forskaren Andreas Malm gripen i Frankrike",
@@ -7212,8 +7457,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-508",
-      "cluster": "k-aftonbladet-494",
+      "id": "ekot-525",
+      "cluster": "k-aftonbladet-511",
       "clusterSize": 4
     },
     {
@@ -7227,7 +7472,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-509",
+      "id": "nsk-526",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7243,7 +7488,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-510",
+      "id": "nsk-527",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7259,7 +7504,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-511"
+      "id": "svt-sport-528"
     },
     {
       "title": "Kan kreatintillskott stärka hjärnan?",
@@ -7272,7 +7517,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-512"
+      "id": "dn-529"
     },
     {
       "title": "Lisa Magnusson: Äntligen har hjärnan bakom Syriens mordmaskineri åkt dit",
@@ -7285,7 +7530,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-513"
+      "id": "dn-530"
     },
     {
       "title": "Kraftig brand i Södertälje – förskola håller stängt",
@@ -7298,8 +7543,8 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-514",
-      "cluster": "k-expressen-505",
+      "id": "svd-531",
+      "cluster": "k-expressen-522",
       "clusterSize": 2
     },
     {
@@ -7313,7 +7558,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-515"
+      "id": "svt-sport-532"
     },
     {
       "title": "”Katastrofalt” – drönarattacker förvärrar krisen i Sudan",
@@ -7326,7 +7571,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-516"
+      "id": "ekot-533"
     },
     {
       "title": "Kåldolmar – godare historia än en skjuten kung",
@@ -7339,7 +7584,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-517",
+      "id": "nsk-534",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7355,7 +7600,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-518"
+      "id": "ekot-535"
     },
     {
       "title": "Ny taxijätte väcker oro: ”Går inte att konkurrera”",
@@ -7368,7 +7613,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-519"
+      "id": "ekot-536"
     },
     {
       "title": "Johannes Klenell: C grundlurade väljarna – men jag går plus",
@@ -7381,7 +7626,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-520"
+      "id": "dn-537"
     },
     {
       "title": "Victoria om höga elpriset: Jag måste överleva",
@@ -7394,7 +7639,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-521"
+      "id": "aftonbladet-538"
     },
     {
       "title": "Läkare åtalas för förberedelse till mord på sina två barn",
@@ -7407,8 +7652,8 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-522",
-      "cluster": "k-dn-470",
+      "id": "expressen-539",
+      "cluster": "k-dn-487",
       "clusterSize": 2
     },
     {
@@ -7422,7 +7667,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-523"
+      "id": "expressen-540"
     },
     {
       "title": "”Allianstango” bakom Kristerssons vändning från förlorare till vinnare",
@@ -7435,7 +7680,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-524"
+      "id": "dn-541"
     },
     {
       "title": "Rönningemordet ställer krav på medierna",
@@ -7448,7 +7693,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-525"
+      "id": "svd-542"
     },
     {
       "title": "Göran Persson får stöd efter ”etikettsblunder”",
@@ -7461,7 +7706,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-526"
+      "id": "svd-543"
     },
     {
       "title": "Succélånet på IFK:s radar redan i somras: ”Nästa säsong”",
@@ -7474,7 +7719,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-527",
+      "id": "nsk-544",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7490,7 +7735,7 @@
       "color": "#e85d04",
       "category": "Lokalt",
       "paywall": false,
-      "id": "p4-kristianstad-528"
+      "id": "p4-kristianstad-545"
     },
     {
       "title": "Myndigheter olika bra på att granska rikets säkerhet",
@@ -7503,7 +7748,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-529"
+      "id": "ekot-546"
     },
     {
       "title": "Anders Borgs oro: Då är det bättre med extra val",
@@ -7516,7 +7761,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-530"
+      "id": "expressen-547"
     },
     {
       "title": "”Nödsituation” på rysk atomanläggning – fem döda",
@@ -7529,8 +7774,8 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-531",
-      "cluster": "k-aftonbladet-531",
+      "id": "aftonbladet-548",
+      "cluster": "k-aftonbladet-548",
       "clusterSize": 4
     },
     {
@@ -7544,7 +7789,7 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-532"
+      "id": "svt-utrikes-549"
     },
     {
       "title": "Försenat vaccin drabbar vårdpersonal",
@@ -7557,7 +7802,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-533",
+      "id": "aftonbladet-550",
       "alsoAt": [
         "SvD",
         "Norra Skåne",
@@ -7575,7 +7820,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-534"
+      "id": "svd-551"
     },
     {
       "title": "Putins trippelsmäll",
@@ -7588,7 +7833,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-535"
+      "id": "expressen-552"
     },
     {
       "title": "Julhaverikommissionen: Puritanerna förbjuder julen i England 1647",
@@ -7601,7 +7846,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-536"
+      "id": "dn-553"
     },
     {
       "title": "Tunga chefens kritik: Museerna ”chanslösa”",
@@ -7614,7 +7859,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-537"
+      "id": "svd-554"
     },
     {
       "title": "”86 procent fick orgasm vid sex, det säger ju allt”",
@@ -7627,7 +7872,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-538"
+      "id": "svd-555"
     },
     {
       "title": "Maktnätverket som kan få tre ministrar",
@@ -7640,7 +7885,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-539"
+      "id": "svd-556"
     },
     {
       "title": "Kroppar dumpades på gatan – Duterte inför rätta",
@@ -7653,7 +7898,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-540",
+      "id": "aftonbladet-557",
       "alsoAt": [
         "SvD",
         "Norra Skåne",
@@ -7671,7 +7916,7 @@
       "color": "#2a9d8f",
       "category": "Lokalt",
       "paywall": false,
-      "id": "svt-skane-541"
+      "id": "svt-skane-558"
     },
     {
       "title": "Ledare: Kristerssons dokument är fullt av fluff – och en förnedringsklausul",
@@ -7684,7 +7929,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-542"
+      "id": "dn-559"
     },
     {
       "title": "Insändare. Snälla samarbetsregeringen, lyssna inte på lobbyisterna",
@@ -7697,7 +7942,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-543"
+      "id": "dn-560"
     },
     {
       "title": "Agnes Lindström Bolmgren: Därför ska du välja annan alkohol än vin",
@@ -7710,7 +7955,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-544"
+      "id": "dn-561"
     },
     {
       "title": "4 december: Nattens nyheter",
@@ -7723,7 +7968,7 @@
       "color": "#1a1a1a",
       "category": "Världen",
       "paywall": false,
-      "id": "svt-utrikes-545"
+      "id": "svt-utrikes-562"
     },
     {
       "title": "Svenska ”Spöket” inlåst i Spanien – bilderna avslöjar lyxlivet",
@@ -7736,7 +7981,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-546"
+      "id": "expressen-563"
     },
     {
       "title": "Lucka 4: Fett kul satir",
@@ -7749,7 +7994,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-547"
+      "id": "svd-564"
     },
     {
       "title": "Misstanken: 17-åring rånade äldre par – blev jagad och slagen",
@@ -7762,7 +8007,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-548",
+      "id": "nsk-565",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7778,7 +8023,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-549",
+      "id": "nsk-566",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7794,7 +8039,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-550",
+      "id": "nsk-567",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7810,7 +8055,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-551"
+      "id": "aftonbladet-568"
     },
     {
       "title": "AFP: Hongkongaktivist överklagar fängelsedom",
@@ -7823,7 +8068,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-552"
+      "id": "aftonbladet-569"
     },
     {
       "title": "Satte upp fällor för extremhoppare i Alperna – greps",
@@ -7836,7 +8081,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-553"
+      "id": "aftonbladet-570"
     },
     {
       "title": "I dag presenterar Kristersson sina ministrar och mål",
@@ -7849,8 +8094,8 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-554",
-      "cluster": "k-ekot-554",
+      "id": "ekot-571",
+      "cluster": "k-ekot-571",
       "clusterSize": 2
     },
     {
@@ -7864,7 +8109,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-555",
+      "id": "nsk-572",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -7880,7 +8125,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-556"
+      "id": "aftonbladet-573"
     },
     {
       "title": "Svensk fotboll tampas med EU-förbud – ingen lösning",
@@ -7893,7 +8138,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-557"
+      "id": "ekot-574"
     },
     {
       "title": "FN-toppen: Släpp in nödhjälp i Gaza",
@@ -7906,7 +8151,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-558",
+      "id": "aftonbladet-575",
       "alsoAt": [
         "SvD"
       ]
@@ -7922,7 +8167,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-559"
+      "id": "aftonbladet-576"
     },
     {
       "title": "Topprepublikanernas ”likgiltighet inför Trumps hållning”",
@@ -7935,7 +8180,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-560"
+      "id": "expressen-577"
     },
     {
       "title": "Ryska ilskan – vill döda Macron och Burnham",
@@ -7948,7 +8193,7 @@
       "color": "#c8102e",
       "category": "Sverige",
       "paywall": false,
-      "id": "aftonbladet-561"
+      "id": "aftonbladet-578"
     },
     {
       "title": "Pontus Jansson kände sig inte helt stöttad av MFF: ”Totalt mörker”",
@@ -7961,7 +8206,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-562"
+      "id": "svt-sport-579"
     },
     {
       "title": "Är jultomten svaret på våra daddy issues?",
@@ -7974,7 +8219,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-563"
+      "id": "dn-580"
     },
     {
       "title": "Tre män åtalas för att ha torterat 30-tal björnar",
@@ -7987,7 +8232,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-564"
+      "id": "ekot-581"
     },
     {
       "title": "Österrikisk fullträff till julbordet",
@@ -8000,7 +8245,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-565"
+      "id": "svd-582"
     },
     {
       "title": "Verkliga julveteranen har vuxit ur sitt torg",
@@ -8013,7 +8258,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-566"
+      "id": "svd-583"
     },
     {
       "title": "”Rätten har räddat många kvällar”",
@@ -8026,7 +8271,7 @@
       "color": "#2b2b2b",
       "category": "Sverige",
       "paywall": true,
-      "id": "svd-567"
+      "id": "svd-584"
     },
     {
       "title": "Namn och Nytt: Möja och dasspapper",
@@ -8039,7 +8284,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-568"
+      "id": "dn-585"
     },
     {
       "title": "Kan Finland, kan Sverige! – inför republik",
@@ -8052,7 +8297,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-569",
+      "id": "nsk-586",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -8068,7 +8313,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-570",
+      "id": "nsk-587",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -8084,7 +8329,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-571",
+      "id": "nsk-588",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -8100,7 +8345,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-572",
+      "id": "nsk-589",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -8116,7 +8361,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-573",
+      "id": "nsk-590",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -8132,7 +8377,7 @@
       "color": "#6a4c93",
       "category": "Lokalt",
       "paywall": true,
-      "id": "nsk-574",
+      "id": "nsk-591",
       "alsoAt": [
         "Kristianstadsbladet"
       ]
@@ -8148,7 +8393,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-575"
+      "id": "expressen-592"
     },
     {
       "title": "Två orörda kungagravar från mayariket hittade i Guatemala",
@@ -8161,7 +8406,7 @@
       "color": "#0f4c81",
       "category": "Sverige",
       "paywall": true,
-      "id": "dn-576"
+      "id": "dn-593"
     },
     {
       "title": "Eisenkot redo bilda regering i Israel inom kort",
@@ -8174,7 +8419,7 @@
       "color": "#1d4e89",
       "category": "Sverige",
       "paywall": false,
-      "id": "ekot-577"
+      "id": "ekot-594"
     },
     {
       "title": "42-åriga Mariam dödad av sina egna husdjur",
@@ -8187,7 +8432,7 @@
       "color": "#d2232a",
       "category": "Sverige",
       "paywall": false,
-      "id": "expressen-578"
+      "id": "expressen-595"
     },
     {
       "title": "Experternas kritik efter bortdömda drömmålet: ”En sådan stöld”",
@@ -8200,7 +8445,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-579"
+      "id": "svt-sport-596"
     },
     {
       "title": "Björklöven vann kaosmatch mot Djurgården – i Wallmarks comeback",
@@ -8213,7 +8458,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-580"
+      "id": "svt-sport-597"
     },
     {
       "title": "Här tvingas Jacob Josefson lämna isen – efter otäck smäll",
@@ -8226,7 +8471,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-581"
+      "id": "svt-sport-598"
     },
     {
       "title": "Dower Nilsson om sitt ”Zorro”-mål mot Timrå",
@@ -8239,231 +8484,7 @@
       "color": "#1a1a1a",
       "category": "Sport",
       "paywall": false,
-      "id": "svt-sport-582"
-    },
-    {
-      "title": "Niels Paarup-Petersen (C) rasar mot ”Nooshida”: Posörer",
-      "link": "https://www.expressen.se/nyheter/politik/niels-paarup-petersen-c-rasar-mot-nooshida-posorer/",
-      "summary": "Det är V:s fel att det inte blev någon rödgrön regering. Det hävdar C-toppen Niels Paarup-Petersen på DN Debatt. Han skriver att Nooshi Dadgostar och Ida Gabrielsson ägnat sig åt ”posering”. S-toppen Annika Strandhäll instämmer i kritiken: ”Vad f-n hände?” skriver hon på X.",
-      "date": "2026-12-03T21:37:49.000Z",
-      "image": "https://static.bonniernews.se/ba/be22ccbd-bf80-4c33-b874-83985aa252e4.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
-      "sourceId": "expressen",
-      "source": "Expressen",
-      "color": "#d2232a",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "expressen-583"
-    },
-    {
-      "title": "Vilma Andersson erbjöds vård före mordet – bedömdes som ”prio 1”",
-      "link": "https://www.aftonbladet.se/nyheter/a/4E1mkR/vilma-andersson-erbjods-vard-fore-mordet?utm_medium=rss",
-      "summary": "Vilma Andersson avvek efter tre besök: ”Vill inte”",
-      "date": "2026-12-03T21:30:36.000Z",
-      "image": "https://akamai.vgc.no/v2/images/de093daa-7635-3bf8-b912-82aee122a5c3?format=auto&w=1000&s=63a61ea72365aae0824d93373834766b394116a2",
-      "sourceId": "aftonbladet",
-      "source": "Aftonbladet",
-      "color": "#c8102e",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "aftonbladet-584"
-    },
-    {
-      "title": "Presidentkandidat i exil tillbaka i Venezuela",
-      "link": "https://www.aftonbladet.se/nyheter/a/8P6jj2/presidentkandidat-i-exil-tillbaka-i-venezuela?utm_medium=rss",
-      "summary": "Efter två år i exil har Edmundo González Urrutia, Venezuelas vinnande presidentkandidat i valet…",
-      "date": "2026-12-03T21:23:51.000Z",
-      "image": "https://akamai.vgc.no/v2/images/37b55cac-9581-3ffc-80be-4dde90ccbadb?format=auto&w=1000&s=b35c150a3376353755310f7d9d3ef954282cbbe5",
-      "sourceId": "aftonbladet",
-      "source": "Aftonbladet",
-      "color": "#c8102e",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "aftonbladet-585"
-    },
-    {
-      "title": "Etiopiens kontroversielle ledare kan få mer makt",
-      "link": "https://www.aftonbladet.se/nyheter/a/9BOXXr/etiopiens-kontroversielle-ledare-kan-fa-mer-makt?utm_medium=rss",
-      "summary": "Etiopiens premiärminister Abiy Ahmed kan snart bli president. Landets parlament godkände…",
-      "date": "2026-12-03T21:20:08.000Z",
-      "image": "https://akamai.vgc.no/v2/images/cc511cc2-204f-3d25-83ac-06e6056bbfb8?format=auto&w=1000&s=a2dee64327e2a980fd4ef1e455f3f8da56ab359b",
-      "sourceId": "aftonbladet",
-      "source": "Aftonbladet",
-      "color": "#c8102e",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "aftonbladet-586"
-    },
-    {
-      "title": "Ilskan mot Svenska kraftnät: ”Så kan vi inte ha det”",
-      "link": "https://www.sverigesradio.se/artikel/9355792",
-      "summary": "Industrins konkurrenskraft och utveckling, hotas av att Svenska kraftnät pausar tillgången till stamnätet för nya större elanvändare, hävdar Teknikföretagens vd, Pia Sandvik. Svenska kraftnät ska pausa nya tillstånd i sju månader för nya elanvändare, som behöver el över 50 megawatt berättade de för Ekot i dag.",
-      "date": "2026-12-03T21:16:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/83/99edc32b-6c4e-44a6-adcb-896ec0980c45.jpg?w=1200&h=675&q=75",
-      "sourceId": "ekot",
-      "source": "Ekot",
-      "color": "#1d4e89",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "ekot-587"
-    },
-    {
-      "title": "Ulrikas whiskyblåsning – fick flaskor ”för Barbie”",
-      "link": "https://www.expressen.se/nyheter/sverige/ulrikas-whiskyblasning-fick-flaskor-for-barbie/",
-      "summary": "Ulrika och Håkan Öhrling beställde två adventskalendrar med små whiskyflaskor. När paketet kom fram vägde det lätt – för lätt för att innehålla 24 småflaskor med whisky. – Vi öppnar en flaska och den var ju pytteliten, typ till Barbie och Ken, säger Ulrika till Expressen.",
-      "date": "2026-12-03T21:13:42.000Z",
-      "image": "https://static.bonniernews.se/ba/56aae923-be5b-4017-bca4-9078edc39a08.jpeg?crop=852%2C480%2Cx0%2Cy0",
-      "sourceId": "expressen",
-      "source": "Expressen",
-      "color": "#d2232a",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "expressen-588"
-    },
-    {
-      "title": "Mammans skräck – får agera blixtsnabbt",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/mammans-skrack-far-agera-blixtsnabbt-",
-      "summary": "Filmar sitt nyfödda barn – då sker det oväntade",
-      "date": "2026-12-03T21:02:26.000Z",
-      "image": "https://static.bonniernews.se/ba/9bc950e0-c133-499e-97a6-749761003583.jpeg?crop=502%2C281%2Cx0%2Cy1",
-      "sourceId": "expressen",
-      "source": "Expressen",
-      "color": "#d2232a",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "expressen-589"
-    },
-    {
-      "title": "Butikschef på Stadsmissionen åtalas för grov förskingring",
-      "link": "https://www.expressen.se/nyheter/sverige/butikschef-pa-stadsmissionen-atalas-for-grov-forskingring/",
-      "summary": "När pengar försvann ur Stadsmissionens dagskassor skyllde butikschefen på en trasig insättningsautomat. I själva verket hade han tagit pengarna för att spela, enligt åtalet. Nu åtalas han för att ha förskingrat närmare 288 000 kronor.",
-      "date": "2026-12-03T21:02:25.000Z",
-      "image": "https://static.bonniernews.se/ba/ec43e58d-06b3-43a8-a29b-df057db666c5.jpeg?crop=2336%2C1313%2Cx38%2Cy0",
-      "sourceId": "expressen",
-      "source": "Expressen",
-      "color": "#d2232a",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "expressen-590"
-    },
-    {
-      "title": "Jättar i skarp varning: Kvanthotet kan vara här",
-      "link": "https://www.svd.se/a/yzR9xK/nsa-varnar-for-att-ai-kan-hacka-kryptering-okanda-kvanthotet-bakom?utm_medium=rss",
-      "summary": "Amerikanska NSA varnar för att AI snart kan knäcka några av de svåraste krypteringarna i världen.",
-      "date": "2026-12-03T21:00:05.000Z",
-      "image": "https://akamai.vgc.no/v2/images/8a681c0c-2a9f-36d8-b214-ae78d9e01e60?format=auto&w=1000&s=075ee563528dcd698f81dad3ff60d53701914bff",
-      "sourceId": "svd",
-      "source": "SvD",
-      "color": "#2b2b2b",
-      "category": "Sverige",
-      "paywall": true,
-      "id": "svd-591"
-    },
-    {
-      "title": "Steven Soderbergh när han är som sämst",
-      "link": "https://www.svd.se/a/536W5E/steven-soderbergh-nar-han-ar-som-samst?utm_medium=rss",
-      "summary": "Det finns intressanta spår i ”The Christophers” – men det hinner sällan bränna till innan de svalnar…",
-      "date": "2026-12-03T21:00:00.000Z",
-      "image": "https://akamai.vgc.no/v2/images/0022b6a6-679c-3677-86b4-fdbbef5c30fa?format=auto&w=1000&s=aa86681da6be99436996ea84c4a56683cffcc42d",
-      "sourceId": "svd",
-      "source": "SvD",
-      "color": "#2b2b2b",
-      "category": "Sverige",
-      "paywall": true,
-      "id": "svd-592"
-    },
-    {
-      "title": "Lasse Sigfridsson sjunger om jul",
-      "link": "https://www.nsk.se/noje/lasse-sigfridsson-sjunger-om-jul/",
-      "summary": "Lasse Sigfridsson är aktuell med ny musik. Natten mot fredag finns julsingeln ”Jag hör en klocka slå” på streamingtjänsterna.",
-      "date": "2026-12-03T21:00:00.000Z",
-      "image": "https://static.bonniernews.se/ba/aa6d056d-f8a1-40a3-b142-23769dcbda3f.jpeg?width=600",
-      "sourceId": "nsk",
-      "source": "Norra Skåne",
-      "color": "#6a4c93",
-      "category": "Lokalt",
-      "paywall": true,
-      "id": "nsk-593",
-      "alsoAt": [
-        "Kristianstadsbladet"
-      ]
-    },
-    {
-      "title": "Nu kan Little Jinder sköta ditt svåra samtal",
-      "link": "https://www.svd.se/a/9BOxkE/nu-kan-little-jinder-skota-ditt-svara-samtal?utm_medium=rss",
-      "summary": "En tennislektion med Jonas Lundqvist, konflikthantering och en biltur med Moonica Mac.",
-      "date": "2026-12-03T20:59:20.000Z",
-      "image": "https://akamai.vgc.no/v2/images/aee03e73-d77f-3760-b959-f4408a95019b?format=auto&w=1000&s=7e9112e23477029ffe3b01ebc605889f65b79842",
-      "sourceId": "svd",
-      "source": "SvD",
-      "color": "#2b2b2b",
-      "category": "Sverige",
-      "paywall": true,
-      "id": "svd-594"
-    },
-    {
-      "title": "Ambassader träffade – del av rysk strategi",
-      "link": "https://www.svd.se/a/GPa6L4/ambassader-i-kiev-traffade-expert-inte-otroligt-att-svenska-ambassaden-blir-mal?utm_medium=rss",
-      "summary": "Tyskland, Nederländerna och Storbritannien har fått sina ambassader skadade i ryska drönarattacker i…",
-      "date": "2026-12-03T20:59:15.000Z",
-      "image": "https://akamai.vgc.no/v2/images/4a7b6ca9-32d3-301b-b14f-7c83dbe0b72d?format=auto&w=1000&s=528f1b43f53b4442447edf6eb77ad486d76b5d5b",
-      "sourceId": "svd",
-      "source": "SvD",
-      "color": "#2b2b2b",
-      "category": "Sverige",
-      "paywall": true,
-      "id": "svd-595"
-    },
-    {
-      "title": "Oliver Kastells och Daria Garipovas smäll efter Norses konkurs",
-      "link": "https://www.expressen.se/nyheter/sverige/oliver-kastells-och-daria-garipovas-small-efter-norses-konkurs/",
-      "summary": "Förra veckan begärdes flygbolaget Norse i konkurs. Oliver Kastell och flickvännen Daria fick se sina Thailandsbiljetter för omkring 50 000 kronor gå upp i rök. – Det blev jävligt dyrt, säger Oliver Kastell till Expressen.",
-      "date": "2026-12-03T20:57:13.000Z",
-      "image": "https://static.bonniernews.se/ba/fc9a1d29-394a-48ce-959a-9f8d9daec01f.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
-      "sourceId": "expressen",
-      "source": "Expressen",
-      "color": "#d2232a",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "expressen-596"
-    },
-    {
-      "title": "Rubio går emot Trump: Hemliga orden om Putin",
-      "link": "https://www.expressen.se/nyheter/varlden/rubio-gar-emot-trump-hemliga-orden-om-putin/",
-      "summary": "Donald Trump och hans fredsförhandlare har flera gånger hävdat att Vladimir Putin vill avsluta kriget i Ukraina. USA:s utrikesminister Marco Rubio gör en annan bedömning. Han sa nyligen till Nato-företrädare att Ryssland inte verkar vilja få till ett fredsavtal, skriver Wall Street Journal.",
-      "date": "2026-12-03T20:55:19.000Z",
-      "image": "https://static.bonniernews.se/ba/ae137fe0-9446-429d-94d5-ba9d3ef81396.jpeg?crop=2557%2C1436%2Cx0%2Cy0",
-      "sourceId": "expressen",
-      "source": "Expressen",
-      "color": "#d2232a",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "expressen-597"
-    },
-    {
-      "title": "Experterna om SD:s maktdrag: ”Sätter press”",
-      "link": "https://www.expressen.se/nyheter/politik/experterna-om-sds-maktdrag-satter-press/",
-      "summary": "SD kommer att rösta på övergångsbudgeten. Om de borgerliga partierna inte gör det också kommer den rödgröna budgeten att vinna. Ett maktdrag av SD, menar experter. – SD signalerar att deras stöd inte kommer automatiskt, säger Carl Eos på tankesmedjan Oikos.",
-      "date": "2026-12-03T20:47:59.000Z",
-      "image": "https://static.bonniernews.se/ba/97b2d37b-a217-4575-be88-7925dfba459d.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
-      "sourceId": "expressen",
-      "source": "Expressen",
-      "color": "#d2232a",
-      "category": "Sverige",
-      "paywall": false,
-      "id": "expressen-598"
-    },
-    {
-      "title": "Karin Eriksson: Därför är Trump skadeglad över norska Nobelkrisen",
-      "link": "https://www.dn.se/varlden/karin-eriksson-darfor-ar-trump-skadeglad-over-norska-nobelkrisen/",
-      "summary": "Ordföranden för norska Nobelkommittén petas och USA:s president Donald Trump vältrar sig i skadeglädje. Det är ett eländigt slut på ett eländigt år för fredspriset.",
-      "date": "2026-12-03T20:46:02.000Z",
-      "image": "https://static.bonniernews.se/ba/ae752f03-6c9d-467c-ae57-bda9ed4b5910.jpeg?io=1&width=1000",
-      "sourceId": "dn",
-      "source": "DN",
-      "color": "#0f4c81",
-      "category": "Sverige",
-      "paywall": true,
-      "id": "dn-599"
+      "id": "svt-sport-599"
     }
   ]
 }
