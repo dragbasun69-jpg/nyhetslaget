@@ -1,87 +1,15 @@
 {
-  "updated": "2026-12-08T09:21:21.695Z",
+  "updated": "2026-12-08T11:09:38.821Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-585",
-      "sources": 6,
-      "latest": "2026-12-06T14:01:13.000Z",
-      "category": "Lokalt",
-      "image": "https://static.bonniernews.se/ba/6aa33d0b-6e10-49bd-b0fc-3223be750ec6.jpeg?width=600",
-      "versions": [
-        {
-          "id": "nsk-595",
-          "source": "Norra Skåne",
-          "color": "#6a4c93",
-          "title": "Pojke allvarligt skadad – voltade med motocross i Ripa",
-          "summary": "En olycka inträffade på motocrossbanan i Ripa under söndagsförmiddagen. En pojke voltade och blev allvarligt skadad.",
-          "link": "https://www.nsk.se/kristianstad/person-har-voltat-med-motocross-i-ripa/",
-          "date": "2026-12-06T13:36:35.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "p4-kristianstad-594",
-          "source": "P4 Kristianstad",
-          "color": "#e85d04",
-          "title": "Pojke allvarligt skadad efter motocrossolycka",
-          "summary": "En pojke har förts till sjukhus med allvarliga skador efter en olycka på Ripa motocrossbana i Åhus, enligt Region Skånes presstjänst. Olyckan inträffade under söndagsförmiddagen. Pojken ska ha voltat i samband med olyckan.",
-          "link": "https://www.sverigesradio.se/artikel/9357052",
-          "date": "2026-12-06T13:43:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-590",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Pojke skadad i motocrossolycka",
-          "summary": "Olycka på motocrossbana",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a8a75230-dc9e-4911-b2c7-49c1c16fc24f",
-          "date": "2026-12-06T13:55:14.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-589",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Pojke allvarligt skadad i motocrossolycka",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80890&utm_medium=rss",
-          "date": "2026-12-06T13:55:53.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svt-skane-588",
-          "source": "SVT Skåne",
-          "color": "#2a9d8f",
-          "title": "Tonårspojke allvarligt skadad efter olycka på motorcrossbanan i Ripa utanför Åhus",
-          "summary": "En pojke i övre tonåren blev allvarligt skadad efter att ha voltat på motorcrossbanan i Ripa utanför Åhus.",
-          "link": "https://www.svt.se/nyheter/lokalt/skane/tonarspojke-allvarligt-skadad-efter-motorcrossolycka-utanfor-ahus",
-          "date": "2026-12-06T13:57:48.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-585",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Pojke allvarligt skadad på motocrossbana",
-          "summary": "En pojke har skadats allvarligt i samband med en olycka på en motocrossbana i utanför…",
-          "link": "https://www.aftonbladet.se/nyheter/a/r8g4EK/pojke-allvarligt-skadad-pa-motorcrossbana?utm_medium=rss",
-          "date": "2026-12-06T14:01:13.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-250",
+      "id": "k-aftonbladet-9",
       "sources": 5,
-      "latest": "2026-12-07T16:18:53.000Z",
+      "latest": "2026-12-08T10:49:42.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/f85da787-fd60-4ebd-8456-802705bb55d0.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-310",
+          "id": "dn-348",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Ebba Busch om hemfridsbrottet: ”Jag kunde agera resolut”",
@@ -91,17 +19,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-250",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Busch om hemfrids­brottet: Allvarligt",
-          "summary": "Ebba Buschs ord om intrånget",
-          "link": "https://www.aftonbladet.se/nyheter/a/PvRzv7/busch-om-hemfridsbrottet-allvarligt?utm_medium=rss",
-          "date": "2026-12-07T14:09:04.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-inrikes-249",
+          "id": "svt-inrikes-287",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Ebba Buschs första ord om intrånget: ”Mina barn är trygga”",
@@ -111,7 +29,7 @@
           "paywall": false
         },
         {
-          "id": "svd-248",
+          "id": "svd-286",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Ebba Busch om intrånget: ”Inte ett välkommet besök”",
@@ -121,7 +39,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-195",
+          "id": "expressen-233",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Buschs ord om intrånget: ”Lyckades få ut honom”",
@@ -129,18 +47,94 @@
           "link": "https://www.expressen.se/nyheter/politik/buschs-ord-om-intranget--lyckades-fa-ut-honom/",
           "date": "2026-12-07T16:18:53.000Z",
           "paywall": false
+        },
+        {
+          "id": "aftonbladet-9",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Kristersson om intrånget: ”Väldigt allvarligt”",
+          "summary": "Statsminister Ulf Kristersson (M) uttalar sig nu om det misstänkta hemfridsbrottet mot…",
+          "link": "https://www.aftonbladet.se/nyheter/a/1vBpbG/kristersson-om-intranget-valdigt-allvarligt?utm_medium=rss",
+          "date": "2026-12-08T10:49:42.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
         }
       ]
     },
     {
-      "id": "k-aftonbladet-213",
+      "id": "k-aftonbladet-46",
+      "sources": 5,
+      "latest": "2026-12-08T09:58:30.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/9d637c89-f8a9-3983-91dc-70143e253938?format=auto&w=1000&s=258dcae6cdb2631767b6d163ea5f9be855834894",
+      "versions": [
+        {
+          "id": "aftonbladet-46",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Man åtalas för terrorplaner mot synagoga i Malmö",
+          "summary": "En 36-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till…",
+          "link": "https://www.aftonbladet.se/nyheter/a/wdej3P/man-atalas-for-forberedelse-till-terroristbrott?utm_medium=rss",
+          "date": "2026-12-08T08:47:06.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Norra Skåne",
+            "Kristianstadsbladet"
+          ]
+        },
+        {
+          "id": "svt-skane-45",
+          "source": "SVT Skåne",
+          "color": "#2a9d8f",
+          "title": "Man åtalas för förberedelse till terroristbrott",
+          "summary": "En 36-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till terroristbrott, bland annat riktat mot en synagoga i Malmö, meddelar Åklagarmyndigheten.",
+          "link": "https://www.svt.se/nyheter/lokalt/skane/man-atalas-for-forberedelse-till-terroristbrott",
+          "date": "2026-12-08T08:48:20.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-44",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Man åtalas för terrorplaner",
+          "summary": "Planerade dåd i Malmö",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f1958784-2159-48d0-be73-464d95afd8cf",
+          "date": "2026-12-08T08:48:30.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-41",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "36-åring åtalas för terrorplaner mot synagoga i Malmö",
+          "summary": "En 36-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till terroristbrott och deltagande i terroristorganisation, skriver Åklagarmyndigheten i ett pressmeddelande. Mannen ska ha riktat in sig på en synagoga i Malmö.",
+          "link": "https://www.dn.se/sverige/26-aring-atalas-for-terrorplaner-mot-synagoga-i-malmo/",
+          "date": "2026-12-08T08:56:07.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svd-24",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Misstänks planerat dåd mot synagoga – åtalas",
+          "summary": "Två personer greps i Tyskland misstänkta för att ha planerat terrorbrott mot bland annat en synagoga…",
+          "link": "https://www.svd.se/a/wdejn1/misstanks-terrorbrott-mot-synagoga-i-malmo-man-atalas?utm_medium=rss",
+          "date": "2026-12-08T09:58:30.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-251",
       "sources": 5,
       "latest": "2026-12-07T15:46:01.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/01db65b0-503a-4995-8da3-3819ac758112.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-391",
+          "id": "expressen-429",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Direktrapport: Rättegången efter mordet i Rönninge",
@@ -150,7 +144,7 @@
           "paywall": false
         },
         {
-          "id": "dn-301",
+          "id": "dn-339",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Vilma Andersson kallar mordet ”impulsgrej” – åklagaren yrkar på livstid",
@@ -160,7 +154,7 @@
           "paywall": true
         },
         {
-          "id": "svd-293",
+          "id": "svd-331",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Andersson nekar till mord: ”Inte för avsikt”",
@@ -170,7 +164,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-280",
+          "id": "ekot-318",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Rättegången igång efter mordet i Rönninge: ”Yrkar på livstid”",
@@ -180,7 +174,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-213",
+          "id": "aftonbladet-251",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Åklagaren om Vilma Anderssons version: Omöjligt",
@@ -192,66 +186,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-7",
-      "sources": 4,
-      "latest": "2026-12-08T08:56:07.000Z",
-      "category": "Sverige",
-      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80942",
-      "versions": [
-        {
-          "id": "svd-8",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "26-åring åtalas för terrorplaner i Malmö",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80942&utm_medium=rss",
-          "date": "2026-12-08T08:45:45.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-7",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Man åtalas för förberedelse till terroristbrott",
-          "summary": "En 36-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till…",
-          "link": "https://www.aftonbladet.se/nyheter/a/wdej3P/man-atalas-for-forberedelse-till-terroristbrott?utm_medium=rss",
-          "date": "2026-12-08T08:47:06.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SVT Skåne"
-          ]
-        },
-        {
-          "id": "expressen-6",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Man åtalas för terrorplaner",
-          "summary": "Planerade dåd i Malmö",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f1958784-2159-48d0-be73-464d95afd8cf",
-          "date": "2026-12-08T08:48:30.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-3",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "36-åring åtalas för terrorplaner mot synagoga i Malmö",
-          "summary": "En 36-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till terroristbrott och deltagande i terroristorganisation, skriver Åklagarmyndigheten i ett pressmeddelande. Mannen ska ha riktat in sig på en synagoga i Malmö.",
-          "link": "https://www.dn.se/sverige/26-aring-atalas-for-terrorplaner-mot-synagoga-i-malmo/",
-          "date": "2026-12-08T08:56:07.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-dn-216",
+      "id": "k-dn-254",
       "sources": 4,
       "latest": "2026-12-07T19:19:24.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/ba755fe0-9898-4ad0-8550-d1a3157e27fd.png?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-231",
+          "id": "ekot-269",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Brattåsdömd släpps ur häktet",
@@ -267,7 +209,7 @@
           ]
         },
         {
-          "id": "dn-216",
+          "id": "dn-254",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Dömdes för Brattåsmorden – släpps ur häktet",
@@ -277,7 +219,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-215",
+          "id": "expressen-253",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Johan Jacobsson släpps på fri fot",
@@ -287,7 +229,7 @@
           "paywall": false
         },
         {
-          "id": "svd-143",
+          "id": "svd-181",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Brattåsdömd släpps: ”Tyder på frikännande”",
@@ -299,14 +241,14 @@
       ]
     },
     {
-      "id": "k-dn-270",
+      "id": "k-dn-308",
       "sources": 4,
       "latest": "2026-12-07T13:23:40.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/df7aafe7-fa6a-4b59-a5f9-aa9af390c861.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-278",
+          "id": "ekot-316",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Skådespelaren Yvonne Lombard är död",
@@ -316,7 +258,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-272",
+          "id": "expressen-310",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Yvonne Lombard är död",
@@ -329,7 +271,7 @@
           ]
         },
         {
-          "id": "dn-270",
+          "id": "dn-308",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Skådespelaren Yvonne Lombard är död: ”En stjärna har slocknat”",
@@ -339,7 +281,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-265",
+          "id": "nsk-303",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Yvonne Lombard är död – ”älskad och saknad”",
@@ -354,102 +296,63 @@
       ]
     },
     {
-      "id": "k-aftonbladet-460",
+      "id": "k-ekot-355",
       "sources": 4,
-      "latest": "2026-12-06T21:30:58.000Z",
+      "latest": "2026-12-07T10:05:11.000Z",
       "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/a5d2ecfd-03e5-4946-8038-7628ddd3a105.png?crop=854%2C481%2Cx46%2Cy0",
+      "image": "https://static.bonniernews.se/ba/1a69c5a9-7f6f-4d3f-9ee9-711461d73eeb.jpeg?crop=2061%2C1150%2Cx0%2Cy448",
       "versions": [
         {
-          "id": "expressen-466",
+          "id": "expressen-572",
           "source": "Expressen",
           "color": "#d2232a",
-          "title": "Svantesson (M) vägrar svara om förvirringen kring budgeten",
-          "summary": "Tidöpartierna enades om att rösta på övergångsbudgeten med några tillägg. Sedan kom regeringspartierna överens om en budget. Men är det samma uppgörelse? Finansminister Elisabeth Svantesson (M) pressades om saken i SVT:s ”Agenda” men vägrade svara: – Jag kommer fortfarande inte säga exakt vad som sades och när.",
-          "link": "https://www.expressen.se/nyheter/politik/svantesson-vagrar-svara-om-forvirringen-kring-budgeten/",
-          "date": "2026-12-06T21:13:26.000Z",
+          "title": "Säkerhetsexperten: ”Får helt enkelt inte ske”",
+          "summary": "En man greps enligt uppgifter till SVT efter att ha tagit sig in hemma hos utrikesminister Ebba Busch. – Det här får helt enkelt inte ske, säger säkerhetsexperten Jörgen Holmlund.",
+          "link": "https://www.expressen.se/nyheter/sverige/sakerhetsexperten--far-helt-enkelt-inte-ske/",
+          "date": "2026-12-06T17:23:46.000Z",
           "paywall": false
         },
         {
-          "id": "dn-462",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "SD och C väntas säga ja till samma budget",
-          "summary": "Finansminister Elisabeth Svantesson (M) utgår från att regeringens budgetförslag får grönt ljus av en majoritet i riksdagen – med stöd från SD. Samtidigt meddelar nya C-ministern Magnus Demervall att alla i partiets riksdagsgrupp väntas rösta ja till förslaget.",
-          "link": "https://www.dn.se/sverige/sd-och-c-vantas-saga-ja-till-samma-budget/",
-          "date": "2026-12-06T21:22:18.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svd-461",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "”Kommer inte säga vad som sas”",
-          "summary": "SD kommer att rösta för den budget som regeringspartierna kommit överens om, säger Elisabeth…",
-          "link": "https://www.svd.se/a/LonQrp/elisabeth-svantesson-nu-kan-sd-rosta-for-budgeten?utm_medium=rss",
-          "date": "2026-12-06T21:23:49.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-460",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Svantesson: Får stöd av SD för budgeten",
-          "summary": "Svantesson om budgeten: SD är med",
-          "link": "https://www.aftonbladet.se/nyheter/a/z0gwpq/svantesson-efter-budgetforvirringen-sd-ar-med?utm_medium=rss",
-          "date": "2026-12-06T21:30:58.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-12",
-      "sources": 3,
-      "latest": "2026-12-08T08:38:45.000Z",
-      "category": "Sverige",
-      "image": "https://image-api.sr.se/v1/static/AA/83/9bbf5770-e694-47d5-abbd-06a091829cc2.png?w=1200&h=675&q=75",
-      "versions": [
-        {
-          "id": "ekot-12",
+          "id": "ekot-355",
           "source": "Ekot",
           "color": "#1d4e89",
-          "title": "Riksbankens it-chef Mats Eklund avgår efter Ekots granskning",
-          "summary": "Riksbankens it-chef Mats Eklund har sagt upp sig efter att en serie skandaler med bjudresor uppdagats, det meddelar RIksbanken i ett pressmeddelande. En korruptionsåklagare utreder Riksbanken efter Ekots avslöjande om lyxresor .",
-          "link": "https://www.sverigesradio.se/artikel/9358080",
-          "date": "2026-12-08T08:36:00.000Z",
+          "title": "Åklagare bekräftar misstänkt brott mot Ebba Busch",
+          "summary": "Åklagaren bekräftar att utrikesminister Ebba Busch (KD) utsatts för ett misstänkt hemfridsbrott i helgen. Enligt uppgifter till SVT och Aftonbladet ska en man ha tagit sig in i hemmet då utrikesministern var hemma och själv slog larm . En man greps senare i Stockholmsområdet men släpptes efter beslut av åklagare.",
+          "link": "https://www.sverigesradio.se/artikel/9357346",
+          "date": "2026-12-07T10:04:00.000Z",
           "paywall": false
         },
         {
-          "id": "svd-10",
+          "id": "svd-353",
           "source": "SvD",
           "color": "#2b2b2b",
-          "title": "Riksbankens it-chef avgår efter granskning",
+          "title": "Åklagare bekräftar misstänkt brott mot Busch",
           "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80941&utm_medium=rss",
-          "date": "2026-12-08T08:37:09.000Z",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80914&utm_medium=rss",
+          "date": "2026-12-07T10:04:42.000Z",
           "paywall": true
         },
         {
-          "id": "expressen-9",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Riksbankstopp lämnar",
-          "summary": "Beskedet efter avslöjande om lyxresa",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=c6f023bf-d519-44f0-9410-22fc19d8c08d",
-          "date": "2026-12-08T08:38:45.000Z",
+          "id": "svt-inrikes-352",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Uppgifter: Säpo inte på plats – man tog sig in hos Ebba Busch",
+          "summary": "Det misstänkta hemfridsbrottet som begicks i helgen rör utrikesminister Ebba Busch (KD), bekräftar åklagaren. Enligt uppgifter till SVT Nyheter ska Säpo inte ha varit på plats vid utrikesministerns bostad när mannen tog sig in. En person är nu delgiven misstanke om brott.",
+          "link": "https://www.svt.se/nyheter/inrikes/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "date": "2026-12-07T10:05:11.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-138",
+      "id": "k-aftonbladet-176",
       "sources": 3,
       "latest": "2026-12-08T04:50:32.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/ad3498b7-b5e9-4157-8fec-775019e8df74.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-147",
+          "id": "dn-185",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Lokala C-toppen lämnar partiet: ”Enormt skadat förtroende”",
@@ -459,7 +362,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-138",
+          "id": "aftonbladet-176",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Lokal C-topp lämnar partiet",
@@ -469,7 +372,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-72",
+          "id": "expressen-110",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "C-toppen Effie Kourlos lämnar: ”Måste vara sann mot sig själv”",
@@ -481,14 +384,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-145",
+      "id": "k-aftonbladet-183",
       "sources": 3,
       "latest": "2026-12-08T01:36:01.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/37b172e5-0340-396a-b8fb-e6001df37dee?format=auto&w=1000&s=22a8cc303bc8e2561d81786f2e90cea6a56d05f2",
       "versions": [
         {
-          "id": "aftonbladet-145",
+          "id": "aftonbladet-183",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trumps hot vid nedstängning: Tar hem soldater",
@@ -498,7 +401,7 @@
           "paywall": false
         },
         {
-          "id": "svd-137",
+          "id": "svd-175",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Trump hotar att ta hem alla USA:s soldater",
@@ -508,7 +411,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-90",
+          "id": "expressen-128",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Hegseth planerar för att genomföra Trumps hot",
@@ -520,14 +423,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-269",
+      "id": "k-aftonbladet-307",
       "sources": 3,
       "latest": "2026-12-07T14:37:07.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bc2246ac-3ae2-3f43-ab52-643770fc8eb8?format=auto&w=1000&s=1ae732ac80676294e28de7959acecd165d7ca898",
       "versions": [
         {
-          "id": "aftonbladet-269",
+          "id": "aftonbladet-307",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nu tjöt mobilerna – men med fördröjning",
@@ -541,7 +444,7 @@
           ]
         },
         {
-          "id": "expressen-252",
+          "id": "expressen-290",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "I dag tjöt alla telefoner i Sverige",
@@ -551,7 +454,7 @@
           "paywall": false
         },
         {
-          "id": "dn-239",
+          "id": "dn-277",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Därför dröjde VMA-larmet i telefonerna",
@@ -563,14 +466,14 @@
       ]
     },
     {
-      "id": "k-expressen-240",
+      "id": "k-expressen-278",
       "sources": 3,
       "latest": "2026-12-07T14:34:15.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.6/0.43/b4f0d11ec03ed637df1aa3a3b48dd4752f47601a950dbadc2a3a070c67decae3",
       "versions": [
         {
-          "id": "svt-inrikes-471",
+          "id": "svt-inrikes-509",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Tung S-förening vill att Andersson avgår",
@@ -580,7 +483,7 @@
           "paywall": false
         },
         {
-          "id": "svd-468",
+          "id": "svd-506",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "S-förening kräver Anderssons avgång",
@@ -590,7 +493,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-240",
+          "id": "expressen-278",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "De kräver nu att Andersson avgår",
@@ -602,14 +505,53 @@
       ]
     },
     {
-      "id": "k-ekot-253",
+      "id": "k-aftonbladet-335",
+      "sources": 3,
+      "latest": "2026-12-07T14:18:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/56f60ed5-51e6-33ab-8e0a-daec6988f3ba?format=auto&w=1000&s=a568f1f06d401d85e177741133c42f8692e61d13",
+      "versions": [
+        {
+          "id": "aftonbladet-335",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Uppgifter: Säpo lämnade Ebba Busch i tio minuter – då bröt sig mannen in",
+          "summary": "Uppgifter om inbrottet",
+          "link": "https://www.aftonbladet.se/nyheter/a/aGPdad/sapo-lamnade-ebba-busch-i-tio-minuter-da-brot-sig-mannen-in?utm_medium=rss",
+          "date": "2026-12-07T11:15:54.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-311",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Uppgifter: Busch lämnades i tio minuter – då bröt sig mannen in",
+          "summary": "Säpo lämnade Ebba Busch ensam i tio minuter. Då bröt sig mannen in – och utrikesministern fick själv larma, enligt uppgifter till Aftonbladet .",
+          "link": "https://www.expressen.se/nyheter/sverige/uppgifter-busch-lamnades-i-tio-minuter-da-brot-sig-mannen-in/",
+          "date": "2026-12-07T12:49:26.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-282",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Ebba Busch första ord om intrånget: ”Agerade resolut”",
+          "summary": "Ebba Busch kommenterar nu händelsen där en man misstänks ha trängt in i hennes bostad utanför Uppsala i lördags kväll. Hon beskriver det som mycket allvarligt. Mannen greps snabbt och händelsen utreds av polisen, enligt Busch. Hon säger att hon och barnen är trygga och vill inte spekulera om motivet.",
+          "link": "https://www.sverigesradio.se/artikel/9357634",
+          "date": "2026-12-07T14:18:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-ekot-291",
       "sources": 3,
       "latest": "2026-12-07T13:52:00.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svt-inrikes-257",
+          "id": "svt-inrikes-295",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Tre gripna misstänkta för terrorfinansiering",
@@ -619,7 +561,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-255",
+          "id": "expressen-293",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Misstänkt terrorfinansiering",
@@ -629,7 +571,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-253",
+          "id": "ekot-291",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Tre gripna för misstänkt terrorfinansiering",
@@ -644,14 +586,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-346",
+      "id": "k-aftonbladet-384",
       "sources": 3,
       "latest": "2026-12-07T09:05:04.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/ee8f1882-3ec9-3155-91ec-3f46d7fc1276?format=auto&w=1000&s=0a6554aacbc45a76b4c4e6a10604ecd86194a73f",
       "versions": [
         {
-          "id": "aftonbladet-346",
+          "id": "aftonbladet-384",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Skolor i Fagersta stängda efter hot",
@@ -661,7 +603,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-343",
+          "id": "expressen-381",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kommun stänger alla skolor",
@@ -671,7 +613,7 @@
           "paywall": false
         },
         {
-          "id": "svd-332",
+          "id": "svd-370",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Alla skolor i Fagersta håller stängt efter hot",
@@ -683,14 +625,14 @@
       ]
     },
     {
-      "id": "k-dn-525",
+      "id": "k-dn-563",
       "sources": 3,
       "latest": "2026-12-06T20:21:17.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.64/0.44/7d90bf76a0f65e2cebee0a87abbe57701ae062c73d295bc234b7190e16d043e8",
       "versions": [
         {
-          "id": "svt-sport-529",
+          "id": "svt-sport-567",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Här är lagen Sverige ska möta i EM-kvalet – Norge eller England väntar",
@@ -700,7 +642,7 @@
           "paywall": false
         },
         {
-          "id": "dn-525",
+          "id": "dn-563",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Norge eller England väntar Sverige i EM-kvalet",
@@ -710,7 +652,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-482",
+          "id": "nsk-520",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Norge eller England i EM-kvalet: ”Häftiga matcher”",
@@ -725,14 +667,101 @@
       ]
     },
     {
-      "id": "k-aftonbladet-41",
+      "id": "k-ekot-3",
+      "sources": 2,
+      "latest": "2026-12-08T11:04:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/215aa092-7026-3630-9796-70608e903d6f?format=auto&w=1000&s=66c4e55062b4636845e9fc3a625cbdcd1fd3c0a2",
+      "versions": [
+        {
+          "id": "svd-116",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Tysk delstat på randen till historiskt maktskifte",
+          "summary": "Nerverna ligger utanpå inför tisdagens omröstning i Sachsen-Anhalt, då Ulrich Siegmund kan bli…",
+          "link": "https://www.svd.se/a/qOAwyz/afd-s-projekt-maktovertagande-borjar-i-sachsen-anhalt?utm_medium=rss",
+          "date": "2026-12-08T04:28:06.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-3",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Tysk delstat kan få regeringschef från ytterhögern",
+          "summary": "I dag kan en delstat i Tyskland för första gången sedan krigsslutet få en regeringschef från ytterhögern. Det var i september som ytterhögerpartiet AfD vann valet i delstaten Sachsen-Anhalt, under ledning av Ulrich Siegmund.",
+          "link": "https://www.sverigesradio.se/artikel/9357909",
+          "date": "2026-12-08T11:04:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-ekot-50",
+      "sources": 2,
+      "latest": "2026-12-08T10:24:27.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/9bbf5770-e694-47d5-abbd-06a091829cc2.png?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-50",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Riksbankens it-chef Mats Eklund avgår efter Ekots granskning",
+          "summary": "Riksbankens it-chef Mats Eklund har sagt upp sig efter att en serie skandaler med bjudresor uppdagats, det meddelar RIksbanken i ett pressmeddelande. En korruptionsåklagare utreder Riksbanken efter Ekots avslöjande om lyxresor .",
+          "link": "https://www.sverigesradio.se/artikel/9358080",
+          "date": "2026-12-08T08:36:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-17",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Riksbankens it-chef avgår efter granskning",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80941&utm_medium=rss",
+          "date": "2026-12-08T10:24:27.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-expressen-48",
+      "sources": 2,
+      "latest": "2026-12-08T10:01:40.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
+      "versions": [
+        {
+          "id": "expressen-48",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Riksbankstopp lämnar",
+          "summary": "Beskedet efter avslöjande om lyxresa",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=c6f023bf-d519-44f0-9410-22fc19d8c08d",
+          "date": "2026-12-08T08:38:45.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-22",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Vem viskar i maktens öra?",
+          "summary": "Lyxresor och bjudmiddagar. Avslöjandena om Riksbankens it-chef aktualiserar ett fenomen som…",
+          "link": "https://www.svd.se/a/OyQegk/mats-eklund-avgar-kan-riksbanken-ha-drabbats-av-maktens-hojdsjuka?utm_medium=rss",
+          "date": "2026-12-08T10:01:40.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-79",
       "sources": 2,
       "latest": "2026-12-08T06:22:30.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/6f896083-32b2-3bf1-a68d-3eb8b7e43ff3?format=auto&w=1000&s=780a93336708fc4a861e107101622a74d876f63b",
       "versions": [
         {
-          "id": "aftonbladet-41",
+          "id": "aftonbladet-79",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Efter kunskapsraset – mattehjälp på Tiktok",
@@ -745,7 +774,7 @@
           ]
         },
         {
-          "id": "dn-33",
+          "id": "dn-71",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Efter raset i Pisa – nu ska elever få hjälp på Tiktok",
@@ -757,14 +786,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-40",
+      "id": "k-aftonbladet-78",
       "sources": 2,
       "latest": "2026-12-08T06:06:09.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-52",
+          "id": "expressen-90",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kvinna livshotande skadad",
@@ -774,7 +803,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-40",
+          "id": "aftonbladet-78",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kvinna livshotande skadad i brand",
@@ -786,14 +815,14 @@
       ]
     },
     {
-      "id": "k-kristianstadsbladet-46",
+      "id": "k-kristianstadsbladet-84",
       "sources": 2,
       "latest": "2026-12-08T05:49:10.000Z",
       "category": "Lokalt",
       "image": "https://www.nsk.se/assets/static/nsk/og-image-logo.png",
       "versions": [
         {
-          "id": "nsk-50",
+          "id": "nsk-88",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "67-åring startar nytt företag i Bjärnum",
@@ -806,7 +835,7 @@
           ]
         },
         {
-          "id": "kristianstadsbladet-46",
+          "id": "kristianstadsbladet-84",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "47-åring startar nytt företag i Hässleholm",
@@ -818,14 +847,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-84",
+      "id": "k-aftonbladet-122",
       "sources": 2,
       "latest": "2026-12-08T03:01:51.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/22f57673-39ee-4cc0-a4cd-db1beac2a13f.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-87",
+          "id": "ekot-125",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Misstänkt kinesisk spion gripen i Australien",
@@ -835,7 +864,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-84",
+          "id": "aftonbladet-122",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Misstänkt spioneri för Kina – man gripen i Sydney",
@@ -847,14 +876,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-89",
+      "id": "k-aftonbladet-127",
       "sources": 2,
       "latest": "2026-12-08T01:42:56.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/e125bdb9-ff54-48a9-8605-2ea39188959c.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-93",
+          "id": "ekot-131",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nasa släpper bilder från nytt rymdteleskop",
@@ -864,7 +893,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-89",
+          "id": "aftonbladet-127",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nasa har släppt unika rymdbilder",
@@ -881,14 +910,14 @@
       ]
     },
     {
-      "id": "k-ekot-108",
+      "id": "k-ekot-146",
       "sources": 2,
       "latest": "2026-12-07T22:07:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/edfa287c-0909-3c17-9fd2-9b85f20e2be6?format=auto&w=1000&s=50e2822b6320171729c98a7df66f4c0f81cac96a",
       "versions": [
         {
-          "id": "svd-111",
+          "id": "svd-149",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Michael Jacksons ikoniska plagg klubbat för miljonbelopp",
@@ -898,7 +927,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-108",
+          "id": "ekot-146",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Michael Jacksons ikoniska plagg såld för miljonbelopp",
@@ -910,14 +939,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-331",
+      "id": "k-aftonbladet-369",
       "sources": 2,
       "latest": "2026-12-07T21:10:18.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/Long1V.png",
       "versions": [
         {
-          "id": "aftonbladet-331",
+          "id": "aftonbladet-369",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Morddömd rymde – bytte kläder med dotter",
@@ -927,7 +956,7 @@
           "paywall": false
         },
         {
-          "id": "dn-116",
+          "id": "dn-154",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Morddömd rymde från fängelse – bytte kläder med dotter",
@@ -939,14 +968,14 @@
       ]
     },
     {
-      "id": "k-ekot-413",
+      "id": "k-ekot-451",
       "sources": 2,
       "latest": "2026-12-07T19:26:18.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/698393ad-297c-4ca1-8d87-7cbcf4c7320a.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-413",
+          "id": "ekot-451",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Höga elpriser pressar svensk matproduktion",
@@ -956,7 +985,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-139",
+          "id": "expressen-177",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "LRF larmar om elpriserna: Riskerar svensk matproduktion",
@@ -968,43 +997,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-581",
-      "sources": 2,
-      "latest": "2026-12-07T18:59:26.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/867ee74d-eded-3dce-b2ea-0c81c08281ab?format=auto&w=1000&s=b2685669c91a82b3d5f66ed26189591bbf258b3b",
-      "versions": [
-        {
-          "id": "aftonbladet-581",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Rekordmånga migranter tog sig över Engelska kanalen",
-          "summary": "823 migranter anlände till Storbritannien över Engelska kanalen på lördagen, enligt officiella…",
-          "link": "https://www.aftonbladet.se/nyheter/a/z0gwOw/rekordmanga-migranter-tog-sig-over-engelska-kanalen?utm_medium=rss",
-          "date": "2026-12-06T14:34:45.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-151",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Tre migranter döda i Engelska kanalen",
-          "summary": "Tre migranter har dött när de korsat Engelska kanalen i helgen – bland dem en 11-årig flicka. Flera män misstänks för brott. Samtidigt var antalet migranter som kom till Storbritannien i lördags den högsta siffran på över ett år.",
-          "link": "https://www.expressen.se/nyheter/varlden/tre-migranter-doda-i-engelska-kanalen/",
-          "date": "2026-12-07T18:59:26.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-159",
+      "id": "k-aftonbladet-197",
       "sources": 2,
       "latest": "2026-12-07T18:58:44.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/aadba521-cf83-3776-819a-ea33ede386fe?format=auto&w=1000&s=a71b5a02bebeaf44bd31a75988ed863170145448",
       "versions": [
         {
-          "id": "aftonbladet-159",
+          "id": "aftonbladet-197",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Mord på kock väcker vrede i New York och Kina",
@@ -1014,7 +1014,7 @@
           "paywall": false
         },
         {
-          "id": "svd-152",
+          "id": "svd-190",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Mord på kock väcker vrede",
@@ -1026,14 +1026,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-254",
+      "id": "k-aftonbladet-236",
+      "sources": 2,
+      "latest": "2026-12-07T16:35:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/53dd1d7d-4143-32ca-81b6-b91236e09419?format=auto&w=1000&s=d07611f32b05046173a63e5b8a67dba12ee0c040",
+      "versions": [
+        {
+          "id": "aftonbladet-236",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Tysk man dömd för mord över nätet",
+          "summary": "En tysk man har dömts för mord i USA genom att via internet ha övertalat en tonåring att…",
+          "link": "https://www.aftonbladet.se/nyheter/a/7PKwg4/tysk-man-domd-for-mord-over-natet?utm_medium=rss",
+          "date": "2026-12-07T16:15:32.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-230",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Man i Tyskland fick 13-åring i USA att begå självmord",
+          "summary": "En 22-årig tysk man har dömts till närmre tio års fängelse för mord efter att ha övertalat en 13-åring i USA att ta sitt liv, rapporterar AFP. Tonåringen livesände självmordet. Enligt domstolen i Hamburg är det första gången i Tyskland någon döms för mord trots att offer och gärningsman befunnit sig i olika tidszoner.",
+          "link": "https://www.sverigesradio.se/artikel/9357798",
+          "date": "2026-12-07T16:35:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-292",
       "sources": 2,
       "latest": "2026-12-07T15:30:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/f5240c5e-24b0-37a2-874f-438c4a90afb2?format=auto&w=1000&s=841acba24e28475408f518a4df6ab22e697afa8a",
       "versions": [
         {
-          "id": "aftonbladet-254",
+          "id": "aftonbladet-292",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Knäpptyst i en minut – därför dröjde larmet",
@@ -1043,7 +1072,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-218",
+          "id": "ekot-256",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Därför dröjde varningslarmet: ”Loggades ut”",
@@ -1055,14 +1084,14 @@
       ]
     },
     {
-      "id": "k-dn-228",
+      "id": "k-dn-266",
       "sources": 2,
       "latest": "2026-12-07T15:01:14.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bcbd4778-7c86-3865-af56-735fe2ef272b?format=auto&w=1000&s=6247552c4d7ec63d808c6951816c87f43d20fd44",
       "versions": [
         {
-          "id": "svd-373",
+          "id": "svd-411",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Sverige EM-kvalar inte hemma mot Belarus",
@@ -1072,7 +1101,7 @@
           "paywall": true
         },
         {
-          "id": "dn-228",
+          "id": "dn-266",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Sveriges beslut: EM-kvalar inte hemma mot Belarus",
@@ -1087,14 +1116,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-340",
+      "id": "k-aftonbladet-378",
       "sources": 2,
       "latest": "2026-12-07T08:11:44.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80910",
       "versions": [
         {
-          "id": "svd-341",
+          "id": "svd-379",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Uppgifter: Man skjuten av polis i Surahammar",
@@ -1104,7 +1133,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-340",
+          "id": "aftonbladet-378",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Man skjuten av polis",
@@ -1116,14 +1145,14 @@
       ]
     },
     {
-      "id": "k-ekot-426",
+      "id": "k-ekot-464",
       "sources": 2,
       "latest": "2026-12-07T05:56:04.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/9aab9ece-c4bd-413b-8cdc-75ab91dae54c.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-426",
+          "id": "ekot-464",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Cyberattack mot batterijätte – stoppar all produktion",
@@ -1133,7 +1162,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-388",
+          "id": "expressen-426",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Batterijätte stoppar produktion efter cyberattack",
@@ -1148,14 +1177,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-431",
+      "id": "k-aftonbladet-469",
       "sources": 2,
       "latest": "2026-12-07T04:37:39.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a0b8cb33-dab4-35e5-ad19-4b51a1add826?format=auto&w=1000&s=5e4209629522a946bb4efec4ac4344e20dc81355",
       "versions": [
         {
-          "id": "aftonbladet-431",
+          "id": "aftonbladet-469",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Boende utrymdes efter larm om misstänkt föremål",
@@ -1165,7 +1194,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-408",
+          "id": "expressen-446",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Boende utrymdes efter larm om misstänkt föremål i Landskrona",
@@ -1177,14 +1206,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-432",
+      "id": "k-aftonbladet-470",
       "sources": 2,
       "latest": "2026-12-07T03:00:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/7cce1869-4c27-37e4-bc44-f32c17514183?format=auto&w=1000&s=952a18907a8c63cff7e5cc4d709058ca2365472d",
       "versions": [
         {
-          "id": "aftonbladet-432",
+          "id": "aftonbladet-470",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Sipri: 2025 rekordår för världens vapenjättar",
@@ -1194,7 +1223,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-429",
+          "id": "ekot-467",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Sipri: Världens vapenföretag gör storvinster",
@@ -1206,14 +1235,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-436",
+      "id": "k-aftonbladet-474",
       "sources": 2,
       "latest": "2026-12-07T01:01:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/dJl0dX.png",
       "versions": [
         {
-          "id": "aftonbladet-436",
+          "id": "aftonbladet-474",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "20-tal dödade i drönarattack i Sudan",
@@ -1226,7 +1255,7 @@
           ]
         },
         {
-          "id": "ekot-435",
+          "id": "ekot-473",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Drönarattack i Sudan – minst 23 döda",
@@ -1238,14 +1267,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-559",
+      "id": "k-aftonbladet-597",
       "sources": 2,
       "latest": "2026-12-06T22:29:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c2eeb28b-f17c-3990-87c9-d61ab02a64f8?format=auto&w=1000&s=0354615f1823363e3e0ef970e2a66b219a4da38b",
       "versions": [
         {
-          "id": "aftonbladet-559",
+          "id": "aftonbladet-597",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?",
@@ -1258,7 +1287,7 @@
           ]
         },
         {
-          "id": "expressen-453",
+          "id": "expressen-491",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Zelenskyj nobbas på G 20: ”Vem bestämmer?”",
@@ -1270,14 +1299,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-490",
+      "id": "k-expressen-504",
+      "sources": 2,
+      "latest": "2026-12-06T21:23:49.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/a5d2ecfd-03e5-4946-8038-7628ddd3a105.png?crop=854%2C481%2Cx46%2Cy0",
+      "versions": [
+        {
+          "id": "expressen-504",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Svantesson (M) vägrar svara om förvirringen kring budgeten",
+          "summary": "Tidöpartierna enades om att rösta på övergångsbudgeten med några tillägg. Sedan kom regeringspartierna överens om en budget. Men är det samma uppgörelse? Finansminister Elisabeth Svantesson (M) pressades om saken i SVT:s ”Agenda” men vägrade svara: – Jag kommer fortfarande inte säga exakt vad som sades och när.",
+          "link": "https://www.expressen.se/nyheter/politik/svantesson-vagrar-svara-om-forvirringen-kring-budgeten/",
+          "date": "2026-12-06T21:13:26.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-499",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "”Kommer inte säga vad som sas”",
+          "summary": "SD kommer att rösta för den budget som regeringspartierna kommit överens om, säger Elisabeth…",
+          "link": "https://www.svd.se/a/LonQrp/elisabeth-svantesson-nu-kan-sd-rosta-for-budgeten?utm_medium=rss",
+          "date": "2026-12-06T21:23:49.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-528",
       "sources": 2,
       "latest": "2026-12-06T19:56:18.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/730b736d-31bf-37af-ac1f-8dff7650e721?format=auto&w=1000&s=49fe47ef2b2f593e1fe1241eb742fffeec47caf1",
       "versions": [
         {
-          "id": "aftonbladet-490",
+          "id": "aftonbladet-528",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Thand Ringqvist (C): Borde varit tydligare",
@@ -1292,7 +1350,7 @@
           ]
         },
         {
-          "id": "expressen-489",
+          "id": "expressen-527",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Thand Ringqvists ord",
@@ -1304,14 +1362,14 @@
       ]
     },
     {
-      "id": "k-dn-499",
+      "id": "k-dn-537",
       "sources": 2,
       "latest": "2026-12-06T19:23:01.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/460d13cc49f51d3c15069350cbff5b39e036aa359a830c5c4ec058b7fd80898b",
       "versions": [
         {
-          "id": "svt-sport-521",
+          "id": "svt-sport-559",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Peder Fredricson efter första VC-segern: ”Äntligen”",
@@ -1321,7 +1379,7 @@
           "paywall": false
         },
         {
-          "id": "dn-499",
+          "id": "dn-537",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Fredricson tog historisk världscupseger",
