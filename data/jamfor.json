@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10T19:39:22.074Z",
+  "updated": "2026-12-10T21:30:03.274Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-70",
+      "id": "k-aftonbladet-109",
       "sources": 4,
       "latest": "2026-12-10T16:46:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/137d02b3-c1bd-3878-bd12-fdf8306b83a5?format=auto&w=1000&s=b25bc0a0b2b57e3d9f350f1f4f6013350d4932f7",
       "versions": [
         {
-          "id": "svd-72",
+          "id": "svd-111",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Smittspridning ökar kraftigt",
@@ -19,7 +19,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-70",
+          "id": "aftonbladet-109",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "FHM varnar: Kraftig ökning av influensa och covid",
@@ -32,7 +32,7 @@
           ]
         },
         {
-          "id": "dn-63",
+          "id": "dn-102",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Folkhälsomyndigheten: Smittspridningen ökar kraftigt i Sverige",
@@ -42,7 +42,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-48",
+          "id": "ekot-87",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Smittspridningen av covid-19 och influensa ökar kraftigt",
@@ -54,14 +54,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-175",
+      "id": "k-aftonbladet-214",
       "sources": 4,
       "latest": "2026-12-10T11:16:37.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.73/0.49/d683630553247f5b0ecae460e3eeb2c5161b08c935187f134d1ff7d1be592675",
       "versions": [
         {
-          "id": "svt-inrikes-306",
+          "id": "svt-inrikes-345",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Utpekad av CIA – men fick ändå svenskt medborgarskap",
@@ -71,7 +71,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-234",
+          "id": "expressen-273",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Flyttade till Sverige – efter att ha hjälpt diktatorer",
@@ -81,7 +81,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-180",
+          "id": "ekot-219",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Assad-koppling var känd av polisen – fick ändå medborgarskap",
@@ -91,7 +91,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-175",
+          "id": "aftonbladet-214",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Pekades ut som Saddam Husseins vapensmugglare – fick svenskt medborgarskap",
@@ -103,14 +103,56 @@
       ]
     },
     {
-      "id": "k-aftonbladet-544",
+      "id": "k-aftonbladet-395",
+      "sources": 3,
+      "latest": "2026-12-10T20:23:43.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/a6ef4031-2786-31ce-b53e-54d9062a2abf?format=auto&w=1000&s=1e640643eee242f7cbca585e76ec03cd04befad6",
+      "versions": [
+        {
+          "id": "aftonbladet-395",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Bekräftat: Patel var i Moskva",
+          "summary": "USA:s justitieminister Todd Blanche bekräftar att FBI-chefen Kash Patel besökt Moskva, rapporterar…",
+          "link": "https://www.aftonbladet.se/nyheter/a/qOAoqE/bekraftat-patel-var-i-moskva?utm_medium=rss",
+          "date": "2026-12-09T23:39:15.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "ekot-391",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "USA bekräftar: FBI-chefen besökte Moskva",
+          "summary": "FBI-chefen Kash Patel har besökt Moskva. Det bekräftar USA:s justitieminister Todd Blanche, rapporterar AP. Den omstridde FBI-chefen Patels resa uppmärksammades först av det amerikanska mediebolaget Axios. Enligt Blanche hade Patel samtal med sina ryska motsvarigheter angående cybersäkerhet och terrorbekämpning.",
+          "link": "https://www.sverigesradio.se/artikel/9359658",
+          "date": "2026-12-10T00:11:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-24",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "FBI-chefen Kash Patels hemliga Moskvabesök väcker frågor i USA",
+          "summary": "NEW YORK. Vad var syftet med FBI-chefen Kash Patels hemliga resa till Moskva förra helgen, där han ska ha träffat chefen för den ryska säkerhetstjänsten FSB? ”Samarbete om cybersäkerhet”, säger justitieminister Todd Blanche. Många misstänker att det inte är hela sanningen.",
+          "link": "https://www.dn.se/varlden/fbi-chefen-kash-patels-hemliga-moskvabesok-vacker-fragor-i-usa/",
+          "date": "2026-12-10T20:23:43.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-583",
       "sources": 3,
       "latest": "2026-12-10T16:45:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/504df403-8754-3855-a580-27cf1c86a28a?format=auto&w=1000&s=6342dd10acad3bdbf102919fa5e6948ad3e52a31",
       "versions": [
         {
-          "id": "aftonbladet-544",
+          "id": "aftonbladet-583",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "”Sydafrikaner ser mitt pris som seger över Trump”",
@@ -123,7 +165,7 @@
           ]
         },
         {
-          "id": "svd-67",
+          "id": "svd-106",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Fredspristagare i attack mot USA: ”Skamligt”",
@@ -133,7 +175,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-49",
+          "id": "ekot-88",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Fredspristagaren kritiserar USA:s sanktioner mot ICC",
@@ -145,14 +187,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-154",
+      "id": "k-aftonbladet-193",
       "sources": 3,
       "latest": "2026-12-10T15:34:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/4a09dc93-a8d9-3fe8-89be-66123526b5bc?format=auto&w=1000&s=33276117d967b38319a0e0246baa713dedb06baa",
       "versions": [
         {
-          "id": "aftonbladet-154",
+          "id": "aftonbladet-193",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ny smäll för EU-budget – inget beslut i år",
@@ -167,7 +209,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-151",
+          "id": "svt-utrikes-190",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Inget budgetbeslut på EU-toppmöte",
@@ -177,7 +219,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-86",
+          "id": "ekot-125",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nya turer kring EU:s budget – toppmöte ställs in",
@@ -189,14 +231,14 @@
       ]
     },
     {
-      "id": "k-dn-163",
+      "id": "k-dn-202",
       "sources": 3,
       "latest": "2026-12-10T13:44:05.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/865b9b67-aae4-4b9d-9599-e6b4beb3eb9a.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-163",
+          "id": "dn-202",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Falska siffror bakom Bingolotto – backar efter DN:s frågor",
@@ -206,7 +248,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-141",
+          "id": "svt-inrikes-180",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Bluffen i Bingolotto – betalat ut för lite pengar",
@@ -216,7 +258,7 @@
           "paywall": false
         },
         {
-          "id": "svd-123",
+          "id": "svd-162",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Bingolotto gav fel bild av bidrag till föreningar",
@@ -228,92 +270,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-201",
-      "sources": 3,
-      "latest": "2026-12-10T10:00:22.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/7ce96e56-02cf-4313-8166-9b70f9a56f33.jpeg?crop=2557%2C1438%2Cx0%2Cy266",
-      "versions": [
-        {
-          "id": "expressen-570",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "16-åring begärs häktad för mordet i Jordbro",
-          "summary": "En tonårspojke har häktas misstänkt för dödsskjutningen i Jordbro. – 16-åringen har i inledande förhör erkänt gärningarna men uppgett att han blivit tvingad, säger kammaråklagare Simon Pittuco i ett pressmeddelande.",
-          "link": "https://www.expressen.se/nyheter/sverige/16-aring-begars-haktad-for-mordet-i-jordbro/",
-          "date": "2026-12-09T11:59:29.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-558",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Pojke häktas misstänkt för mordet i Jordbro",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80988&utm_medium=rss",
-          "date": "2026-12-09T12:36:28.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-201",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Ytterligare tonåring häktas för Jordbromord",
-          "summary": "En andra misstänkt tonårspojke häktas för delaktighet i dödsskjutningen i Jordbro, rapporterar SVT…",
-          "link": "https://www.aftonbladet.se/nyheter/a/nLAqan/ytterligare-tonaring-begars-haktad-for-jordbromord?utm_medium=rss",
-          "date": "2026-12-10T10:00:22.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-231",
-      "sources": 3,
-      "latest": "2026-12-10T08:05:23.000Z",
-      "category": "Sverige",
-      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81011",
-      "versions": [
-        {
-          "id": "svd-305",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Allvarlig bilolycka – fyra till sjukhus",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81011&utm_medium=rss",
-          "date": "2026-12-10T05:05:05.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-248",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Fyra allvarligt skadade efter olycka",
-          "summary": "Olycka utanför Motala",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=0fd5bcc2-fc22-4381-a9cb-0036416612f7",
-          "date": "2026-12-10T07:01:39.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-231",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Ungdom livshotande skadad i olycka",
-          "summary": "En personbil med fyra personer körde av vägen utanför Motala tidigt på torsdagsmorgonen.",
-          "link": "https://www.aftonbladet.se/nyheter/a/PvRbLb/ungdom-livshotande-skadad-i-olycka?utm_medium=rss",
-          "date": "2026-12-10T08:05:23.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-307",
+      "id": "k-ekot-346",
       "sources": 3,
       "latest": "2026-12-10T05:46:08.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/236cd4e7-fd6b-448c-a92a-c8992e49192a.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-307",
+          "id": "ekot-346",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "David Druid inte tillbaka i Morgonpasset: Inte redo",
@@ -323,7 +287,7 @@
           "paywall": false
         },
         {
-          "id": "svd-301",
+          "id": "svd-340",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "David Druid inte tillbaka i P3 idag",
@@ -333,7 +297,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-278",
+          "id": "expressen-317",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "David Druid inte tillbaka i ”Morgonpasset i P3”: ”Inte helt redo”",
@@ -345,14 +309,14 @@
       ]
     },
     {
-      "id": "k-ekot-422",
+      "id": "k-ekot-461",
       "sources": 3,
       "latest": "2026-12-09T19:03:03.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/bc04a110-d131-38e3-a46d-0a98add8c149?format=auto&w=1000&s=f588651dabaa4ceb71ef7c3c63ca00b000a596a8",
       "versions": [
         {
-          "id": "svd-423",
+          "id": "svd-462",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Enig centralbank höjer USA:s ränta – mer att vänta",
@@ -365,7 +329,7 @@
           ]
         },
         {
-          "id": "ekot-422",
+          "id": "ekot-461",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Amerikanska centralbanken höjer styrräntan – Trump rasar",
@@ -375,7 +339,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-420",
+          "id": "svt-utrikes-459",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Styrräntan i USA höjs",
@@ -387,14 +351,14 @@
       ]
     },
     {
-      "id": "k-ekot-451",
+      "id": "k-ekot-490",
       "sources": 3,
       "latest": "2026-12-09T17:43:00.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80998",
       "versions": [
         {
-          "id": "svd-456",
+          "id": "svd-495",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Åtta döda i ukrainsk attack mot Ryssland",
@@ -404,7 +368,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-454",
+          "id": "expressen-493",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Ryska medier: Åtta dödade och 78 skadade i ukrainskt anfall",
@@ -414,7 +378,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-451",
+          "id": "ekot-490",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Åtta döda och 78 skadade i attack mot rysk stad",
@@ -426,14 +390,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-484",
+      "id": "k-aftonbladet-523",
       "sources": 3,
       "latest": "2026-12-09T16:05:26.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.63/0.39/0a410f730d172f58786d4cdc71778a0e74a0a726307c92c653aab0fd4de50b23?template=o51w9z",
       "versions": [
         {
-          "id": "svt-utrikes-503",
+          "id": "svt-utrikes-542",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Andrew Tate åtalas för ytterligare sexualbrott",
@@ -443,7 +407,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-484",
+          "id": "aftonbladet-523",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Åtal väcks mot Andrew Tate i Storbritannien",
@@ -453,7 +417,7 @@
           "paywall": false
         },
         {
-          "id": "svd-483",
+          "id": "svd-522",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Åtal väcks mot influeraren Tate",
@@ -465,14 +429,75 @@
       ]
     },
     {
-      "id": "k-aftonbladet-20",
+      "id": "k-aftonbladet-247",
+      "sources": 2,
+      "latest": "2026-12-10T20:54:01.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/b00aea05-dadf-3e8f-917b-1101ce8f36f2?format=auto&w=1000&s=cad0745c11114ce68ea2d68dc6864ef62b0780d3",
+      "versions": [
+        {
+          "id": "aftonbladet-247",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Putin: Kommer att öka militär närvaro i Kaliningrad",
+          "summary": "Rysslands president Vladimir Putin säger att landet kommer att öka sin militära närvaro i…",
+          "link": "https://www.aftonbladet.se/nyheter/a/VxqAOp/putin-kommer-oka-militar-narvaro-i-kaliningrad?utm_medium=rss",
+          "date": "2026-12-10T09:46:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-7",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Putin: Ökad militär närvaro i Kaliningrad",
+          "summary": "Rysslands president Vladimir Putin säger att landet kommer att öka sin militära närvaro i Kaliningrad. Han hyllar även Rysslands kärnvapenarsenal och hävdar att den är överlägsen Natos. Putins utspel följs av ett massivt angrepp mot en av Kievs viktigaste broar.",
+          "link": "https://www.dn.se/varlden/putin-okad-militar-narvaro-i-kaliningrad/",
+          "date": "2026-12-10T20:54:01.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-ekot-39",
+      "sources": 2,
+      "latest": "2026-12-10T20:08:26.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/32c5d98d-101b-40a7-b3d5-7201518fd929.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-39",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Journalisten Bengt Therner är död",
+          "summary": "Den prisbelönte journalisten och tidigare utrikeskorrespondenten Bengt Therner är död. Bengt Therner har varit korrespondent för Sveriges Radio i Afrika och Asien. Han rapporterade under sin karrär från ett 70-tal länder, bland annat från Sydafrika då Nelson Mandela släpptes från fängelset 1990.",
+          "link": "https://www.sverigesradio.se/artikel/9360465",
+          "date": "2026-12-10T19:59:00.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Aftonbladet"
+          ]
+        },
+        {
+          "id": "expressen-37",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Bengt Therner död",
+          "summary": "Var prisbelönt utrikeskorrespondent",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=8334587a-a982-4335-b8cf-47073bb286d9",
+          "date": "2026-12-10T20:08:26.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-59",
       "sources": 2,
       "latest": "2026-12-10T19:38:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/4b48fa2e-afb0-3058-a9d8-1d4c3e034769?format=auto&w=1000&s=266e0c5b3bf46c0fc41ef058a7e035953a662dbc",
       "versions": [
         {
-          "id": "aftonbladet-20",
+          "id": "aftonbladet-59",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kanada skapar ny utrikes spionorganisation",
@@ -482,7 +507,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-0",
+          "id": "ekot-40",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Kanada skapar ny utrikes underrättelseorganisation",
@@ -494,14 +519,14 @@
       ]
     },
     {
-      "id": "k-nsk-80",
+      "id": "k-nsk-119",
       "sources": 2,
       "latest": "2026-12-10T18:01:00.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/ba/3693aa55-83f8-4291-8e2a-246eb158fc7c.jpeg?width=600",
       "versions": [
         {
-          "id": "nsk-80",
+          "id": "nsk-119",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bröder åtalas för mord – 20-åring höggs ihjäl",
@@ -514,11 +539,11 @@
           ]
         },
         {
-          "id": "p4-kristianstad-30",
+          "id": "p4-kristianstad-69",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
-          "title": "Blodig upplösning på 15-årig familjefejd – 20-åring mördad",
-          "summary": "Tre bröder åtalas för mord respektive medhjälp till mord efter att en 20-årig man knivdödats i Kristianstad i maj. Deras farbror åtalas för grovt skyddande av brottsling. Enligt åklagaren ligger en 15-årig familjekonflikt bakom mordet.",
+          "title": "Blodig upplösning på långdragen familjefejd – 20-åring mördad",
+          "summary": "Tre bröder åtalas för mord respektive medhjälp till mord efter att en 20-årig man knivdödats i Kristianstad i maj. Deras farbror åtalas för grovt skyddande av brottsling. Enligt åklagaren ligger en 15 år lång familjekonflikt bakom mordet.",
           "link": "https://www.sverigesradio.se/artikel/9360356",
           "date": "2026-12-10T18:01:00.000Z",
           "paywall": false
@@ -526,14 +551,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-54",
+      "id": "k-aftonbladet-93",
       "sources": 2,
       "latest": "2026-12-10T17:57:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c6b1ce13-0fad-3a04-9791-d89ccabc073a?format=auto&w=1000&s=5f3635ebd6760bdee6b9aeed0f4dd8b8547606ea",
       "versions": [
         {
-          "id": "aftonbladet-54",
+          "id": "aftonbladet-93",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Högerpartiet AFD vill avveckla public service-bolag",
@@ -543,7 +568,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-34",
+          "id": "ekot-73",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "AFD börjar avveckla public service",
@@ -555,14 +580,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-74",
+      "id": "k-aftonbladet-113",
       "sources": 2,
       "latest": "2026-12-10T15:55:44.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.27/ba637a60e43833190de99bbab842ac49cee69a11d2ed3d548d713e53c216ea19",
       "versions": [
         {
-          "id": "svt-utrikes-78",
+          "id": "svt-utrikes-117",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Mangione kan dömas två gånger för uppmärksammade mordet",
@@ -572,7 +597,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-74",
+          "id": "aftonbladet-113",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Mördaren Mangione kan dömas två gånger",
@@ -584,14 +609,14 @@
       ]
     },
     {
-      "id": "k-ekot-143",
+      "id": "k-ekot-182",
       "sources": 2,
       "latest": "2026-12-10T12:57:00.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.64/0.42/62ec31cef6ba103b96457c7dc7363c0f87b2c7c281dff679f735dcad9bf1641a",
       "versions": [
         {
-          "id": "svt-inrikes-217",
+          "id": "svt-inrikes-256",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Snö och halka – ställ dina frågor till meteorologen",
@@ -601,7 +626,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-143",
+          "id": "ekot-182",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "SMHI vädervarnar inför helgen: Snö i kombination med hård vind",
@@ -613,48 +638,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-302",
+      "id": "k-aftonbladet-240",
       "sources": 2,
-      "latest": "2026-12-10T09:33:49.000Z",
+      "latest": "2026-12-10T10:00:22.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/346247be-7678-32ea-85c5-bacb6919eb2d?format=auto&w=1000&s=ce4413dea724e248015c778849e8a94b77c095aa",
+      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=80988",
       "versions": [
         {
-          "id": "aftonbladet-302",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”",
-          "summary": "En ”ohelig allians”. Så beskriver Mellanösternkännaren Anders Persson den minoritetsregering Gadi…",
-          "link": "https://www.aftonbladet.se/nyheter/a/WmOpj2/fyra-fragor-om-israels-nya-styre-ohelig-allians?utm_medium=rss",
-          "date": "2026-12-10T05:10:14.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD",
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "svd-210",
+          "id": "svd-597",
           "source": "SvD",
           "color": "#2b2b2b",
-          "title": "Israels nya regering – en ”ohelig allians”",
-          "summary": "Netanyahus tid som premiärminister kan i dag vara över. Efter en överenskommelse med ett…",
-          "link": "https://www.svd.se/a/Qrme7q/gadi-eisenkots-nya-regering-netayahu-kan-forlora-makten-i-dag?utm_medium=rss",
-          "date": "2026-12-10T09:33:49.000Z",
+          "title": "Pojke häktas misstänkt för mordet i Jordbro",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80988&utm_medium=rss",
+          "date": "2026-12-09T12:36:28.000Z",
           "paywall": true
+        },
+        {
+          "id": "aftonbladet-240",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Ytterligare tonåring häktas för Jordbromord",
+          "summary": "En andra misstänkt tonårspojke häktas för delaktighet i dödsskjutningen i Jordbro, rapporterar SVT…",
+          "link": "https://www.aftonbladet.se/nyheter/a/nLAqan/ytterligare-tonaring-begars-haktad-for-jordbromord?utm_medium=rss",
+          "date": "2026-12-10T10:00:22.000Z",
+          "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-213",
+      "id": "k-aftonbladet-252",
       "sources": 2,
       "latest": "2026-12-10T09:20:00.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/40dc5251-e821-4bd5-98ec-f42cba5d51e2.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-349",
+          "id": "ekot-388",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Prognos: 2027 kan bli varmaste året hittills",
@@ -664,7 +684,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-213",
+          "id": "aftonbladet-252",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "2027 kan bli varmaste året någonsin",
@@ -676,14 +696,14 @@
       ]
     },
     {
-      "id": "k-ekot-400",
+      "id": "k-ekot-439",
       "sources": 2,
       "latest": "2026-12-10T08:56:24.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/4893c237-eb7a-45e5-9dda-04bfc926a53d.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-400",
+          "id": "ekot-439",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Skattesmällen: Så mycket skatt betalar du på elen",
@@ -693,7 +713,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-218",
+          "id": "expressen-257",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Bohlins ord om elkrisen – vill pressa EU",
@@ -705,14 +725,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-225",
+      "id": "k-aftonbladet-264",
       "sources": 2,
       "latest": "2026-12-10T08:50:41.000Z",
       "category": "Lokalt",
       "image": "https://akamai.vgc.no/v2/images/bda010de-73b2-36ae-871e-502e8855010b?format=auto&w=1000&s=314fde577f6de9a412fe1a3afb12195072e74e75",
       "versions": [
         {
-          "id": "aftonbladet-225",
+          "id": "aftonbladet-264",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Fyra åtalas för inblandning i mord i Kristianstad",
@@ -722,7 +742,7 @@
           "paywall": false
         },
         {
-          "id": "svt-skane-220",
+          "id": "svt-skane-259",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Fyra män åtalas för inblandning i mord i Kristianstad",
@@ -734,14 +754,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-235",
+      "id": "k-aftonbladet-270",
+      "sources": 2,
+      "latest": "2026-12-10T08:05:23.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
+      "versions": [
+        {
+          "id": "expressen-287",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Fyra allvarligt skadade efter olycka",
+          "summary": "Olycka utanför Motala",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=0fd5bcc2-fc22-4381-a9cb-0036416612f7",
+          "date": "2026-12-10T07:01:39.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-270",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Ungdom livshotande skadad i olycka",
+          "summary": "En personbil med fyra personer körde av vägen utanför Motala tidigt på torsdagsmorgonen.",
+          "link": "https://www.aftonbladet.se/nyheter/a/PvRbLb/ungdom-livshotande-skadad-i-olycka?utm_medium=rss",
+          "date": "2026-12-10T08:05:23.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-274",
       "sources": 2,
       "latest": "2026-12-10T07:49:13.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/7c71571a-f885-4985-92e7-0f30b1d7ccc7.jpeg?crop=1884%2C1058%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-284",
+          "id": "expressen-323",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "SD-toppen om kvinnan: ”Kropp som en 17-åring”",
@@ -751,7 +800,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-235",
+          "id": "aftonbladet-274",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tidigare SD-toppen: ”Vilken härlig finsk slyna”",
@@ -763,14 +812,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-239",
+      "id": "k-aftonbladet-278",
       "sources": 2,
       "latest": "2026-12-10T07:31:50.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/50370a59-1c52-30e9-838f-b5770451c848?format=auto&w=1000&s=f4e3c1b308b7ffe08e33ebf091bc0541fbfff8f3",
       "versions": [
         {
-          "id": "aftonbladet-239",
+          "id": "aftonbladet-278",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Studie: Ambulanser som styr trafikljus kan rädda liv",
@@ -784,7 +833,7 @@
           ]
         },
         {
-          "id": "svd-238",
+          "id": "svd-277",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Ambulanser som styr trafikljus kan rädda liv",
@@ -796,14 +845,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-243",
+      "id": "k-aftonbladet-282",
       "sources": 2,
       "latest": "2026-12-10T07:30:02.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b82ebaa5-26f7-32bd-84ba-0c6d5214a8a0?format=auto&w=1000&s=e915893548fc1f5824ae775c6058cd0b7cafe296",
       "versions": [
         {
-          "id": "aftonbladet-243",
+          "id": "aftonbladet-282",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Napoleons svärd till salu",
@@ -813,7 +862,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-240",
+          "id": "expressen-279",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Napoleons svärd till salu – kravet för att få köpa",
@@ -825,14 +874,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-255",
+      "id": "k-aftonbladet-294",
       "sources": 2,
       "latest": "2026-12-10T06:51:24.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/3ea628e0-4d56-31f2-b6e7-6cd28cab7a75?format=auto&w=1000&s=66fa2c0ecf4542c90bd267f98f45ad945aef068b",
       "versions": [
         {
-          "id": "aftonbladet-255",
+          "id": "aftonbladet-294",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nobel: Det här händer i dag",
@@ -847,7 +896,7 @@
           ]
         },
         {
-          "id": "expressen-253",
+          "id": "expressen-292",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Nobelfesten 2026: Det här händer i dag",
@@ -859,14 +908,14 @@
       ]
     },
     {
-      "id": "k-expressen-270",
+      "id": "k-expressen-309",
       "sources": 2,
       "latest": "2026-12-10T05:55:50.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/0a947106-af69-335c-8281-5f56c2908860?format=auto&w=1000&s=2db60f4fcdcbef72e13785138a04da97cb3e56a2",
       "versions": [
         {
-          "id": "svd-292",
+          "id": "svd-331",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Ekonomipristagaren: ”Jag är besviken”",
@@ -876,7 +925,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-270",
+          "id": "expressen-309",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Ekonomipristagaren Michael Woodford: ”Jag är besviken”",
@@ -888,14 +937,14 @@
       ]
     },
     {
-      "id": "k-kristianstadsbladet-275",
+      "id": "k-kristianstadsbladet-314",
       "sources": 2,
       "latest": "2026-12-10T05:47:33.000Z",
       "category": "Lokalt",
       "image": "https://www.nsk.se/assets/static/nsk/og-image-logo.png",
       "versions": [
         {
-          "id": "nsk-276",
+          "id": "nsk-315",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "22-åring startar ny skönhetssalong i Kristianstad",
@@ -905,7 +954,7 @@
           "paywall": true
         },
         {
-          "id": "kristianstadsbladet-275",
+          "id": "kristianstadsbladet-314",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "22-åring startar nytt företag i Kristianstad",
@@ -917,14 +966,14 @@
       ]
     },
     {
-      "id": "k-kristianstadsbladet-286",
+      "id": "k-kristianstadsbladet-325",
       "sources": 2,
       "latest": "2026-12-10T05:30:48.000Z",
       "category": "Lokalt",
       "image": "https://www.nsk.se/assets/static/nsk/og-image-logo.png",
       "versions": [
         {
-          "id": "nsk-285",
+          "id": "nsk-324",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Restaurang i konkurs i Hästveda",
@@ -934,7 +983,7 @@
           "paywall": true
         },
         {
-          "id": "kristianstadsbladet-286",
+          "id": "kristianstadsbladet-325",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "Restaurang i Hästveda i konkurs",
@@ -946,43 +995,14 @@
       ]
     },
     {
-      "id": "k-expressen-326",
-      "sources": 2,
-      "latest": "2026-12-10T04:24:11.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/7de8a88c-48de-3c2c-8bd5-c948998c0a45?format=auto&w=1000&s=7bc804dd7e97167be7088493ad7fecd2934db70d",
-      "versions": [
-        {
-          "id": "svd-589",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Vilma Andersson: ”Jag var inte mig själv”",
-          "summary": "27-årige Vilma Andersson säger i rätten att han tänkt på att skada en kvinna i flera år – men att…",
-          "link": "https://www.svd.se/a/Qrm4A8/vilma-andersson-forhors-i-ratten-valet-av-kvinna-var-slumpmassigt?utm_medium=rss",
-          "date": "2026-12-09T11:01:03.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-326",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Berättar i rätten: ”Var inte mig själv”",
-          "summary": "Hör Vilma Anderssons ord om överfallet",
-          "link": "https://www.expressen.se/tv/nyheter/sverige/vilma-anderssons-ord-i-forhoret/",
-          "date": "2026-12-10T04:24:11.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-350",
+      "id": "k-aftonbladet-389",
       "sources": 2,
       "latest": "2026-12-10T01:37:14.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/83e8d158-e9fc-365f-b1aa-3b63e09ea38d?format=auto&w=1000&s=5768da606c24a73f4d3fd8d8eb6eacf37765a795",
       "versions": [
         {
-          "id": "aftonbladet-350",
+          "id": "aftonbladet-389",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Fyra döda i två drönarattacker",
@@ -995,7 +1015,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-348",
+          "id": "svt-utrikes-387",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Fyra döda i två drönarattacker i Colombia",
@@ -1007,46 +1027,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-356",
-      "sources": 2,
-      "latest": "2026-12-10T00:11:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/a6ef4031-2786-31ce-b53e-54d9062a2abf?format=auto&w=1000&s=1e640643eee242f7cbca585e76ec03cd04befad6",
-      "versions": [
-        {
-          "id": "aftonbladet-356",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Bekräftat: Patel var i Moskva",
-          "summary": "USA:s justitieminister Todd Blanche bekräftar att FBI-chefen Kash Patel besökt Moskva, rapporterar…",
-          "link": "https://www.aftonbladet.se/nyheter/a/qOAoqE/bekraftat-patel-var-i-moskva?utm_medium=rss",
-          "date": "2026-12-09T23:39:15.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "ekot-352",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "USA bekräftar: FBI-chefen besökte Moskva",
-          "summary": "FBI-chefen Kash Patel har besökt Moskva. Det bekräftar USA:s justitieminister Todd Blanche, rapporterar AP. Den omstridde FBI-chefen Patels resa uppmärksammades först av det amerikanska mediebolaget Axios. Enligt Blanche hade Patel samtal med sina ryska motsvarigheter angående cybersäkerhet och terrorbekämpning.",
-          "link": "https://www.sverigesradio.se/artikel/9359658",
-          "date": "2026-12-10T00:11:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-ekonomi-436",
+      "id": "k-dn-ekonomi-475",
       "sources": 2,
       "latest": "2026-12-09T19:00:00.000Z",
       "category": "Ekonomi",
       "image": "https://static.bonniernews.se/ba/4c17de53-e842-45a3-a2aa-2fee29ca28d3.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-ekonomi-436",
+          "id": "dn-ekonomi-475",
           "source": "DN Ekonomi",
           "color": "#0f4c81",
           "title": "Myndighet: Risk för fortsatt höga elpriser",
@@ -1056,7 +1044,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-424",
+          "id": "ekot-463",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Energimyndigheten: Orsakerna bakom det höga elpriset",
@@ -1068,14 +1056,14 @@
       ]
     },
     {
-      "id": "k-ekot-487",
+      "id": "k-ekot-526",
       "sources": 2,
       "latest": "2026-12-09T16:01:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/5a3721dc-6f03-32fb-949d-b7108c8baa56?format=auto&w=1000&s=f3a7a870aaa7d6a8761905794f215fa400a721a8",
       "versions": [
         {
-          "id": "svd-543",
+          "id": "svd-582",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "EU vill ha snabbare handelsvapen vid tvister",
@@ -1085,7 +1073,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-487",
+          "id": "ekot-526",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "EU tar fram nya handelsvapen mot Kina",
@@ -1097,14 +1085,14 @@
       ]
     },
     {
-      "id": "k-ekot-490",
+      "id": "k-ekot-529",
       "sources": 2,
       "latest": "2026-12-09T15:58:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/36da703f-174c-4631-bbfd-90a799e513e5.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-513",
+          "id": "expressen-552",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Riksdagen röstar ja till övergångsbudgeten",
@@ -1114,7 +1102,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-490",
+          "id": "ekot-529",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Övergångsbudgeten klubbad – Alla i C röstade för",
@@ -1126,14 +1114,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-535",
+      "id": "k-aftonbladet-574",
       "sources": 2,
       "latest": "2026-12-09T15:44:28.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/0a3a9969-3c97-3e20-a9d4-1836960d6c23?format=auto&w=1000&s=32a75867e8d0cbb5ee9e8247bde8ec6080288057",
       "versions": [
         {
-          "id": "aftonbladet-535",
+          "id": "aftonbladet-574",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "”Shamanen” opererad – tarmar hade flyttat på sig",
@@ -1143,7 +1131,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-495",
+          "id": "expressen-534",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Schamanen Durek Verrett akut opererad",
@@ -1155,14 +1143,14 @@
       ]
     },
     {
-      "id": "k-dn-519",
+      "id": "k-dn-558",
       "sources": 2,
       "latest": "2026-12-09T14:54:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/ea165011-07b9-4adf-a257-33e388f5e709.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-519",
+          "id": "dn-558",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Uppgifter: Påstår att han ville bjuda Ebba Busch på bakverk",
@@ -1172,7 +1160,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-516",
+          "id": "ekot-555",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Mannen som tog sig in hos Busch ville bjuda på fika",
@@ -1184,14 +1172,14 @@
       ]
     },
     {
-      "id": "k-dn-524",
+      "id": "k-dn-563",
       "sources": 2,
       "latest": "2026-12-09T14:30:25.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/9d97d8c7-3b25-4502-b48b-1859ba6432b0.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-524",
+          "id": "dn-563",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Författaren Torbjörn Säfve är död – blev 85 år",
@@ -1201,7 +1189,7 @@
           "paywall": true
         },
         {
-          "id": "svd-521",
+          "id": "svd-560",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Författaren Torbjörn Säfve är död",
@@ -1213,14 +1201,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-527",
+      "id": "k-aftonbladet-566",
       "sources": 2,
       "latest": "2026-12-09T14:20:47.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/5e765a0f-851a-372c-bee6-50c3da788098?format=auto&w=1000&s=e2df8a8ab7e876bd0514afd27b3e450e672197df",
       "versions": [
         {
-          "id": "aftonbladet-527",
+          "id": "aftonbladet-566",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tårtmakaren: Jag släckte ljuset på Nobelfesten",
@@ -1230,7 +1218,7 @@
           "paywall": false
         },
         {
-          "id": "svd-526",
+          "id": "svd-565",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Tårtmakaren: Släckte ljuset på Nobelfesten",
@@ -1242,14 +1230,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-538",
+      "id": "k-aftonbladet-577",
       "sources": 2,
       "latest": "2026-12-09T13:48:53.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/25f61e2a-5cb1-443b-9221-e7dc6f7e6790.jpeg?crop=2189%2C1232%2Cx367%2Cy396",
       "versions": [
         {
-          "id": "expressen-548",
+          "id": "expressen-587",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Mannen berättar varför han sökte upp Ebba Busch",
@@ -1259,71 +1247,13 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-538",
+          "id": "aftonbladet-577",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Åklagaren om intrånget: Han har ju en förklaring",
           "summary": "Den man som misstänks ha sökt upp utrikesminister Ebba Busch (KD) i hennes hem har berättat…",
           "link": "https://www.aftonbladet.se/nyheter/a/6PzGvQ/aklagaren-om-intranget-han-har-ju-en-forklaring?utm_medium=rss",
           "date": "2026-12-09T13:48:53.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-ekonomi-550",
-      "sources": 2,
-      "latest": "2026-12-09T13:09:54.000Z",
-      "category": "Ekonomi",
-      "image": "https://image-api.sr.se/v1/static/AA/83/924e5405-fcab-453d-8a69-a14346611567.jpg?w=1200&h=675&q=75",
-      "versions": [
-        {
-          "id": "ekot-586",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Experten om Sandvik-avslöjandet: ”En nivå ytterligare av allvarighetsgrad”",
-          "summary": "Ekot har kunnat avslöja bevis i ryska domstolshandlingar om att Sandvik-produkter har tagits emot av bolag inom krigsindustrin - senast i maj år. Professor Jesper Roine vid Handelshögskolan om fynden: ”En nivå ytterligare av allvarlighetsgrad.” Sandvik svarar att det inte är tillåtet att sälja koncernens produkter …",
-          "link": "https://www.sverigesradio.se/artikel/9358990",
-          "date": "2026-12-09T11:11:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-ekonomi-550",
-          "source": "DN Ekonomi",
-          "color": "#0f4c81",
-          "title": "Sandviks produkter når fortfarande den ryska krigsindustrin",
-          "summary": "Industriföretaget Sandviks produkter har nått den ryska krigsindustrin via mellanhänder, avslöjar Ekot.",
-          "link": "https://www.dn.se/ekonomi/sandviks-produkter-nar-fortfarande-den-ryska-krigsindustrin/",
-          "date": "2026-12-09T13:09:54.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-svt-inrikes-572",
-      "sources": 2,
-      "latest": "2026-12-09T11:51:21.000Z",
-      "category": "Lokalt",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.7/0.48/3b347b72084d7455e2ea8f40442e835dc15162d65ee6cb0c3dc9dc39fc5bdfe1",
-      "versions": [
-        {
-          "id": "svt-skane-580",
-          "source": "SVT Skåne",
-          "color": "#2a9d8f",
-          "title": "Skumtomte-kriget fortsätter: Godisjättarna stämmer varandra",
-          "summary": "I november stämde godistillverkaren Cloetta konkurrenten Haribo och menade att namnet på deras skumtomte är för likt deras. Nu stämmer Haribo tillbaka och vill att varumärkesregistreringen av Juleskum hävs.",
-          "link": "https://www.svt.se/nyheter/lokalt/skane/skumtomte-kriget-fortsatter-godisjattarna-stammer-varandra",
-          "date": "2026-12-09T11:36:01.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-inrikes-572",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Haribo slår tillbaka i godisjättarnas bråk om skumtomtar",
-          "summary": "Godistillverkaren Cloetta stämde konkurrent Haribo för att ha härmat deras produktnamn. Nu slår Haribo tillbaka och kräver att Cloettas varumärkesregistrering för skumtomtarna Juleskum hävs.",
-          "link": "https://www.svt.se/nyheter/inrikes/haribo-slar-tillbaka-i-godisjattarnas-brak-om-skumtomtar",
-          "date": "2026-12-09T11:51:21.000Z",
           "paywall": false
         }
       ]
