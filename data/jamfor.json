@@ -1,15 +1,80 @@
 {
-  "updated": "2026-12-12T07:43:12.865Z",
+  "updated": "2026-12-13T00:07:12.593Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-312",
+      "id": "k-aftonbladet-187",
+      "sources": 5,
+      "latest": "2026-12-12T20:48:14.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/347a7cba-77d1-3a60-a919-bccef7f13509?format=auto&w=1000&s=52582ec03afb31697d2aa6f3cd9e347ff9224c35",
+      "versions": [
+        {
+          "id": "aftonbladet-187",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Hundratals uppges skadade i explosion i Serbien",
+          "summary": "Flera explosioner har hörts nära en fabrik som tillverkar sprängämnen utanför Serbiens huvudstad…",
+          "link": "https://www.aftonbladet.se/nyheter/a/wde7m5/hogljudda-smallar-vid-serbisk-spranganlaggning?utm_medium=rss",
+          "date": "2026-12-12T05:22:04.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Expressen"
+          ]
+        },
+        {
+          "id": "svt-utrikes-179",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Explosioner i Serbien – över 1 700 uppges ha skadats",
+          "summary": "Flera kraftiga explosioner inträffade vid en sprängämnesfabrik utanför Belgrad i Serbien natten mot lördag. Minst elva personer är döda och över 1 700 har skadats, rapporterar lokala medier. Serbiens premiärminister Djuro Macut har nu utlyst tre dagars landssorg.",
+          "link": "https://www.svt.se/nyheter/utrikes/explosioner-i-serbien-evakuering-nara-belgrad",
+          "date": "2026-12-12T05:49:10.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-158",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Många skadade i explosion i Serbien",
+          "summary": "Hundratals personer uppges ha skadats i flera explosioner i en fabrik som tillverkar sprängämnen utanför Belgrad. Mängder av människor har evakuerats, enligt lokala medier.",
+          "link": "https://www.dn.se/varlden/manga-skadade-i-explosion-i-serbien/",
+          "date": "2026-12-12T07:03:22.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "ekot-91",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Serbien utlyser tre dagars landssorg",
+          "summary": "Serbien utlyser tre dagars landssorg från och med i morgon med anledning av de kraftiga explosionerna vid en sprängämnesfabrik i Baric under natten mot lördagen där minst 11 människor omkommit och fler än 1 600 personer skadades. Det meddelar den serbiske premiärministern.",
+          "link": "https://www.sverigesradio.se/artikel/9361594",
+          "date": "2026-12-12T17:06:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-33",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "”Det finns viktigare saker än att springa”",
+          "summary": "Över 1 700 människor har skadats och minst elva har dött efter explosionerna i Serbien.",
+          "link": "https://www.svd.se/a/bkn3J5/landslaget-nara-explosionerna-i-serbien-finns-viktigare-saker-an-att-springa?utm_medium=rss",
+          "date": "2026-12-12T20:48:14.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-461",
       "sources": 5,
       "latest": "2026-12-10T23:14:16.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.52/0.41/7a66df6a6edfa5ee8be42760d608a01b56d6c108bde4c5873eb9c5f5acf05e57",
       "versions": [
         {
-          "id": "svt-utrikes-368",
+          "id": "svt-utrikes-517",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Ny regering i Israel – Eisenkot tar över från Netanyahu",
@@ -19,7 +84,7 @@
           "paywall": false
         },
         {
-          "id": "svd-367",
+          "id": "svd-516",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Eisenkot är Israels nya premiärminister",
@@ -29,7 +94,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-365",
+          "id": "ekot-514",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Gadi Eisenkot blir ny premiärminister i Israel",
@@ -39,7 +104,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-333",
+          "id": "expressen-482",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Eisenkot vald till premiärminister i Israel",
@@ -53,7 +118,7 @@
           ]
         },
         {
-          "id": "aftonbladet-312",
+          "id": "aftonbladet-461",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trump och Eisenkot har talat",
@@ -68,14 +133,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-219",
+      "id": "k-aftonbladet-368",
       "sources": 4,
       "latest": "2026-12-12T05:21:56.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/74e56aae-d0aa-408b-85c9-4a0c936d0ec0.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-344",
+          "id": "dn-493",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Putin: Ökad militär närvaro i Kaliningrad",
@@ -85,7 +150,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-294",
+          "id": "ekot-443",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Putins militära förstärkning i Kaliningrad",
@@ -95,7 +160,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-219",
+          "id": "aftonbladet-368",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kaliningrad – Putins utpost mot det ”onda Europa”",
@@ -108,7 +173,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-39",
+          "id": "svt-utrikes-188",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Putin satsar militärt vid Östersjön – hänvisar till fejkat dokument",
@@ -120,14 +185,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-75",
+      "id": "k-aftonbladet-224",
       "sources": 4,
       "latest": "2026-12-12T03:42:39.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/6fae2d0e-fb7a-4c8c-8e2b-1dd7bae1f636.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-126",
+          "id": "ekot-275",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "En död i skjutning vid muslimskt center i USA",
@@ -137,7 +202,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-125",
+          "id": "svt-utrikes-274",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "En död efter attack mot moské i USA – gärningsmannen skjuten",
@@ -147,7 +212,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-75",
+          "id": "aftonbladet-224",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Polisen i Milwaukee: “Riktad attack” mot muslimer",
@@ -157,7 +222,7 @@
           "paywall": false
         },
         {
-          "id": "svd-74",
+          "id": "svd-223",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Polischefen: “Riktad attack” mot muslimer",
@@ -169,14 +234,14 @@
       ]
     },
     {
-      "id": "k-ekot-236",
+      "id": "k-ekot-385",
       "sources": 4,
       "latest": "2026-12-11T11:14:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/98620f62-997e-41aa-9beb-1bd4a74fc4bd.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-246",
+          "id": "expressen-395",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Buschs kritik mot Säpo: ”Ökar otryggheten för mina barn”",
@@ -186,7 +251,7 @@
           "paywall": false
         },
         {
-          "id": "svd-245",
+          "id": "svd-394",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Busch kritisk mot Säpo efter intrånget",
@@ -196,7 +261,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-241",
+          "id": "svt-inrikes-390",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Ebba Buschs kritik mot Säpo: ”Ohållbar situation”",
@@ -206,7 +271,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-236",
+          "id": "ekot-385",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ebba Busch kritisk mot Säpo efter intrånget: ”Känslostyrt”",
@@ -218,14 +283,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-443",
+      "id": "k-aftonbladet-592",
       "sources": 4,
       "latest": "2026-12-10T16:46:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/137d02b3-c1bd-3878-bd12-fdf8306b83a5?format=auto&w=1000&s=b25bc0a0b2b57e3d9f350f1f4f6013350d4932f7",
       "versions": [
         {
-          "id": "svd-445",
+          "id": "svd-594",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Smittspridning ökar kraftigt",
@@ -235,7 +300,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-443",
+          "id": "aftonbladet-592",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "FHM varnar: Kraftig ökning av influensa och covid",
@@ -248,7 +313,7 @@
           ]
         },
         {
-          "id": "dn-436",
+          "id": "dn-585",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Folkhälsomyndigheten: Smittspridningen ökar kraftigt i Sverige",
@@ -258,7 +323,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-421",
+          "id": "ekot-570",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Smittspridningen av covid-19 och influensa ökar kraftigt",
@@ -270,109 +335,53 @@
       ]
     },
     {
-      "id": "k-ekot-63",
+      "id": "k-aftonbladet-64",
       "sources": 3,
-      "latest": "2026-12-12T07:12:59.000Z",
+      "latest": "2026-12-12T20:03:04.000Z",
       "category": "Sverige",
-      "image": "https://image-api.sr.se/v1/static/AA/83/107c2234-dde2-43da-ae3a-81ba119415ef.jpg?w=1200&h=675&q=75",
+      "image": "https://akamai.vgc.no/v2/images/5cedf06e-5eb0-3515-a1bf-b4f126dcd6ae?format=auto&w=1000&s=37c7fbe8145042dc3c0a38daf6ff738465fe9862",
       "versions": [
         {
-          "id": "ekot-63",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Svenskt Näringsliv om elpriserna: ”Ohållbar situation”",
-          "summary": "Svenskt Näringslivs vd, Jan-Olof Jacke, har kallat de höga elpriserna för tillväxthämmande och vill använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag. Men att återföra flaskhalsintäkter till elkunderna i form av stöd tillåts inte av EU idag.",
-          "link": "https://www.sverigesradio.se/artikel/9361047",
-          "date": "2026-12-12T04:52:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-5",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Svenskt Näringsliv ryter ifrån: ”Ohållbar situation”",
-          "summary": "Även företag borde få elstöd. Det säger Svenskt Näringslivs vd Jan-Olov Jacke till Ekot. Nu vill han att företagen ska få ta del av de så kallade flaskhalsintäkterna.",
-          "link": "https://www.expressen.se/ekonomi/svenskt-naringsliv-ryter-ifran-ohallbar-situation/",
-          "date": "2026-12-12T07:11:01.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-inrikes-4",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Svenskt Näringslivs vd vill ha elstöd för företag",
-          "summary": "Jan-Olof Jacke, vd på Svenskt Näringsliv, beskriver de höga elpriserna som tillväxthämmande. Nu vill han använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag.",
-          "link": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
-          "date": "2026-12-12T07:12:59.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-38",
-      "sources": 3,
-      "latest": "2026-12-12T06:55:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/347a7cba-77d1-3a60-a919-bccef7f13509?format=auto&w=1000&s=52582ec03afb31697d2aa6f3cd9e347ff9224c35",
-      "versions": [
-        {
-          "id": "aftonbladet-38",
+          "id": "aftonbladet-64",
           "source": "Aftonbladet",
           "color": "#c8102e",
-          "title": "Hundratals uppges skadade i explosion i Serbien",
-          "summary": "Flera explosioner har hörts nära en fabrik som tillverkar sprängämnen utanför Serbiens huvudstad…",
-          "link": "https://www.aftonbladet.se/nyheter/a/wde7m5/hogljudda-smallar-vid-serbisk-spranganlaggning?utm_medium=rss",
-          "date": "2026-12-12T05:22:04.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "Expressen"
-          ]
-        },
-        {
-          "id": "svt-utrikes-30",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Explosioner i Serbien – evakuering utanför Belgrad",
-          "summary": "Flera kraftiga explosioner har hörts utanför Belgrad i Serbien. Explosionerna misstänks ha skett vid en fabrik som tillverkar sprängämnen. Omkring 300 personer har sökt vård efter explosionen, enligt RTS.",
-          "link": "https://www.svt.se/nyheter/utrikes/explosioner-i-serbien-evakuering-nara-belgrad",
-          "date": "2026-12-12T05:49:10.000Z",
+          "title": "Misstänkt skjutning i Gävle – pojke skadad",
+          "summary": "En pojke har förts till sjukhus med allvarliga skador efter en misstänkt skottlossning i…",
+          "link": "https://www.aftonbladet.se/nyheter/a/pMAJmo/misstankt-skottlossning-i-gavle-en-skadad?utm_medium=rss",
+          "date": "2026-12-12T18:49:46.000Z",
           "paywall": false
         },
         {
-          "id": "ekot-11",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Många skadade i explosion i Serbien",
-          "summary": "Flera explosioner har hörts utanför Serbiens huvudstad Belgrad tidigt på morgonen, i ett område där en fabrik tillverkar sprängämnen. Och enligt nyhetsbyrån AFP ska minst 300 personer vara skadade, men det finns i nuläget inga detaljer om skadeläget.",
-          "link": "https://www.sverigesradio.se/artikel/9361461",
-          "date": "2026-12-12T06:55:00.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "DN",
-            "SvD"
-          ]
+          "id": "expressen-46",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Pojke skjuten i Gävle",
+          "summary": "En tonårspojke har hittats skadad efter larm om smällar i Gävle. – Personen har förts till sjukhus, allvarligt skadad, säger Magnus Jansson Klarin vid polisen.",
+          "link": "https://www.expressen.se/nyheter/sverige/person-skjuten-i-gavle/",
+          "date": "2026-12-12T19:47:26.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-41",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Pojke skadad i skottlossning",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81141&utm_medium=rss",
+          "date": "2026-12-12T20:03:04.000Z",
+          "paywall": true
         }
       ]
     },
     {
-      "id": "k-aftonbladet-80",
+      "id": "k-aftonbladet-229",
       "sources": 3,
-      "latest": "2026-12-12T02:59:00.000Z",
+      "latest": "2026-12-12T19:31:30.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/6f982799-e546-3408-8f91-ea3e906974b2?format=auto&w=1000&s=a365ac1115bd3b48f0bcc5bcfe58f5693e2db29a",
+      "image": "https://akamai.vgc.no/v2/images/03507122-6913-35d4-b5f2-230c1f694db5?format=auto&w=1000&s=8d06661f8028bbd28988c1313682fe800b351d1f",
       "versions": [
         {
-          "id": "svd-550",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Risk för nedstängningar i USA i helgen",
-          "summary": "USA:s kongress har svårt att enas om budgetfinansieringen. Nya nedstängningar av den federala…",
-          "link": "https://www.svd.se/a/Xo8Vzn/risk-for-nedstangningar-i-usa-i-helgen?utm_medium=rss",
-          "date": "2026-12-10T11:10:40.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-80",
+          "id": "aftonbladet-229",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Omröstning i senaten klar – undviker nedstängning",
@@ -385,7 +394,7 @@
           ]
         },
         {
-          "id": "ekot-77",
+          "id": "ekot-226",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Omröstning i senaten klar – USA undviker nedstängning",
@@ -393,18 +402,106 @@
           "link": "https://www.sverigesradio.se/artikel/9361443",
           "date": "2026-12-12T02:59:00.000Z",
           "paywall": false
+        },
+        {
+          "id": "svt-utrikes-49",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Trump godkänner lag – undviker nedstängning",
+          "summary": "USA:s president Donald Trump har skrivit under den lag som godkänts av senaten och som innebär att den amerikanska statsapparaten inte stängs ned.",
+          "link": "https://www.svt.se/nyheter/utrikes/trump-godkanner-lag-undviker-nedstangning",
+          "date": "2026-12-12T19:31:30.000Z",
+          "paywall": false
         }
       ]
     },
     {
-      "id": "k-ekot-81",
+      "id": "k-ekot-212",
+      "sources": 3,
+      "latest": "2026-12-12T18:14:25.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/107c2234-dde2-43da-ae3a-81ba119415ef.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-212",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Svenskt Näringsliv om elpriserna: ”Ohållbar situation”",
+          "summary": "Svenskt Näringslivs vd, Jan-Olof Jacke, har kallat de höga elpriserna för tillväxthämmande och vill använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag. Men att återföra flaskhalsintäkter till elkunderna i form av stöd tillåts inte av EU idag.",
+          "link": "https://www.sverigesradio.se/artikel/9361047",
+          "date": "2026-12-12T04:52:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-inrikes-152",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Svenskt Näringslivs vd vill ha elstöd för företag",
+          "summary": "Jan-Olof Jacke, vd på Svenskt Näringsliv, beskriver de höga elpriserna som tillväxthämmande. Nu vill han använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag.",
+          "link": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
+          "date": "2026-12-12T07:12:59.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-71",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Svenskt Näringslivs vd vill se elstöd till företag",
+          "summary": "Svenska hushåll och företag plågas av skyhöga elpriser. Jan-Olof Jacke, vd för Svenskt Näringsliv, vill att flaskhalsintäkter ska användas till elstöd för företag. – Vi måste göra allt vi kan för att dämpa den akuta situationen, säger han i ”Ekots lördagsintervju”.",
+          "link": "https://www.expressen.se/ekonomi/svenskt-naringslivs-vd-vill-se-elstod-till-foretag/",
+          "date": "2026-12-12T18:14:25.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-ekot-127",
+      "sources": 3,
+      "latest": "2026-12-12T14:17:38.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/f0424762-15be-314d-a513-fbf33f1c6ca5?format=auto&w=1000&s=95afb946c2ed5bb6a6371cc6ad04539222f7eb42",
+      "versions": [
+        {
+          "id": "svd-128",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Belgiens regering faller – De Wever avgår",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81134&utm_medium=rss",
+          "date": "2026-12-12T14:06:54.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-127",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Belgiens premiärminister avgår efter regeringskris",
+          "summary": "Belgiens premiärminister Bart de Wever avgår efter att ha misslyckats med att få ihop en budget, och det trots månader av förhandlingar. Premiärministern lämnade in regeringens avskedsansökan till kungen som godkände den men samtidigt bad regeringen sitta kvar som ett övergångsstyre.",
+          "link": "https://www.sverigesradio.se/artikel/9361551",
+          "date": "2026-12-12T14:11:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-utrikes-126",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Belgiens regering faller – budgetförhandlingarna kollapsade",
+          "summary": "Belgiens premiärminister Bart De ​Wever avgår, rapporterar Reuters. Landets stora statsskuld splittrar de fem samlingspartierna och nu har månader av budgetförhandlingar fallit samman. – Den politiska viljan till kompromiss finns inte, säger De Wever i ett uttalande under lördagen.",
+          "link": "https://www.svt.se/nyheter/utrikes/belgiens-premiarminister-avgar-efter-kollapsade-budgetforhandlingar",
+          "date": "2026-12-12T14:17:38.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-ekot-230",
       "sources": 3,
       "latest": "2026-12-12T01:48:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/54ac1f45-efcc-3066-b262-3115dfe2d4c8?format=auto&w=1000&s=b72469ddf94f470c3864415c17addcb3cc9bdb69",
       "versions": [
         {
-          "id": "svd-88",
+          "id": "svd-237",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Nytt lågprisbolag hackat",
@@ -414,7 +511,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-87",
+          "id": "svt-inrikes-236",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Flygbolaget Wizz Air hackat",
@@ -424,7 +521,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-81",
+          "id": "ekot-230",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Wizz Air hackat – kunders mejladresser läckta",
@@ -436,14 +533,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-113",
+      "id": "k-aftonbladet-262",
       "sources": 3,
       "latest": "2026-12-11T21:53:01.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/88efaeda-0ac5-4a99-8fbd-61891e332fbb.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-115",
+          "id": "ekot-264",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Världens äldsta människa död – blev 117 år",
@@ -453,7 +550,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-113",
+          "id": "aftonbladet-262",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Världens äldsta person död – blev 117 år",
@@ -466,7 +563,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-112",
+          "id": "svt-utrikes-261",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Världens äldsta person har dött – blev 117 år",
@@ -478,14 +575,14 @@
       ]
     },
     {
-      "id": "k-dn-ekonomi-190",
+      "id": "k-dn-ekonomi-339",
       "sources": 3,
       "latest": "2026-12-11T13:21:29.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/4b63a60a-a0c5-3746-9486-b1adc7a9e30c?format=auto&w=1000&s=f4b9af3f4c84ea64089c5aa1c73e6bdbc1251beb",
       "versions": [
         {
-          "id": "svd-205",
+          "id": "svd-354",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Volvo Cars: Behöver ”förstärka” vår åtgärdsplan",
@@ -495,7 +592,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-198",
+          "id": "ekot-347",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Volvo Cars håller krismöte på måndag",
@@ -505,7 +602,7 @@
           "paywall": false
         },
         {
-          "id": "dn-ekonomi-190",
+          "id": "dn-ekonomi-339",
           "source": "DN Ekonomi",
           "color": "#0f4c81",
           "title": "Volvo Cars kallar till krismöte – aktien rasar",
@@ -517,175 +614,249 @@
       ]
     },
     {
-      "id": "k-ekot-516",
-      "sources": 3,
-      "latest": "2026-12-11T09:25:06.000Z",
-      "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.64/0.42/62ec31cef6ba103b96457c7dc7363c0f87b2c7c281dff679f735dcad9bf1641a",
+      "id": "k-expressen-3",
+      "sources": 2,
+      "latest": "2026-12-13T00:02:49.000Z",
+      "category": "Lokalt",
+      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "svt-inrikes-590",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Snö och halka – ställ dina frågor till meteorologen",
-          "summary": "Det snöar och är halt på flera håll i landet. I Stockholms län har SMHI utfärdat en gul varning för ymnigt snöfall och varnar för trafikproblem. Vad undrar du om vädret? Ställ dina frågor till SVT:s meteorolog Marcus Sjöstedt.",
-          "link": "https://www.svt.se/nyheter/inrikes/sno-och-halka-stall-dina-fragor-till-meteorologen",
-          "date": "2026-12-10T09:02:53.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-516",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "SMHI vädervarnar inför helgen: Snö i kombination med hård vind",
-          "summary": "Det snöar och är halt på sina håll i landet. Och enligt SMHI kan det komma nya vädervarningar för snö i kombination med hård vind, på östkusten i helgen. Snöfallet och kylan har också ställt till det i trafiken.",
-          "link": "https://www.sverigesradio.se/artikel/9360080",
-          "date": "2026-12-10T12:57:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-276",
+          "id": "expressen-3",
           "source": "Expressen",
           "color": "#d2232a",
-          "title": "Varnar för snö",
-          "summary": "Gul varning från SMHI",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d3c84a3e-4c9c-42cc-afbb-f73c0f958a50",
-          "date": "2026-12-11T09:25:06.000Z",
+          "title": "Explosion vid flerfamiljshus i Malmö",
+          "summary": "Brand vid flerfamiljshus",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=68e13cd4-1d83-41a0-a736-54a5e06a1e67",
+          "date": "2026-12-12T23:24:46.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-skane-0",
+          "source": "SVT Skåne",
+          "color": "#2a9d8f",
+          "title": "Explosion på Söderkulla",
+          "summary": "En port till ett flerfamiljshus i Söderkulla, Malmö har börjat brinna efter en explosion, rapporterar Sydsvenskan.",
+          "link": "https://www.svt.se/nyheter/lokalt/skane/explosion-pa-soderkulla",
+          "date": "2026-12-13T00:02:49.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-530",
-      "sources": 3,
-      "latest": "2026-12-10T16:45:00.000Z",
+      "id": "k-expressen-13",
+      "sources": 2,
+      "latest": "2026-12-12T22:13:20.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/22f07b88-8474-3da1-a234-bb5c1ddf6ce7?format=auto&w=1000&s=a44465452a295cdbc53d7fdd3b72ee481775fab5",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/7435dffc12abf7bfb470e1590a3ff194e92d907e84d088de537e61987c4355f4",
       "versions": [
         {
-          "id": "aftonbladet-530",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Fredspristagaren till Israel: Respektera domstolen",
-          "summary": "Människorättsjuristen Navi Pillay, som tilldelas Nobels fredspris, uppmanar Israels tillträdande…",
-          "link": "https://www.aftonbladet.se/nyheter/a/R19VwA/fredspristagaren-till-israel-respektera-domstolen?utm_medium=rss",
-          "date": "2026-12-10T12:21:12.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-440",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Fredspristagare i attack mot USA: ”Skamligt”",
-          "summary": "Samtidigt som fredspristagaren, sydafrikanska juristen Navi Pillay, tog emot sitt pris i Oslo…",
-          "link": "https://www.svd.se/a/JnJaVj/fredspristagare-i-attack-mot-usa-skamligt?utm_medium=rss",
-          "date": "2026-12-10T16:06:57.000Z",
-          "paywall": true
-        },
-        {
-          "id": "ekot-422",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Fredspristagaren kritiserar USA:s sanktioner mot ICC",
-          "summary": "I Oslo rådhus delades idag Nobels fredspris ut till den sydafrikanska juristen Navi Pillay. Den 85-årige pristagaren har ett minst sagt omfattande CV. Navi Pillay har varit domare vid Sydafrikas högsta domstol, domare vid FN:s internationella brottmålstribunal för Rwanda och domare vid Internationella …",
-          "link": "https://www.sverigesradio.se/artikel/9360414",
-          "date": "2026-12-10T16:45:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-527",
-      "sources": 3,
-      "latest": "2026-12-10T15:34:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/4a09dc93-a8d9-3fe8-89be-66123526b5bc?format=auto&w=1000&s=33276117d967b38319a0e0246baa713dedb06baa",
-      "versions": [
-        {
-          "id": "aftonbladet-527",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Ny smäll för EU-budget – inget beslut i år",
-          "summary": "EU-ländernas toppmöte nästa vecka kommer inte att kunna enas om en ny långtidsbudget.",
-          "link": "https://www.aftonbladet.se/nyheter/a/mMBqjq/inget-budgetbeslut-pa-eu-toppmote?utm_medium=rss",
-          "date": "2026-12-10T12:33:27.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD",
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "svt-utrikes-524",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Inget budgetbeslut på EU-toppmöte",
-          "summary": "EU-ländernas toppmöte nästa vecka kommer inte att kunna enas om en ny långtidsbudget. Diskussionen flyttas till efter nyår. – Det här är ett besked som litegrann tas emot med chock får man säga, säger SVT:s Europakorrespondent Niklas Svensson.",
-          "link": "https://www.svt.se/nyheter/utrikes/inget-budgetbeslut-pa-eu-toppmote",
-          "date": "2026-12-10T12:37:02.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-459",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Nya turer kring EU:s budget – toppmöte ställs in",
-          "summary": "Tanken var att EU-länderna skulle samlas i Bryssel för toppmöte nästa vecka och då hamra fram en kompromiss om EUs nästa sjuåriga långtidsbudget. Beslut om budgeten är viktigt då den sätter de ekonomiska ramarna för EUs politik för flera år framåt.",
-          "link": "https://www.sverigesradio.se/artikel/9360254",
-          "date": "2026-12-10T15:34:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-536",
-      "sources": 3,
-      "latest": "2026-12-10T13:44:05.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/865b9b67-aae4-4b9d-9599-e6b4beb3eb9a.jpeg?io=1&width=1000",
-      "versions": [
-        {
-          "id": "dn-536",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Falska siffror bakom Bingolotto – backar efter DN:s frågor",
-          "summary": "Folkspel, som driver Bingolotto, hävdar att allt överskott går oavkortat till föreningslivet. Men de senaste åtta åren har de betalat ut flera hundra miljoner kronor mindre än vad de påstår, kan DN avslöja. – Det finns inget försvar, säger Folkspels vd Bethel Tamirat som nu ber om ursäkt.",
-          "link": "https://www.dn.se/sverige/falska-siffror-bakom-bingolotto-backar-efter-dns-fragor/",
-          "date": "2026-12-10T12:05:11.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svt-inrikes-514",
+          "id": "svt-inrikes-26",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
-          "title": "Bluffen i Bingolotto – betalat ut för lite pengar",
-          "summary": "Överskottet från Bingolotto påstås oavkortat gå till föreningslivet. Men de senaste åren har Folkspel, som driver Bingolotto, betalat ut flera miljoner kronor mindre än utlovat, avslöjar Dagens Nyheter. – Det finns inget försvar, säger Folkspels vd Bethel Tamirat.",
-          "link": "https://www.svt.se/nyheter/inrikes/bluffen-i-bingolotto-betalat-ut-for-lite-pengar",
-          "date": "2026-12-10T13:00:43.000Z",
+          "title": "Dataintrång mot Akademibokhandeln och Bokus",
+          "summary": "Bokusgruppen – där både Akademibokhandeln och Bokus ingår – har drabbats av ett dataintrång i sin it-miljö. En obehörig aktör har kommit åt miljontals kunduppgifter, enligt ett pressmeddelande.",
+          "link": "https://www.svt.se/nyheter/inrikes/dataintrang-mot-akademibokhandeln-och-bokus",
+          "date": "2026-12-12T21:13:06.000Z",
           "paywall": false
         },
         {
-          "id": "svd-496",
+          "id": "expressen-13",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Bokjättarna larmar: Hackade",
+          "summary": "Akademibokhandeln och Bokus: Kommit åt kunduppgifter",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=6eaaa0ef-8eba-40b8-9f59-8cb149675a97",
+          "date": "2026-12-12T22:13:20.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-20",
+      "sources": 2,
+      "latest": "2026-12-12T22:11:59.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/f8664327-cac6-34d7-81e6-b7d2e1f580d3?format=auto&w=732&s=b72a17d9b0793eb4d6bf137978a4dd7d79814303",
+      "versions": [
+        {
+          "id": "aftonbladet-20",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Stor insats efter brand i centrala Stockholm",
+          "summary": "Pådrag i centrala Stockholm",
+          "link": "https://www.aftonbladet.se/nyheter/a/GPazRQ/stor-insats-efter-brand-i-centrala-stockholm?utm_medium=rss",
+          "date": "2026-12-12T21:50:11.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-15",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Brand i fastighet – powerbank exploderat",
+          "summary": "Kraftig rökutveckling i centrala Stockholm",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=032b0de9-1f77-4244-8968-6b236c0b80e4",
+          "date": "2026-12-12T22:11:59.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-69",
+      "sources": 2,
+      "latest": "2026-12-12T20:47:38.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/1e717134-ff62-4692-ad51-00e27b6f59c8.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-69",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Uppgifter: Hetsigt samtal mellan Trump och Zelenskyj",
+          "summary": "Stämningen var stundtals hetsig när Trump och Zelenskyj talades vid i fredags, enligt uppgifter till Financial Times. Trump ska ha pressat Ukrainas president att resa till Moskva för samtal med Putin – samtidigt som USA fortfarande inte har godkänt de luftvärn som borde ha skickats för flera månader sedan.",
+          "link": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj/",
+          "date": "2026-12-12T18:21:00.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-34",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Trump skällde ut Zelenskyj – igen",
+          "summary": "Ett nytt samtal – en ny utskällning. Trump höjde rösten flera gånger under ett samtal med Zelenskyj på fredagen. – Du borde åka till Moskva och träffa Putin, sa Trump enligt Financial Times.",
+          "link": "https://www.expressen.se/nyheter/varlden/trump-skallde-ut-zelenskyj-igen/",
+          "date": "2026-12-12T20:47:38.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-53",
+      "sources": 2,
+      "latest": "2026-12-12T19:23:38.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/ca7bf1bb-e6af-3693-837d-27f9cfbfc054?format=auto&w=1000&s=1e4254e7435a4b32c30481d778b5526e95a00751",
+      "versions": [
+        {
+          "id": "aftonbladet-53",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Landsomfattande protester mot AFD i Tyskland",
+          "summary": "Tiotusentals runtom i Tyskland har samlats för att demonstrera mot högernationalistiska Alternativ…",
+          "link": "https://www.aftonbladet.se/nyheter/a/2vdRwG/landsomfattande-protester-mot-afd-i-tyskland?utm_medium=rss",
+          "date": "2026-12-12T19:23:37.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-52",
           "source": "SvD",
           "color": "#2b2b2b",
-          "title": "Bingolotto gav fel bild av bidrag till föreningar",
-          "summary": "Överskottet från Bingolotto ska gå till föreningslivet. Men under flera år har hundratals miljoner…",
-          "link": "https://www.svd.se/a/nLAq5Q/bingolotto-gav-fel-bild-av-bidrag-till-foreningar?utm_medium=rss",
-          "date": "2026-12-10T13:44:05.000Z",
+          "title": "Stora protester mot tyska AFD",
+          "summary": "Tiotusentals runtom i Tyskland har samlats för att demonstrera mot högernationalistiska Alternativ…",
+          "link": "https://www.svd.se/a/Brl54l/landsomfattande-protester-mot-afd-i-tyskland?utm_medium=rss",
+          "date": "2026-12-12T19:23:38.000Z",
           "paywall": true
         }
       ]
     },
     {
-      "id": "k-aftonbladet-109",
+      "id": "k-dn-80",
+      "sources": 2,
+      "latest": "2026-12-12T18:13:08.000Z",
+      "category": "Lokalt",
+      "image": "https://static.bonniernews.se/ba/11c2975e-3072-4166-b19e-14e47d2db65e.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-80",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Linn Svahn historisk – passerade Stina Nilsson",
+          "summary": "Linn Svahn har skrivit svensk skidhistoria. Sprintsegern i Davos var 27-åringens 24:e världscupseger individuellt och tog henne förbi Stina Nilsson – och närmare Gunde Svans rekord.",
+          "link": "https://www.dn.se/sport/linn-svahn-historisk-passerade-stina-nilsson/",
+          "date": "2026-12-12T17:38:40.000Z",
+          "paywall": true
+        },
+        {
+          "id": "nsk-73",
+          "source": "Norra Skåne",
+          "color": "#6a4c93",
+          "title": "Svahn jagar Svans rekord: ”Det är ju Gunde det”",
+          "summary": "Linn Svahn har skrivit svensk skidhistoria. Sprintsegern i Davos var 27-åringens 24:e världscupseger individuellt och tog henne förbi Stina Nilsson – och närmare Gunde Svans rekord. – Det är ju Gunde det. Jag tänker att jag tävlar och så ser vi hur det går, säger hon.",
+          "link": "https://www.nsk.se/sport/linn-svahn-historisk-passerade-stina-nilsson/",
+          "date": "2026-12-12T18:13:08.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "Kristianstadsbladet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-dn-ekonomi-134",
+      "sources": 2,
+      "latest": "2026-12-12T16:16:22.000Z",
+      "category": "Ekonomi",
+      "image": "https://static.bonniernews.se/ba/ad8eabe0-2fad-4896-a5bb-72ae38a24b8b.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-ekonomi-134",
+          "source": "DN Ekonomi",
+          "color": "#0f4c81",
+          "title": "Stigande momsintäkter mångfalt högre än elstödet",
+          "summary": "Staten ger elstöd med ena handen men tar mångfalt mer tillbaka i form av ökade momsintäkter när elpriset skenar. För en villaägare i Skåne kan vintern kosta 3 000 kronor mer i enbart högre moms på elen jämfört med förra vintern.",
+          "link": "https://www.dn.se/ekonomi/stigande-momsintakter-mangfalt-hogre-an-elstodet/",
+          "date": "2026-12-12T13:05:10.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-99",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Så mycket tjänar staten på höga elpriser – mer än elstödet",
+          "summary": "Staten ger elstöd med ena handen men tar mångfalt mer tillbaka i form av ökade momsintäkter när elpriset skenar. För en villaägare i Skåne kan vintern kosta 3 000 kronor mer i enbart högre moms på elen jämfört med förra vintern.",
+          "link": "https://www.expressen.se/ekonomi/sa-mycket-tjanar-staten-pa-hoga-elpriser-mer-an-elstodet/",
+          "date": "2026-12-12T16:16:22.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-109",
+      "sources": 2,
+      "latest": "2026-12-12T15:51:50.000Z",
+      "category": "Sport",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.68/0.59/9c886fc7ade2ae2a3688956c015dbfc07b55e7adbc384a80a5e42bfe4db29ef5",
+      "versions": [
+        {
+          "id": "svt-sport-125",
+          "source": "SVT Sport",
+          "color": "#1a1a1a",
+          "title": "Samuelsson på pallen i jaktstarten efter spurtrysare",
+          "summary": "Sebastian Samuelsson såg ut att bli snuvad på en pallplats i jaktstarten i Le Grand-Bornand. Efteråt ändrade juryn tävlingsresultatet och svensken tilldelades tredjeplatsen efter ett upploppsdrama mot Eric Perrot. – Det är klart att jag är glad, säger Samuelsson själv efter vändningen.",
+          "link": "https://www.svt.se/sport/skidskytte/svenskarna-missade-pallen-i-jaktstarten-efter-spurtrysare",
+          "date": "2026-12-12T14:18:14.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-109",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Vändningen: Samuelsson på pallen efter drama",
+          "summary": "Fransmannen Eric Perrot stängde in Sebastian Samuelsson på upploppet i herrarnas jaktstart. Enligt Radiosporten har juryn tagit beslutet att ge tredjeplatsen till Samuelsson.",
+          "link": "https://www.dn.se/sport/vandningen-samuelsson-pa-pallen-efter-drama/",
+          "date": "2026-12-12T15:51:50.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-258",
       "sources": 2,
       "latest": "2026-12-12T06:13:58.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/88f24e3b-aa93-30a5-bb60-d651d08f4857?format=auto&w=1000&s=e8e6c028b61174ce2e720eda924a212bea88895d",
       "versions": [
         {
-          "id": "aftonbladet-109",
+          "id": "aftonbladet-258",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Man hittad i brinnande carport – misstänkt mord",
@@ -699,7 +870,7 @@
           ]
         },
         {
-          "id": "expressen-22",
+          "id": "expressen-171",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Man hittad död i carport i Kungsängen – en gripen för mord",
@@ -711,75 +882,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-86",
-      "sources": 2,
-      "latest": "2026-12-12T01:13:07.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/eab5826f-5828-31ed-95ef-9d76ead42f97?format=auto&w=1000&s=921a0fc7a527729eaa01255c811caaa2a1ac738a",
-      "versions": [
-        {
-          "id": "svd-257",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Utsläppsstrid i Bryssel – ”in på morgonkvisten”",
-          "summary": "En tuff strid väntar när EU-länderna ska försöka enas om att modernisera utsläppshandeln.",
-          "link": "https://www.svd.se/a/vkAajX/utslappsstrid-i-bryssel-in-pa-morgonkvisten?utm_medium=rss",
-          "date": "2026-12-11T10:10:20.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-86",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Ingen uppgörelse i utsläppsstriden: ”Oacceptabelt”",
-          "summary": "Det blev ingen uppgörelse när EU-länderna möttes för att modernisera utsläppshandeln.",
-          "link": "https://www.aftonbladet.se/nyheter/a/R19Jqr/ingen-uppgorelse-i-utslappsstriden?utm_medium=rss",
-          "date": "2026-12-12T01:13:07.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "Expressen"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "k-dn-ekonomi-134",
-      "sources": 2,
-      "latest": "2026-12-11T18:51:37.000Z",
-      "category": "Ekonomi",
-      "image": "https://akamai.vgc.no/v2/images/45b5a040-4077-347f-8942-05704ba5e098?format=auto&w=1000&s=5bd38327c5149ec05a1fadd5fec76e3bc0adff40",
-      "versions": [
-        {
-          "id": "svd-554",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Ministern: Inga nya besked om sänkt elskatt",
-          "summary": "Regeringen ger inga nya besked om sänkt elskatt – trots höga elpriser i södra Sverige och en…",
-          "link": "https://www.svd.se/a/OyQVWq/ministern-inga-nya-besked-om-sankt-elskatt?utm_medium=rss",
-          "date": "2026-12-10T11:01:59.000Z",
-          "paywall": true
-        },
-        {
-          "id": "dn-ekonomi-134",
-          "source": "DN Ekonomi",
-          "color": "#0f4c81",
-          "title": "Skånepolitiker pressar regeringen om elpriser",
-          "summary": "Skånska politiker kräver akuta åtgärder mot de höga elpriserna – men regeringen vill inte ge besked om sänkt elskatt. – Jag känner att man inte får lov att snacka längre. Det måste bli verkstad, säger Anna Jähnke (M), regionråd i Region Skåne.",
-          "link": "https://www.dn.se/sverige/skanepolitiker-pressar-regeringen-om-elpriser/",
-          "date": "2026-12-11T18:51:37.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-156",
+      "id": "k-aftonbladet-305",
       "sources": 2,
       "latest": "2026-12-11T14:44:29.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/db1c3822-6d88-4319-81ac-97548e57cafc.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-158",
+          "id": "ekot-307",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Sture Bergwall är död",
@@ -794,7 +904,7 @@
           ]
         },
         {
-          "id": "aftonbladet-156",
+          "id": "aftonbladet-305",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Sture Bergwall är död – tidigare Thomas Quick",
@@ -806,14 +916,14 @@
       ]
     },
     {
-      "id": "k-dn-159",
+      "id": "k-dn-308",
       "sources": 2,
       "latest": "2026-12-11T14:41:10.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.55/0.31/e6bdf1f979142d531de5f565d0e92e321f39020e55824c7fce0fd67c6dd8898e",
       "versions": [
         {
-          "id": "svt-sport-167",
+          "id": "svt-sport-316",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Sebastian Samuelsson vinner sprinten i Le Grand-Bornand",
@@ -823,7 +933,7 @@
           "paywall": false
         },
         {
-          "id": "dn-159",
+          "id": "dn-308",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Samuelssons succé – dubbelt svenskt på pallen",
@@ -835,14 +945,14 @@
       ]
     },
     {
-      "id": "k-dn-182",
+      "id": "k-dn-331",
       "sources": 2,
       "latest": "2026-12-11T14:12:38.000Z",
       "category": "Världen",
       "image": "https://static.bonniernews.se/cfcdn-screen9/img/F/B/FB006H8B7pcIjr1BTJGMJg_image/image.jpg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-182",
+          "id": "dn-331",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Ukrainsk general dödad av bilbomb i centrala Kiev",
@@ -852,7 +962,7 @@
           "paywall": true
         },
         {
-          "id": "svt-utrikes-166",
+          "id": "svt-utrikes-315",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Ukrainsk general dödad i bilbomb i Kyjiv",
@@ -864,14 +974,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-171",
+      "id": "k-aftonbladet-320",
       "sources": 2,
       "latest": "2026-12-11T14:02:50.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-184",
+          "id": "expressen-333",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Misstänkt terrorattack i Kiev",
@@ -881,7 +991,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-171",
+          "id": "aftonbladet-320",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Militärer dödade i misstänkt terrorattack i Kiev",
@@ -893,14 +1003,14 @@
       ]
     },
     {
-      "id": "k-ekot-259",
+      "id": "k-ekot-408",
       "sources": 2,
       "latest": "2026-12-11T13:29:19.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/256f33d4-e8fd-402d-abb9-cf0bb2e00916.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-259",
+          "id": "ekot-408",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Stor passläcka – kronprinsessan Victoria drabbad",
@@ -910,7 +1020,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-188",
+          "id": "expressen-337",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Stor passläcka – kronprinsessan uppges drabbad",
@@ -928,43 +1038,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-548",
-      "sources": 2,
-      "latest": "2026-12-11T13:16:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/c9e3e1e5-da6a-3591-9179-ebd9c46f9c48?format=auto&w=1000&s=13ee79d840f176bab14778d2b1963a63658ac061",
-      "versions": [
-        {
-          "id": "aftonbladet-548",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Pekades ut som Saddam Husseins vapensmugglare – fick svenskt medborgarskap",
-          "summary": "Rapporterar P1 Kaliber ✓ ”Problematiskt”",
-          "link": "https://www.aftonbladet.se/nyheter/a/g3WM3J/pekades-ut-som-saddam-husseins-vapensmugglare-fick-svenskt-medborgarskap?utm_medium=rss",
-          "date": "2026-12-10T11:16:37.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-192",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Migrationsministern: ”Hade inte kunnat tro att det var så här illa”",
-          "summary": "Det kommer politiska reaktioner på Kalibers avslöjande om att en affärsman som tillhört toppskiktet under Bashar al-Assads diktatur fått svenskt medborgarskap. Affärsmannen har bland annat pekats ut av CIA för att ha haft en ledande roll i vapensmuggling till Saddam Husseins Irak.",
-          "link": "https://www.sverigesradio.se/artikel/9360760",
-          "date": "2026-12-11T13:16:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-237",
+      "id": "k-aftonbladet-386",
       "sources": 2,
       "latest": "2026-12-11T11:14:47.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b0946e66-89c8-3900-be14-dbbe5ce7e35a?format=auto&w=1000&s=244ee3ce13e79a1363900d650876f8a152bf5039",
       "versions": [
         {
-          "id": "aftonbladet-237",
+          "id": "aftonbladet-386",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Minimiskatt på vitt snus – men ilskan växer i EU",
@@ -974,7 +1055,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-235",
+          "id": "expressen-384",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Minimiskatt på vitt snus i EU",
@@ -989,14 +1070,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-244",
+      "id": "k-aftonbladet-393",
       "sources": 2,
       "latest": "2026-12-11T10:57:21.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/42862b00-6990-38dd-9b88-f409eb24c670?format=auto&w=1000&s=c8d817eef4a489b70537e9fd54bab45987999ec3",
       "versions": [
         {
-          "id": "aftonbladet-244",
+          "id": "aftonbladet-393",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "14-åring dog av överdos – drogförsäljare döms",
@@ -1006,7 +1087,7 @@
           "paywall": false
         },
         {
-          "id": "svd-243",
+          "id": "svd-392",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Flicka dog av tramadol – drogförsäljare döms",
@@ -1018,14 +1099,14 @@
       ]
     },
     {
-      "id": "k-dn-ekonomi-273",
+      "id": "k-dn-ekonomi-422",
       "sources": 2,
       "latest": "2026-12-11T09:30:15.000Z",
       "category": "Ekonomi",
       "image": "https://akamai.vgc.no/v2/images/70d3e88a-451f-3b13-bced-752b42ee7bf9?format=auto&w=1000&s=8bb498f8f78a2d7cd0250c7c2cd28eb62d18f3ac",
       "versions": [
         {
-          "id": "svd-315",
+          "id": "svd-464",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Kritiken mot Huang: ”Borde inte vara vd”",
@@ -1035,7 +1116,7 @@
           "paywall": true
         },
         {
-          "id": "dn-ekonomi-273",
+          "id": "dn-ekonomi-422",
           "source": "DN Ekonomi",
           "color": "#0f4c81",
           "title": "Jensen Huang kritiseras efter tredje utfrågningen: ”Han borde inte vara vd”",
@@ -1047,14 +1128,14 @@
       ]
     },
     {
-      "id": "k-kristianstadsbladet-288",
+      "id": "k-kristianstadsbladet-437",
       "sources": 2,
       "latest": "2026-12-11T07:36:54.000Z",
       "category": "Lokalt",
       "image": "https://www.kristianstadsbladet.se/assets/static/kb/og-image-logo.png",
       "versions": [
         {
-          "id": "kristianstadsbladet-288",
+          "id": "kristianstadsbladet-437",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "Här är företagen som startades i ditt område",
@@ -1064,7 +1145,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-287",
+          "id": "nsk-436",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Här är veckans konkurser",
@@ -1076,14 +1157,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-369",
+      "id": "k-aftonbladet-518",
       "sources": 2,
       "latest": "2026-12-10T20:21:38.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/12798542-487e-3b23-8cd9-e94c055730ea?format=auto&w=1000&s=5e927fac8e72b332299fe2eee9d370e070004e6b",
       "versions": [
         {
-          "id": "aftonbladet-369",
+          "id": "aftonbladet-518",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Netanyahu förlorar makten",
@@ -1093,7 +1174,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-362",
+          "id": "expressen-511",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Klart: Netanyahu förlorar makten",
@@ -1105,14 +1186,14 @@
       ]
     },
     {
-      "id": "k-ekot-373",
+      "id": "k-ekot-522",
       "sources": 2,
       "latest": "2026-12-10T20:08:26.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/32c5d98d-101b-40a7-b3d5-7201518fd929.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-373",
+          "id": "ekot-522",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Journalisten Bengt Therner är död",
@@ -1125,7 +1206,7 @@
           ]
         },
         {
-          "id": "expressen-371",
+          "id": "expressen-520",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Bengt Therner död",
@@ -1137,14 +1218,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-393",
+      "id": "k-aftonbladet-542",
       "sources": 2,
       "latest": "2026-12-10T19:38:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/4b48fa2e-afb0-3058-a9d8-1d4c3e034769?format=auto&w=1000&s=266e0c5b3bf46c0fc41ef058a7e035953a662dbc",
       "versions": [
         {
-          "id": "aftonbladet-393",
+          "id": "aftonbladet-542",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kanada skapar ny utrikes spionorganisation",
@@ -1154,7 +1235,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-374",
+          "id": "ekot-523",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Kanada skapar ny utrikes underrättelseorganisation",
@@ -1166,46 +1247,14 @@
       ]
     },
     {
-      "id": "k-nsk-453",
-      "sources": 2,
-      "latest": "2026-12-10T18:01:00.000Z",
-      "category": "Lokalt",
-      "image": "https://static.bonniernews.se/ba/3693aa55-83f8-4291-8e2a-246eb158fc7c.jpeg?width=600",
-      "versions": [
-        {
-          "id": "nsk-453",
-          "source": "Norra Skåne",
-          "color": "#6a4c93",
-          "title": "Bröder åtalas för mord – 20-åring höggs ihjäl",
-          "summary": "I maj knivhöggs en 20-årig man till döds i centrala Kristianstad. Nu åtalas tre bröder – 28, 27 och 25 år gamla, för inblandning i mordet. En släkting till bröderna åtalas för grovt skyddande av brottsling. Bakgrunden till mordet uppges vara en lång, djupgående konflikt mellan brödernas och offrets familjer.",
-          "link": "https://www.nsk.se/kristianstad/broder-atalas-for-mord-20-aring-hoggs-ihjal/",
-          "date": "2026-12-10T15:50:24.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "p4-kristianstad-403",
-          "source": "P4 Kristianstad",
-          "color": "#e85d04",
-          "title": "Blodig upplösning på långdragen familjefejd – 20-åring mördad",
-          "summary": "Tre bröder åtalas för mord respektive medhjälp till mord efter att en 20-årig man knivdödats i Kristianstad i maj. Deras farbror åtalas för grovt skyddande av brottsling. Enligt åklagaren ligger en 15 år lång familjekonflikt bakom mordet.",
-          "link": "https://www.sverigesradio.se/artikel/9360356",
-          "date": "2026-12-10T18:01:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-427",
+      "id": "k-aftonbladet-576",
       "sources": 2,
       "latest": "2026-12-10T17:57:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/c6b1ce13-0fad-3a04-9791-d89ccabc073a?format=auto&w=1000&s=5f3635ebd6760bdee6b9aeed0f4dd8b8547606ea",
       "versions": [
         {
-          "id": "aftonbladet-427",
+          "id": "aftonbladet-576",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Högerpartiet AFD vill avveckla public service-bolag",
@@ -1215,7 +1264,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-407",
+          "id": "ekot-556",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "AFD börjar avveckla public service",
@@ -1227,59 +1276,30 @@
       ]
     },
     {
-      "id": "k-aftonbladet-447",
+      "id": "k-ekot-571",
       "sources": 2,
-      "latest": "2026-12-10T15:55:44.000Z",
-      "category": "Världen",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.27/ba637a60e43833190de99bbab842ac49cee69a11d2ed3d548d713e53c216ea19",
+      "latest": "2026-12-10T16:45:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/3fbf291c-00c2-3605-ac10-f445822fec03?format=auto&w=1000&s=515249d5fc753884f012595b43366a5f9eafb08a",
       "versions": [
         {
-          "id": "svt-utrikes-451",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Mangione kan dömas två gånger för uppmärksammade mordet",
-          "summary": "Luigi Mangione har erkänt att han sköt ihjäl United Healthcares vd Brian Thompson i New York 2024. Nu meddelar domare att han kan ställas inför rätta i delstatsdomstol. Därmed kan Mangione dömas två gånger – både på delstatsnivå och federalt.",
-          "link": "https://www.svt.se/nyheter/utrikes/domare-mangione-kan-stallas-infor-ratta-for-mord",
-          "date": "2026-12-10T15:52:47.000Z",
-          "paywall": false
+          "id": "svd-589",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Fredspristagare i attack mot USA: ”Skamligt”",
+          "summary": "Samtidigt som fredspristagaren, sydafrikanska juristen Navi Pillay, tog emot sitt pris i Oslo…",
+          "link": "https://www.svd.se/a/JnJaVj/fredspristagare-i-attack-mot-usa-skamligt?utm_medium=rss",
+          "date": "2026-12-10T16:06:57.000Z",
+          "paywall": true
         },
         {
-          "id": "aftonbladet-447",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Mördaren Mangione kan dömas två gånger",
-          "summary": "Luigi Mangione, som sköt United Healthcares vd Brian Thompson till döds i New York, kan ställas till…",
-          "link": "https://www.aftonbladet.se/nyheter/a/oMA08R/mordaren-mangione-kan-domas-tva-ganger?utm_medium=rss",
-          "date": "2026-12-10T15:55:44.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-598",
-      "sources": 2,
-      "latest": "2026-12-10T08:50:41.000Z",
-      "category": "Lokalt",
-      "image": "https://akamai.vgc.no/v2/images/bda010de-73b2-36ae-871e-502e8855010b?format=auto&w=1000&s=314fde577f6de9a412fe1a3afb12195072e74e75",
-      "versions": [
-        {
-          "id": "aftonbladet-598",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Fyra åtalas för inblandning i mord i Kristianstad",
-          "summary": "Två män i 25- till 30-årsåldern åtalas för mord på en man i 20-årsåldern i Kristianstad i…",
-          "link": "https://www.aftonbladet.se/nyheter/a/ARlKwj/fyra-atalas-for-inblandning-i-mord-i-kristianstad?utm_medium=rss",
-          "date": "2026-12-10T08:37:41.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-skane-593",
-          "source": "SVT Skåne",
-          "color": "#2a9d8f",
-          "title": "Fyra män åtalas för inblandning i mord i Kristianstad",
-          "summary": "Två män åtalas för att ha mördat en man i 20-årsåldern i Kristianstad i maj. Ytterligare två män åtalas för att på olika sätt ha hjälpt till.",
-          "link": "https://www.svt.se/nyheter/lokalt/skane/flera-man-atalas-for-inblandning-i-mord-i-kristianstad",
-          "date": "2026-12-10T08:50:41.000Z",
+          "id": "ekot-571",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Fredspristagaren kritiserar USA:s sanktioner mot ICC",
+          "summary": "I Oslo rådhus delades idag Nobels fredspris ut till den sydafrikanska juristen Navi Pillay. Den 85-årige pristagaren har ett minst sagt omfattande CV. Navi Pillay har varit domare vid Sydafrikas högsta domstol, domare vid FN:s internationella brottmålstribunal för Rwanda och domare vid Internationella …",
+          "link": "https://www.sverigesradio.se/artikel/9360414",
+          "date": "2026-12-10T16:45:00.000Z",
           "paywall": false
         }
       ]
