@@ -1,133 +1,25 @@
 {
-  "updated": "2026-12-18T21:57:56.817Z",
+  "updated": "2026-12-19T01:16:57.340Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-201",
+      "id": "k-aftonbladet-24",
       "sources": 5,
-      "latest": "2026-12-18T11:30:00.000Z",
-      "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2cd42cf48184c80c54fdc8d77ea52821d481a0342398b4ef0cde2e089cca8b64",
-      "versions": [
-        {
-          "id": "svt-inrikes-249",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Smittspridningen av influensa och covid-19 ökar kraftigt",
-          "summary": "Antalet fall av säsongsinfluensa och covid-19 fortsätter att öka, enligt Folkhälsomyndigheten. Toppen ser inte ut att nås förrän framåt årsskiftet. Samtidigt har säsongen för vinterkräksjuka precis dragit i gång.",
-          "link": "https://www.svt.se/nyheter/inrikes/smittpridningen-av-covid-19-och-influensa-okar",
-          "date": "2026-12-18T08:58:41.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-244",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "FHM: Covid-19 och influensa fortsätter öka",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81295&utm_medium=rss",
-          "date": "2026-12-18T09:02:54.000Z",
-          "paywall": true
-        },
-        {
-          "id": "dn-237",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Antalet fall av influensa och covid-19 fortsätter öka",
-          "summary": "Antalet fall av influensa och covid-19 fortsätter att öka inför julhelgerna. Det märks på landets intensivvårdsavdelningar, enligt Folkhälsomyndigheten.",
-          "link": "https://www.dn.se/sverige/antalet-fall-av-influensa-och-covid-19-fortsatter-oka/",
-          "date": "2026-12-18T09:35:37.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-201",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Stabsläge på Kiruna sjukhus: ”Mycket ansträngt”",
-          "summary": "Ansträngt vårdläge",
-          "link": "https://www.aftonbladet.se/nyheter/a/EbwvQ5/kiruna-i-stabslage?utm_medium=rss",
-          "date": "2026-12-18T10:58:41.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-189",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "FHM om smittspridningen: ”Kommer öka under kommande tid”",
-          "summary": "Antalet fall av influensa, covid-19 och vinterkräksjuka fortsätter att öka i Sverige, enligt Folkhälsomyndigheten. Kiruna sjukhus är i stabsläge och Skåne sjukhus har en så kallad eskaleringsplan för att hantera trycket.",
-          "link": "https://www.sverigesradio.se/artikel/9367896",
-          "date": "2026-12-18T11:30:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-570",
-      "sources": 5,
-      "latest": "2026-12-17T16:14:00.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/c693e355-c2a2-4d6e-9f1a-b009191b2338.jpeg?io=1&width=1000",
-      "versions": [
-        {
-          "id": "dn-570",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Vilma Andersson ska genomgå ännu en psykutredning",
-          "summary": "I februari genomgick Vilma Andersson en rättspsykiatrisk undersökning som visade att han är frisk nog att dömas till fängelse. Nu står det klart att han ska undersökas igen. Därmed fortsätter rättegången mot den misstänkta styckmördaren i januari nästa år.",
-          "link": "https://www.dn.se/sverige/vilma-andersson-nekar-till-att-ha-spelat-dum-i-tester/",
-          "date": "2026-12-17T10:42:11.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svt-inrikes-492",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Vilma Andersson ska genomgå ny rättspsykiatrisk utredning",
-          "summary": "Vilma Andersson, åtalad för styckmordet i Rönninge, ska genomgå en ny rättspsykiatrisk undersökning. – Det kommer att göras en ny undersökning, säger domaren Dan Sjåstad på torsdagen.",
-          "link": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning",
-          "date": "2026-12-17T13:55:13.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-479",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Ny psykutredning för Andersson: ”Ovanligt”",
-          "summary": "Vilma Andersson ska genomgå en andra rättspsykiatrisk utredning, uppger domare Dan Sjåstad för SvD.",
-          "link": "https://www.svd.se/a/6PkBdO/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning?utm_medium=rss",
-          "date": "2026-12-17T14:24:08.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-478",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Ny psykutredning",
-          "summary": "Nya beskedet om Vilma Andersson",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=253be03e-aa83-4ac9-b9fe-591a91f118b6",
-          "date": "2026-12-17T14:28:03.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-442",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Tingsrätten: Bevisningen mot Vilma Andersson är övertygande",
-          "summary": "Rättens ordförande i det uppmärksammade mordet i Rönninge söder om Stockholm under julhelgen förra året säger nu att åklagarens bevisning mot Vilma Andersson är övertygande. Samtidigt ska den rättspsykiatriska utredningen göras om. Tingsrättsförhandlingarna avslutades på torsdagen.",
-          "link": "https://www.sverigesradio.se/artikel/9367399",
-          "date": "2026-12-17T16:14:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-5",
-      "sources": 4,
       "latest": "2026-12-18T21:29:50.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/7d31a6cd-acb5-34f8-a3a0-fa794288c2e9?format=auto&w=1000&s=8bd3ac8cbebb4cd0d319a75e28f2cf75e8e7f398",
+      "image": "https://akamai.vgc.no/v2/images/771f63c9-4a53-3fbd-aac5-7d0ab2099fa6?format=auto&w=1000&s=8fda6699d1c3e7d8a00a2dc046d33c5e0fe7fa21",
       "versions": [
         {
-          "id": "aftonbladet-5",
+          "id": "svd-121",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Mangione döms inte till livstid – får omkring 35 år",
+          "summary": "Luigi Mangione dömdes inte till livstids fängelse efter det uppmärksammade mordet på United…",
+          "link": "https://www.svd.se/a/M519LJ/mangione-kan-domas-till-livstids-fangelse?utm_medium=rss",
+          "date": "2026-12-18T15:39:15.000Z",
+          "paywall": true
+        },
+        {
+          "id": "aftonbladet-24",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Luigi Mangione döms till 35 års fängelse",
@@ -140,7 +32,7 @@
           ]
         },
         {
-          "id": "ekot-4",
+          "id": "ekot-23",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Luigi Mangione döms till drygt 35 års fängelse",
@@ -150,7 +42,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-3",
+          "id": "svt-utrikes-22",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Luigi Mangione döms för mord på vd i New York",
@@ -160,7 +52,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-2",
+          "id": "expressen-21",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Mangione får 35 års fängelse – offrets änka bröt ihop",
@@ -172,14 +64,132 @@
       ]
     },
     {
-      "id": "k-dn-ekonomi-137",
+      "id": "k-aftonbladet-220",
+      "sources": 5,
+      "latest": "2026-12-18T11:30:00.000Z",
+      "category": "Sverige",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2cd42cf48184c80c54fdc8d77ea52821d481a0342398b4ef0cde2e089cca8b64",
+      "versions": [
+        {
+          "id": "svt-inrikes-268",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Smittspridningen av influensa och covid-19 ökar kraftigt",
+          "summary": "Antalet fall av säsongsinfluensa och covid-19 fortsätter att öka, enligt Folkhälsomyndigheten. Toppen ser inte ut att nås förrän framåt årsskiftet. Samtidigt har säsongen för vinterkräksjuka precis dragit i gång.",
+          "link": "https://www.svt.se/nyheter/inrikes/smittpridningen-av-covid-19-och-influensa-okar",
+          "date": "2026-12-18T08:58:41.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-263",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "FHM: Covid-19 och influensa fortsätter öka",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81295&utm_medium=rss",
+          "date": "2026-12-18T09:02:54.000Z",
+          "paywall": true
+        },
+        {
+          "id": "dn-256",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Antalet fall av influensa och covid-19 fortsätter öka",
+          "summary": "Antalet fall av influensa och covid-19 fortsätter att öka inför julhelgerna. Det märks på landets intensivvårdsavdelningar, enligt Folkhälsomyndigheten.",
+          "link": "https://www.dn.se/sverige/antalet-fall-av-influensa-och-covid-19-fortsatter-oka/",
+          "date": "2026-12-18T09:35:37.000Z",
+          "paywall": true
+        },
+        {
+          "id": "aftonbladet-220",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Stabsläge på Kiruna sjukhus: ”Mycket ansträngt”",
+          "summary": "Ansträngt vårdläge",
+          "link": "https://www.aftonbladet.se/nyheter/a/EbwvQ5/kiruna-i-stabslage?utm_medium=rss",
+          "date": "2026-12-18T10:58:41.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-208",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "FHM om smittspridningen: ”Kommer öka under kommande tid”",
+          "summary": "Antalet fall av influensa, covid-19 och vinterkräksjuka fortsätter att öka i Sverige, enligt Folkhälsomyndigheten. Kiruna sjukhus är i stabsläge och Skåne sjukhus har en så kallad eskaleringsplan för att hantera trycket.",
+          "link": "https://www.sverigesradio.se/artikel/9367896",
+          "date": "2026-12-18T11:30:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-589",
+      "sources": 5,
+      "latest": "2026-12-17T16:14:00.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/c693e355-c2a2-4d6e-9f1a-b009191b2338.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-589",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Vilma Andersson ska genomgå ännu en psykutredning",
+          "summary": "I februari genomgick Vilma Andersson en rättspsykiatrisk undersökning som visade att han är frisk nog att dömas till fängelse. Nu står det klart att han ska undersökas igen. Därmed fortsätter rättegången mot den misstänkta styckmördaren i januari nästa år.",
+          "link": "https://www.dn.se/sverige/vilma-andersson-nekar-till-att-ha-spelat-dum-i-tester/",
+          "date": "2026-12-17T10:42:11.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svt-inrikes-511",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Vilma Andersson ska genomgå ny rättspsykiatrisk utredning",
+          "summary": "Vilma Andersson, åtalad för styckmordet i Rönninge, ska genomgå en ny rättspsykiatrisk undersökning. – Det kommer att göras en ny undersökning, säger domaren Dan Sjåstad på torsdagen.",
+          "link": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning",
+          "date": "2026-12-17T13:55:13.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-498",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Ny psykutredning för Andersson: ”Ovanligt”",
+          "summary": "Vilma Andersson ska genomgå en andra rättspsykiatrisk utredning, uppger domare Dan Sjåstad för SvD.",
+          "link": "https://www.svd.se/a/6PkBdO/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning?utm_medium=rss",
+          "date": "2026-12-17T14:24:08.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-497",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Ny psykutredning",
+          "summary": "Nya beskedet om Vilma Andersson",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=253be03e-aa83-4ac9-b9fe-591a91f118b6",
+          "date": "2026-12-17T14:28:03.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-461",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Tingsrätten: Bevisningen mot Vilma Andersson är övertygande",
+          "summary": "Rättens ordförande i det uppmärksammade mordet i Rönninge söder om Stockholm under julhelgen förra året säger nu att åklagarens bevisning mot Vilma Andersson är övertygande. Samtidigt ska den rättspsykiatriska utredningen göras om. Tingsrättsförhandlingarna avslutades på torsdagen.",
+          "link": "https://www.sverigesradio.se/artikel/9367399",
+          "date": "2026-12-17T16:14:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-ekonomi-156",
       "sources": 4,
       "latest": "2026-12-18T13:53:28.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81303",
       "versions": [
         {
-          "id": "svd-193",
+          "id": "svd-212",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Volvo Cars säljer fabrik i Kina",
@@ -189,7 +199,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-191",
+          "id": "expressen-210",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Säljer fabriken i Kina",
@@ -199,7 +209,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-182",
+          "id": "ekot-201",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Volvo Cars säljer fabriker",
@@ -209,7 +219,7 @@
           "paywall": false
         },
         {
-          "id": "dn-ekonomi-137",
+          "id": "dn-ekonomi-156",
           "source": "DN Ekonomi",
           "color": "#0f4c81",
           "title": "Jonas Fröberg: Volvo köper tid – Kina flyttar fram positionerna",
@@ -221,14 +231,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-218",
+      "id": "k-aftonbladet-237",
       "sources": 4,
       "latest": "2026-12-18T10:45:27.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/e3b28a0b-8d9c-4fe3-b5e6-d864fc3f5ae8.jpeg?crop=555%2C311%2Cx1%2Cy31",
       "versions": [
         {
-          "id": "expressen-225",
+          "id": "expressen-244",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Barnmorskan Agneta Bergenheim döms",
@@ -238,7 +248,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-218",
+          "id": "aftonbladet-237",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Förlöste trots förbud – polariserad debatt",
@@ -251,7 +261,7 @@
           ]
         },
         {
-          "id": "dn-213",
+          "id": "dn-232",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Tidigare hembarnmorska döms – ”Kommer fortsätta med hemförlossningar”",
@@ -261,7 +271,7 @@
           "paywall": true
         },
         {
-          "id": "svd-205",
+          "id": "svd-224",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Trots förbudet – bistod vid hemförlossningar",
@@ -273,14 +283,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-512",
+      "id": "k-aftonbladet-531",
       "sources": 4,
       "latest": "2026-12-17T16:56:00.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/9052fa4437d3f593bcc14f742f1a86434af4ce9f7cc37391053b9eb7b2629982",
       "versions": [
         {
-          "id": "svt-utrikes-529",
+          "id": "svt-utrikes-548",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Burnham vill ersätta ”House of Lords” med folkvald senat",
@@ -290,7 +300,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-523",
+          "id": "expressen-542",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Vill avskaffa House of Lords",
@@ -300,7 +310,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-512",
+          "id": "aftonbladet-531",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Burnham vill avskaffa House of Lords",
@@ -310,7 +320,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-431",
+          "id": "ekot-450",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Burnham vill avskaffa en av världens äldsta politiska församlingar",
@@ -322,14 +332,14 @@
       ]
     },
     {
-      "id": "k-dn-497",
+      "id": "k-dn-516",
       "sources": 4,
       "latest": "2026-12-17T16:36:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/47b11bed-084a-325b-ae94-5e4fc6d53022?format=auto&w=1000&s=04a32e0760a0b8775ced7d570becae50b7285a16",
       "versions": [
         {
-          "id": "svd-509",
+          "id": "svd-528",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Polisen varnar för kryptorån",
@@ -339,7 +349,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-508",
+          "id": "svt-inrikes-527",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Polisen varnar för kryptorån – 60-tal gripna",
@@ -352,7 +362,7 @@
           ]
         },
         {
-          "id": "dn-497",
+          "id": "dn-516",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Polisen: Foxtrot kopplas till kryptorån",
@@ -362,7 +372,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-437",
+          "id": "ekot-456",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Polisen slår till mot kryptorånare: 60-tal gripna",
@@ -374,14 +384,14 @@
       ]
     },
     {
-      "id": "k-dn-ekonomi-558",
+      "id": "k-dn-ekonomi-577",
       "sources": 4,
       "latest": "2026-12-17T13:01:40.000Z",
       "category": "Ekonomi",
       "image": "https://static.bonniernews.se/ba/80f93934-fe50-4ada-828e-b1955fb1b348.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-ekonomi-558",
+          "id": "dn-ekonomi-577",
           "source": "DN Ekonomi",
           "color": "#0f4c81",
           "title": "Miljardböter för Tiktok för beroendeframkallande design",
@@ -391,7 +401,7 @@
           "paywall": true
         },
         {
-          "id": "svt-utrikes-557",
+          "id": "svt-utrikes-576",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "EU bötfäller TikTok med 21,5 miljarder kronor: ”Enarmad bandit”",
@@ -401,7 +411,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-556",
+          "id": "expressen-575",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "EU ger miljardböter för Tiktok: ”En enarmad bandit”",
@@ -411,7 +421,7 @@
           "paywall": false
         },
         {
-          "id": "svd-514",
+          "id": "svd-533",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Rekordböter till Tiktok: ”Enarmad bandit”",
@@ -423,14 +433,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-97",
+      "id": "k-aftonbladet-115",
       "sources": 3,
       "latest": "2026-12-18T15:46:16.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/382e36ed-ad5f-4a57-8226-4ea40a438eb5.jpeg?crop=2174%2C1223%2Cx386%2Cy28",
       "versions": [
         {
-          "id": "expressen-101",
+          "id": "expressen-119",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Annie Lööf opererad för bröstcancer",
@@ -440,7 +450,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-100",
+          "id": "svt-inrikes-118",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Tidigare C-ledaren Annie Lööf opererad för bröstcancer",
@@ -450,7 +460,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-97",
+          "id": "aftonbladet-115",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Annie Lööf har opererats för bröstcancer",
@@ -466,14 +476,14 @@
       ]
     },
     {
-      "id": "k-ekot-162",
+      "id": "k-ekot-181",
       "sources": 3,
       "latest": "2026-12-18T13:40:05.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/1a1f12eb-76b6-4efb-9b5d-0527b68a98ca.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-162",
+          "id": "ekot-181",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nebel häktas misstänkt för terroristbrott",
@@ -483,7 +493,7 @@
           "paywall": false
         },
         {
-          "id": "svd-153",
+          "id": "svd-172",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Liam Nebel häktas misstänkt för terrorbrott",
@@ -493,7 +503,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-143",
+          "id": "expressen-162",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Liam Nebel häktas för terroristbrott",
@@ -505,14 +515,14 @@
       ]
     },
     {
-      "id": "k-ekot-164",
+      "id": "k-ekot-183",
       "sources": 3,
       "latest": "2026-12-18T12:37:00.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81306",
       "versions": [
         {
-          "id": "svd-165",
+          "id": "svd-184",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Brasilien beställer 16 Gripen-plan",
@@ -522,7 +532,7 @@
           "paywall": true
         },
         {
-          "id": "svt-utrikes-166",
+          "id": "svt-utrikes-185",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Brasilien beställer ytterligare 16 Gripen-plan",
@@ -532,7 +542,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-164",
+          "id": "ekot-183",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Saab: Brasilien beställer 16 gripenplan",
@@ -544,14 +554,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-181",
+      "id": "k-aftonbladet-200",
       "sources": 3,
       "latest": "2026-12-18T12:09:00.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81305",
       "versions": [
         {
-          "id": "svd-183",
+          "id": "svd-202",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Polisen utsatt för cyberattack",
@@ -561,7 +571,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-181",
+          "id": "aftonbladet-200",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Polisens jägaruppgifter kan ha läckt i cyberattack",
@@ -571,7 +581,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-176",
+          "id": "ekot-195",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Polisen uppger att de utsatts för cyberattack",
@@ -583,14 +593,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-487",
+      "id": "k-aftonbladet-506",
       "sources": 3,
       "latest": "2026-12-17T17:18:40.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/345506f1-d7da-3605-85f2-82dff3615058?format=auto&w=1000&s=a2d64d557d987dec063c5b6cad1b14f8f9e72432",
       "versions": [
         {
-          "id": "aftonbladet-487",
+          "id": "aftonbladet-506",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Influensavirus ökar visar nya mätningar",
@@ -600,7 +610,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-459",
+          "id": "ekot-478",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Influensavirus och covid ökar – ännu inte nått toppen",
@@ -610,7 +620,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-421",
+          "id": "expressen-440",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Influensavirus ökar i avloppsvatten",
@@ -622,14 +632,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-553",
+      "id": "k-aftonbladet-572",
       "sources": 3,
       "latest": "2026-12-17T12:09:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/f6f86bf8-1ba3-3e7a-aa0c-066058f98428?format=auto&w=1000&s=371addf87b8a47ac06829a4cd002040c94dc9e1a",
       "versions": [
         {
-          "id": "aftonbladet-553",
+          "id": "aftonbladet-572",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Yrkar på fängelse för Sigtuna-elever",
@@ -644,7 +654,7 @@
           ]
         },
         {
-          "id": "expressen-542",
+          "id": "expressen-561",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Misstänkta i Sigtunafallet släpps",
@@ -654,7 +664,7 @@
           "paywall": false
         },
         {
-          "id": "dn-532",
+          "id": "dn-551",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Åtalade i Sigtunafallet släpps från häktet",
@@ -666,14 +676,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-109",
+      "id": "k-aftonbladet-18",
+      "sources": 2,
+      "latest": "2026-12-18T23:23:26.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/1f45cc64-5310-34ce-b8d3-80d69bd96e69?format=auto&w=1000&s=7a8a201768c3b20833cc9ff2758ba169280f9dee",
+      "versions": [
+        {
+          "id": "aftonbladet-18",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Trump planerar möte med Nordkoreas Kim Jong-Un",
+          "summary": "USA:s president Donald Trump säger att ett möte med Nordkoreas ledare Kim Jong-Un är planerat till…",
+          "link": "https://www.aftonbladet.se/nyheter/a/Qrx81P/trump-planerar-mote-med-nordkoreas-kim-jong-un?utm_medium=rss",
+          "date": "2026-12-18T22:08:22.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-3",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Trump planerar möte med Kim Jong-Un",
+          "summary": "”Bra relation”",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=71f5e857-8d65-499e-900a-0b55054c9b67",
+          "date": "2026-12-18T23:23:26.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-128",
       "sources": 2,
       "latest": "2026-12-18T18:55:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a70dabb2-cb43-308c-bf03-317640b1ea63?format=auto&w=1000&s=1df493df087300fa0ffddb8b4cfde86e44796e4e",
       "versions": [
         {
-          "id": "aftonbladet-109",
+          "id": "aftonbladet-128",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nu öppnar nya bussterminalen i Slussen",
@@ -683,7 +722,7 @@
           "paywall": false
         },
         {
-          "id": "svd-42",
+          "id": "svd-60",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "En katedral i berget – nu öppnar bussterminalen",
@@ -695,14 +734,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-95",
+      "id": "k-aftonbladet-113",
       "sources": 2,
       "latest": "2026-12-18T18:14:04.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/bkz4gl.png",
       "versions": [
         {
-          "id": "aftonbladet-95",
+          "id": "aftonbladet-113",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tåg kört på träd – passagerare fast i timmar",
@@ -712,11 +751,11 @@
           "paywall": false
         },
         {
-          "id": "expressen-50",
+          "id": "expressen-68",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Tåg krockat med träd – fast i flera timmar",
-          "summary": "En olycka har inträffat mellan Hälleforsnäs och Eskilstuna och Trafikverket har stoppat trafiken på sträckan. Tåget ska ha krockat med ett träd och passagerarna evakueras nu.",
+          "summary": "En olycka har inträffat mellan Hälleforsnäs och Eskilstuna och Trafikverket har stoppat trafiken på sträckan. Tåget ska ha krockat med ett träd och passagerarna evakuerades under fredagskvällen.",
           "link": "https://www.expressen.se/nyheter/sverige/tag-krockat-med-trad-fast-i-flera-timmar/",
           "date": "2026-12-18T18:14:04.000Z",
           "paywall": false
@@ -724,14 +763,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-58",
+      "id": "k-aftonbladet-76",
       "sources": 2,
       "latest": "2026-12-18T17:57:35.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/77ddbff4-540c-348b-bce4-ded609045444?format=auto&w=1000&s=10a43364923f97a14ee9a0da5a0e4ef0ed34393e",
       "versions": [
         {
-          "id": "aftonbladet-58",
+          "id": "aftonbladet-76",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Forssmed om smittspridningen: Kontroll på läget",
@@ -741,7 +780,7 @@
           "paywall": false
         },
         {
-          "id": "svd-57",
+          "id": "svd-75",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Ministern: Har koll på smittoläget",
@@ -753,14 +792,14 @@
       ]
     },
     {
-      "id": "k-ekot-62",
+      "id": "k-ekot-80",
       "sources": 2,
       "latest": "2026-12-18T17:36:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/6e54afdc-76b0-43a2-9dab-f93767d620de.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-151",
+          "id": "expressen-170",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "L-toppen: Staten ska inte äga Stegra",
@@ -770,7 +809,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-62",
+          "id": "ekot-80",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Politikreportern om regeringens oenighet kring Stegra",
@@ -782,14 +821,14 @@
       ]
     },
     {
-      "id": "k-svd-66",
+      "id": "k-svd-84",
       "sources": 2,
       "latest": "2026-12-18T17:16:32.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.59/0.49/ae4bf1aca30c756b1d9cad50e0ad79ba16400ce663dce70504d09c7352f0d6ef?template=l4v8pd",
       "versions": [
         {
-          "id": "svt-sport-122",
+          "id": "svt-sport-141",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Rättegången mot Frida Karlssons stalker måste tas om",
@@ -799,7 +838,7 @@
           "paywall": false
         },
         {
-          "id": "svd-66",
+          "id": "svd-84",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Rättegången mot stalkern tas om",
@@ -811,14 +850,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-112",
+      "id": "k-aftonbladet-131",
       "sources": 2,
       "latest": "2026-12-18T15:23:08.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/99ccc012-90b8-380c-9ef5-c5f311bb6859?format=auto&w=1000&s=5551066a50a836b32d8768079894846fb33fe177",
       "versions": [
         {
-          "id": "aftonbladet-112",
+          "id": "aftonbladet-131",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tonårsflicka häktas efter skjutning i Gävle",
@@ -832,7 +871,7 @@
           ]
         },
         {
-          "id": "svd-110",
+          "id": "svd-129",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "16-årig flicka häktas efter skjutning",
@@ -844,14 +883,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-141",
+      "id": "k-aftonbladet-160",
       "sources": 2,
       "latest": "2026-12-18T14:59:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b3633018-7ff1-3360-bcfa-669c85f0f727?format=auto&w=1000&s=d1b50e4e44cb9f9c5ed32c0a64d36ce9836e161d",
       "versions": [
         {
-          "id": "aftonbladet-141",
+          "id": "aftonbladet-160",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tyska parlamentet vill utreda förbud mot AFD",
@@ -864,7 +903,7 @@
           ]
         },
         {
-          "id": "ekot-117",
+          "id": "ekot-136",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Förbud av det tyska ytterhögerpartiet AFD ska utredas",
@@ -876,14 +915,14 @@
       ]
     },
     {
-      "id": "k-dn-126",
+      "id": "k-dn-145",
       "sources": 2,
       "latest": "2026-12-18T14:26:18.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.3/0.28/76f296c1e2d7aa970cdc4298c752ae50e219caf4aa4599159f8f92caae88bead",
       "versions": [
         {
-          "id": "svt-sport-156",
+          "id": "svt-sport-175",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Hammarbys Nahir Besara avslutar fotbollskarriären",
@@ -893,7 +932,7 @@
           "paywall": false
         },
         {
-          "id": "dn-126",
+          "id": "dn-145",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Nahir Besara avslutar karriären: ”Slutet kändes inte bra”",
@@ -905,14 +944,14 @@
       ]
     },
     {
-      "id": "k-expressen-132",
+      "id": "k-expressen-151",
       "sources": 2,
       "latest": "2026-12-18T14:01:21.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/eabc5324-5a56-3e95-9d9a-9fea9b2a3b0b?format=auto&w=1000&s=d6e63869957e041a68ff24ad2bd970ea4b654ea2",
       "versions": [
         {
-          "id": "svd-157",
+          "id": "svd-176",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Döms till livstid efter bussmordet",
@@ -922,7 +961,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-132",
+          "id": "expressen-151",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Livstids fängelse för bussmordet på Ghaith, 18",
@@ -934,14 +973,14 @@
       ]
     },
     {
-      "id": "k-dn-ekonomi-152",
+      "id": "k-dn-ekonomi-171",
       "sources": 2,
       "latest": "2026-12-18T13:11:35.000Z",
       "category": "Ekonomi",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-196",
+          "id": "expressen-215",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Staten går in i krisande Stegra",
@@ -951,7 +990,7 @@
           "paywall": false
         },
         {
-          "id": "dn-ekonomi-152",
+          "id": "dn-ekonomi-171",
           "source": "DN Ekonomi",
           "color": "#0f4c81",
           "title": "Uppgifter: Staten kan bli delägare i Stegra",
@@ -963,14 +1002,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-221",
+      "id": "k-aftonbladet-240",
       "sources": 2,
       "latest": "2026-12-18T10:22:10.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b3dc1ff3-4c4d-3a85-bf2d-e57e73502a6e?format=auto&w=1000&s=1c31182c03992b51bf05abe69617bc3b2a10407b",
       "versions": [
         {
-          "id": "aftonbladet-221",
+          "id": "aftonbladet-240",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Man döms för anstiftan av mord vid moské",
@@ -980,7 +1019,7 @@
           "paywall": false
         },
         {
-          "id": "svd-216",
+          "id": "svd-235",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Livstidsdom efter mord vid moské",
@@ -992,14 +1031,14 @@
       ]
     },
     {
-      "id": "k-dn-245",
+      "id": "k-dn-264",
       "sources": 2,
       "latest": "2026-12-18T09:04:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/7638e745-c8de-4628-aba2-c9336c0e8790.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-245",
+          "id": "dn-264",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Expertrådet: Skyddet mot extremväder går för långsamt",
@@ -1009,7 +1048,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-242",
+          "id": "ekot-261",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Expertrådet varnar: Sverige skyddar sig för långsamt mot klimatförändringar",
@@ -1021,14 +1060,14 @@
       ]
     },
     {
-      "id": "k-ekot-270",
+      "id": "k-ekot-289",
       "sources": 2,
       "latest": "2026-12-18T08:13:54.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/597b2157-3a90-4163-84d2-6eb9f4930b6f.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-270",
+          "id": "ekot-289",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Rekordmånga smällare och fyrverkerier smugglas in",
@@ -1038,7 +1077,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-263",
+          "id": "svt-inrikes-282",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Tullverket: Rekordmånga smällare tagna i beslag",
@@ -1050,14 +1089,14 @@
       ]
     },
     {
-      "id": "k-kristianstadsbladet-291",
+      "id": "k-kristianstadsbladet-310",
       "sources": 2,
       "latest": "2026-12-18T07:35:07.000Z",
       "category": "Lokalt",
       "image": "https://www.kristianstadsbladet.se/assets/static/kb/og-image-logo.png",
       "versions": [
         {
-          "id": "kristianstadsbladet-291",
+          "id": "kristianstadsbladet-310",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "63-åring startar nytt företag i Hässleholm",
@@ -1067,7 +1106,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-265",
+          "id": "nsk-284",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Här är företagen som startades i ditt område",
@@ -1082,14 +1121,14 @@
       ]
     },
     {
-      "id": "k-ekot-278",
+      "id": "k-ekot-297",
       "sources": 2,
       "latest": "2026-12-18T06:55:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/a7a5939f-9d56-4472-9e2f-934c97637435.jpeg?crop=2553%2C1434%2Cx0%2Cy51",
       "versions": [
         {
-          "id": "expressen-312",
+          "id": "expressen-331",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Elizabeth Holmes: Åklagarna dolde bevis",
@@ -1099,7 +1138,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-278",
+          "id": "ekot-297",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Elizabeth Holmes: Åklagaren har dolt bevis",
@@ -1111,14 +1150,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-334",
+      "id": "k-aftonbladet-353",
       "sources": 2,
       "latest": "2026-12-18T05:16:21.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/e7ffb545-d21b-38d6-b3f6-3d6a64b535a1?format=auto&w=1000&s=099d9c3f2d5cfc250a9c753a0f017a4ad5d595ab",
       "versions": [
         {
-          "id": "aftonbladet-334",
+          "id": "aftonbladet-353",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Iran: Tankrar exploderade i Hormuz",
@@ -1131,7 +1170,7 @@
           ]
         },
         {
-          "id": "expressen-292",
+          "id": "expressen-311",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Explosioner i sundet",
@@ -1143,43 +1182,14 @@
       ]
     },
     {
-      "id": "k-svd-320",
-      "sources": 2,
-      "latest": "2026-12-18T04:07:25.000Z",
-      "category": "Sport",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.9/0.2/96378d5a4ccf557fb427719877ca0042a16b3a305d9cd4ba2991a6e162c9eb44",
-      "versions": [
-        {
-          "id": "svt-sport-357",
-          "source": "SVT Sport",
-          "color": "#1a1a1a",
-          "title": "Mjällby utslaget ur Conference League efter jätterysare",
-          "summary": "I 88 minuter var Mjällby klart för sextondelsfinal i Conference League. Men sedan drogs ridån ner. Det svenska laget missade slutspel med minsta möjliga marginal efter 0–4 mot Atalanta.",
-          "link": "https://www.svt.se/sport/fotboll/mjallby-utslaget-ur-conference-league-efter-jatterysare",
-          "date": "2026-12-17T21:55:44.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-320",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Dramat: Mjällby utslaget i Europa",
-          "summary": "Mjällby var på väg mot slutspel i Conference League, men tappade avancemanget i sista stund.",
-          "link": "https://www.svd.se/a/pMpG0X/dramat-mjallby-utslaget-i-europa?utm_medium=rss",
-          "date": "2026-12-18T04:07:25.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-335",
+      "id": "k-aftonbladet-354",
       "sources": 2,
       "latest": "2026-12-18T02:56:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/cd0187a8-3f60-384e-9c6b-eab665f19487?format=auto&w=1000&s=72d3dd49d302da1a88d2d543762c7ea2e9055110",
       "versions": [
         {
-          "id": "aftonbladet-335",
+          "id": "aftonbladet-354",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Fortsatt hot mot judar i Australien",
@@ -1192,7 +1202,7 @@
           ]
         },
         {
-          "id": "ekot-330",
+          "id": "ekot-349",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Utredning: Fortsatt hot mot judar i Australien",
@@ -1204,14 +1214,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-405",
+      "id": "k-aftonbladet-424",
       "sources": 2,
       "latest": "2026-12-17T20:44:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/05d74094-dd11-39bb-843e-c50704160939?format=auto&w=1000&s=0963a4f8983c011b415ff761f95b2382fd8eddc5",
       "versions": [
         {
-          "id": "aftonbladet-405",
+          "id": "aftonbladet-424",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Brand på äldreboende – en allvarligt skadad",
@@ -1221,7 +1231,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-369",
+          "id": "expressen-388",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Brand på äldreboende",
@@ -1233,14 +1243,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-370",
+      "id": "k-aftonbladet-389",
       "sources": 2,
       "latest": "2026-12-17T20:40:28.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81281",
       "versions": [
         {
-          "id": "svd-373",
+          "id": "svd-392",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Trump: Rubio och Vance borde ställa upp i valet",
@@ -1250,7 +1260,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-370",
+          "id": "aftonbladet-389",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trump: Vance och Rubio borde ställa upp i valet",
@@ -1262,14 +1272,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-461",
+      "id": "k-aftonbladet-480",
       "sources": 2,
       "latest": "2026-12-17T20:06:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/2eaa5c8d-2718-3ab2-b62a-18017a3a270c?format=auto&w=1000&s=98949e483716bef9f02386b6c8a7dae3a0d64efc",
       "versions": [
         {
-          "id": "aftonbladet-461",
+          "id": "aftonbladet-480",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Frankrike ”oroas” av israeliska bosättarplaner",
@@ -1279,7 +1289,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-377",
+          "id": "ekot-396",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Eisenkot godkänner nya bosättningar på Västbanken",
@@ -1291,14 +1301,14 @@
       ]
     },
     {
-      "id": "k-dn-394",
+      "id": "k-dn-413",
       "sources": 2,
       "latest": "2026-12-17T19:18:16.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/ba/3dc1d016-7d6f-4247-a792-a92be74cd279.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-394",
+          "id": "dn-413",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Schröder får Diamantbollen – yngst någonsin",
@@ -1308,7 +1318,7 @@
           "paywall": true
         },
         {
-          "id": "nsk-389",
+          "id": "nsk-408",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Schröder skriver historia: ”Jag är så chockad”",
@@ -1323,14 +1333,14 @@
       ]
     },
     {
-      "id": "k-svd-396",
+      "id": "k-svd-415",
       "sources": 2,
       "latest": "2026-12-17T19:00:09.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.72/0.07/0109244d689d5e817c2e79b2766974d8636480481d8b9e59158b60b9b822472a",
       "versions": [
         {
-          "id": "svt-sport-399",
+          "id": "svt-sport-418",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Hanna Marklund om Felicia Schröder: ”Man kan dra en parallell till Zlatan”",
@@ -1340,7 +1350,7 @@
           "paywall": false
         },
         {
-          "id": "svd-396",
+          "id": "svd-415",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Felicia Schröder vinner Diamantbollen 2026",
@@ -1355,14 +1365,14 @@
       ]
     },
     {
-      "id": "k-dn-407",
+      "id": "k-dn-426",
       "sources": 2,
       "latest": "2026-12-17T18:02:15.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/04731ec8-ecdf-465a-a96a-86d06c094f1c.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-464",
+          "id": "expressen-483",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "S-toppen rasar: ”Vilken verklighet lever hon i?”",
@@ -1372,7 +1382,7 @@
           "paywall": false
         },
         {
-          "id": "dn-407",
+          "id": "dn-426",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Kritik mot minister: ”Nyttig idiot åt hedersförtryck”",
@@ -1384,14 +1394,14 @@
       ]
     },
     {
-      "id": "k-dn-416",
+      "id": "k-dn-435",
       "sources": 2,
       "latest": "2026-12-17T17:36:51.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/d7b14957-23f1-3f56-a76d-19511d6a6db3?format=auto&w=1000&s=6e745eabed375f16ddc46bb5916b0e38060bea85",
       "versions": [
         {
-          "id": "svd-472",
+          "id": "svd-491",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "”Skända flaggan” tillbaka hos Carl Johan De Geer",
@@ -1401,7 +1411,7 @@
           "paywall": true
         },
         {
-          "id": "dn-416",
+          "id": "dn-435",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Här får Carl Johan De Geer tillbaka ”Skända flaggan”",
@@ -1413,14 +1423,14 @@
       ]
     },
     {
-      "id": "k-ekot-434",
+      "id": "k-ekot-453",
       "sources": 2,
       "latest": "2026-12-17T16:50:00.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.36/0.4/055dd1209ebec3fc37457f3dde7c280d9a77e2a603f95cd6e3a10e6a81beb461",
       "versions": [
         {
-          "id": "svt-inrikes-496",
+          "id": "svt-inrikes-515",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
@@ -1430,7 +1440,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-434",
+          "id": "ekot-453",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Höga elpriser kan hota Sveriges tillväxt: ”Mycket dåligt”",
