@@ -1,15 +1,87 @@
 {
-  "updated": "2026-12-20T04:57:25.967Z",
+  "updated": "2026-12-20T10:49:09.726Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-99",
+      "id": "k-aftonbladet-113",
+      "sources": 6,
+      "latest": "2026-12-20T08:51:59.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/1c872e9d-d9cc-4657-ac5d-b049710d4d09.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-132",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Våldsamma protester i Israel – över 40 poliser skadade",
+          "summary": "45 demonstranter har gripits och över 40 poliser har skadats under våldsamma protester i Israel, rapporterar israeliska medier.",
+          "link": "https://www.dn.se/varlden/valdsamma-protester-i-israel-talmannen-omringades/",
+          "date": "2026-12-19T21:04:43.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svt-utrikes-125",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Tusentals demonstrerar i Tel Aviv – Netanyahu: ”Stolt”",
+          "summary": "Tusentals har tagit sig ut på gatorna i Israels huvudstad för att demonstrera mot den nya regeringen under lördagskvällen. Flera poliser har skadats. – Jag är stolt över er, säger tidigare premiärminister Benjamin Netanyahu till folkmassan.",
+          "link": "https://www.svt.se/nyheter/utrikes/tusentals-demonstrerar-i-tel-aviv-netanyahu-stolt",
+          "date": "2026-12-19T22:10:24.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-124",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Stora demonstrationer i Israel – Netanyahu uppmanar till kamp",
+          "summary": "Tusentals regeringskritiska demonstranter har intagit Tel Avivs gator. De anklagar den nya regeringen för att vara en ”terrorregering”. – Fortsätt kämpa, säger Benjamin Netanyahu till demonstranterna.",
+          "link": "https://www.expressen.se/nyheter/varlden/stora-demonstrationer-i-israel-netanyahu-uppmanar-till-kamp/",
+          "date": "2026-12-19T22:36:03.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-113",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Över 40 gripna i våldsamma protester i Israel",
+          "summary": "Polisen uppger att 45 personer har gripits i våldsamma regeringskritiska protester i israeliska Tel…",
+          "link": "https://www.aftonbladet.se/nyheter/a/kM3eyL/over-20-gripna-i-protester-i-israel?utm_medium=rss",
+          "date": "2026-12-19T23:19:37.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-112",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Här spårar protesterna ur – sjöng ”död åt araber”",
+          "summary": "45 personer har gripits och över 40 poliser skadats i de våldsamma regeringskritiska protesterna i…",
+          "link": "https://www.svd.se/a/dJmjbB/over-20-gripna-i-protester-i-israel?utm_medium=rss",
+          "date": "2026-12-19T23:19:38.000Z",
+          "paywall": true
+        },
+        {
+          "id": "nsk-28",
+          "source": "Norra Skåne",
+          "color": "#6a4c93",
+          "title": "Våldsam protest i Israel – över 40 poliser skadade",
+          "summary": "45 personer har gripits i våldsamma regeringskritiska protester i israeliska Tel Aviv. Över 40 poliser har skadats. I ett tal under kvällen uppmanade före detta premiärminister Benjamin Netanyahu sina anhängare att fortsätta protestera tills de störtar den nytillträdde ledaren Gadi Eisenkots regering.",
+          "link": "https://www.nsk.se/varlden/manga-gripna-och-skadade-poliser-i-protester-i-israel/",
+          "date": "2026-12-20T08:51:59.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "Kristianstadsbladet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-181",
       "sources": 6,
       "latest": "2026-12-19T18:09:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/76231f54-d931-37e3-a6c2-205de5def14c?format=auto&w=1000&s=6b8af7e2c09c8ec72a02238ff2b6de7ba4401979",
       "versions": [
         {
-          "id": "aftonbladet-99",
+          "id": "aftonbladet-181",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Medieuppgifter: Ryssland bakom explosion i Serbien",
@@ -19,7 +91,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-98",
+          "id": "expressen-180",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Amerikansk underrättelsetjänst pekar ut Ryssland bakom attack i Serbien",
@@ -29,7 +101,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-95",
+          "id": "svt-utrikes-177",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "USA:s underrättelsetjänst: Ryssland bakom explosionen i Serbien",
@@ -39,7 +111,7 @@
           "paywall": false
         },
         {
-          "id": "dn-90",
+          "id": "dn-172",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Källor: USA pekar ut Ryssland efter explosionerna i Serbien",
@@ -49,7 +121,7 @@
           "paywall": true
         },
         {
-          "id": "svd-91",
+          "id": "svd-173",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Källor: Ryssland bakom explosionen i Serbien",
@@ -59,7 +131,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-89",
+          "id": "ekot-171",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Källor: Ryssland pekas ut för explosionerna i Serbien",
@@ -71,125 +143,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-534",
+      "id": "k-aftonbladet-421",
       "sources": 5,
-      "latest": "2026-12-18T11:30:00.000Z",
-      "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2cd42cf48184c80c54fdc8d77ea52821d481a0342398b4ef0cde2e089cca8b64",
-      "versions": [
-        {
-          "id": "svt-inrikes-582",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Smittspridningen av influensa och covid-19 ökar kraftigt",
-          "summary": "Antalet fall av säsongsinfluensa och covid-19 fortsätter att öka, enligt Folkhälsomyndigheten. Toppen ser inte ut att nås förrän framåt årsskiftet. Samtidigt har säsongen för vinterkräksjuka precis dragit i gång.",
-          "link": "https://www.svt.se/nyheter/inrikes/smittpridningen-av-covid-19-och-influensa-okar",
-          "date": "2026-12-18T08:58:41.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-577",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "FHM: Covid-19 och influensa fortsätter öka",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81295&utm_medium=rss",
-          "date": "2026-12-18T09:02:54.000Z",
-          "paywall": true
-        },
-        {
-          "id": "dn-570",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Antalet fall av influensa och covid-19 fortsätter öka",
-          "summary": "Antalet fall av influensa och covid-19 fortsätter att öka inför julhelgerna. Det märks på landets intensivvårdsavdelningar, enligt Folkhälsomyndigheten.",
-          "link": "https://www.dn.se/sverige/antalet-fall-av-influensa-och-covid-19-fortsatter-oka/",
-          "date": "2026-12-18T09:35:37.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-534",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Stabsläge på Kiruna sjukhus: ”Mycket ansträngt”",
-          "summary": "Ansträngt vårdläge",
-          "link": "https://www.aftonbladet.se/nyheter/a/EbwvQ5/kiruna-i-stabslage?utm_medium=rss",
-          "date": "2026-12-18T10:58:41.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-522",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "FHM om smittspridningen: ”Kommer öka under kommande tid”",
-          "summary": "Antalet fall av influensa, covid-19 och vinterkräksjuka fortsätter att öka i Sverige, enligt Folkhälsomyndigheten. Kiruna sjukhus är i stabsläge och Skåne sjukhus har en så kallad eskaleringsplan för att hantera trycket.",
-          "link": "https://www.sverigesradio.se/artikel/9367896",
-          "date": "2026-12-18T11:30:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-157",
-      "sources": 4,
-      "latest": "2026-12-19T16:12:00.000Z",
-      "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/fc321a475fc28bdc94bba2ee964685beb1c38131f67880e4f85aac807aa9cd34",
-      "versions": [
-        {
-          "id": "svt-inrikes-163",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Polisen varnar personer på läckta kryptolistor",
-          "summary": "Efter flera misstänkta kryptorån har polisen nu skickat sms till personer på läckta listor – för att varna att de kan bli måltavlor. – Vi har kontaktat individer på läckta listor som en brottsförebyggande åtgärd, uppger Karin Styrenius på polisens pressavdelning.",
-          "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
-          "date": "2026-12-19T13:24:05.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-162",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Polisen sms-varnar efter läckta kryptolistor",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81339&utm_medium=rss",
-          "date": "2026-12-19T13:30:06.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-157",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Polisens kryptovarning – de kan bli måltavlor",
-          "summary": "Polisen skickar varnings-sms till personer som finns på läckta listor över personer med tillgångar i…",
-          "link": "https://www.aftonbladet.se/nyheter/a/R1ya7O/polisens-varnings-sms-de-kan-bli-maltavlor?utm_medium=rss",
-          "date": "2026-12-19T13:51:34.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "ekot-122",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Varningen efter kryptorån: ”Kontakta polisen omedelbart”",
-          "summary": "Polisen varnar personer vars uppgifter finns på läckta listor kopplade till kryptovalutor, något som SVT Nyheter var först med att rapportera om. Det har varit flera misstänkta rån och rånförsök på kort tid i Sverige.",
-          "link": "https://www.sverigesradio.se/artikel/9368657",
-          "date": "2026-12-19T16:12:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-338",
-      "sources": 4,
       "latest": "2026-12-18T21:29:50.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/771f63c9-4a53-3fbd-aac5-7d0ab2099fa6?format=auto&w=1000&s=8fda6699d1c3e7d8a00a2dc046d33c5e0fe7fa21",
       "versions": [
         {
-          "id": "svd-435",
+          "id": "svd-518",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Mangione döms inte till livstid – får omkring 35 år",
@@ -199,7 +160,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-338",
+          "id": "aftonbladet-421",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Luigi Mangione döms till 35 års fängelse",
@@ -212,7 +173,17 @@
           ]
         },
         {
-          "id": "svt-utrikes-336",
+          "id": "ekot-420",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Luigi Mangione döms till drygt 35 års fängelse",
+          "summary": "Luigi Mangione döms till över 35 års fängelse av en federal domstol i New York. Det efter dödsskjutningen av Brian Thompson, vd för ett sjukförsäkringsbolag, i december 2024. Dagens rättegång gällde inte själva mordet i sig utan att Luigi Mangione stalkat Brian Thompson vilket ledde till hans död.",
+          "link": "https://www.sverigesradio.se/artikel/9368463",
+          "date": "2026-12-18T21:27:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-utrikes-419",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Luigi Mangione döms efter mord på vd i New York",
@@ -222,7 +193,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-335",
+          "id": "expressen-418",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Mangione får 35 års fängelse – offrets änka bröt ihop",
@@ -234,115 +205,115 @@
       ]
     },
     {
-      "id": "k-dn-ekonomi-470",
+      "id": "k-aftonbladet-23",
       "sources": 4,
-      "latest": "2026-12-18T13:53:28.000Z",
+      "latest": "2026-12-20T10:06:47.000Z",
       "category": "Sverige",
-      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81303",
+      "image": "https://akamai.vgc.no/v2/images/e295c0b6-96a4-33c4-bdce-9b83cf28e2ce?format=auto&w=1000&s=1be224ea0509bc15f2cdeb41c5b1510a652b02e7",
       "versions": [
         {
-          "id": "svd-526",
+          "id": "aftonbladet-23",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Statsministern i sitt jultal: ”En svår tid”",
+          "summary": "Statsminister Ulf Kristersson (M) påminner i sitt jultal om det allvarliga säkerhetsläget – med…",
+          "link": "https://www.aftonbladet.se/nyheter/a/4EzVpV/statsministern-i-sitt-jultal-en-svar-tid?utm_medium=rss",
+          "date": "2026-12-20T09:06:16.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-15",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Statsministern håller jultal",
+          "summary": "Kristersson talar till nationen",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=90f7692b-155f-44d5-926e-5f25027f0cc3",
+          "date": "2026-12-20T09:35:04.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-14",
           "source": "SvD",
           "color": "#2b2b2b",
-          "title": "Volvo Cars säljer fabrik i Kina",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81303&utm_medium=rss",
-          "date": "2026-12-18T11:13:50.000Z",
+          "title": "Äldreomsorgen fokus i Kristerssons jultal",
+          "summary": "Statsminister Ulf Kristersson höll i dag sitt jultal. Han pratade om ett nytt kapitel för Sverige…",
+          "link": "https://www.svd.se/a/0v4b6E/aldreomsorgen-fokus-i-ulf-kristerssons-jultal?utm_medium=rss",
+          "date": "2026-12-20T09:35:59.000Z",
           "paywall": true
         },
         {
-          "id": "expressen-524",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Säljer fabriken i Kina",
-          "summary": "Miljardförsäljning i Kina",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=1d5e98ec-06d4-4f5d-b860-912196a88cf7",
-          "date": "2026-12-18T11:17:44.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-515",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Volvo Cars säljer fabriker",
-          "summary": "Volvo Cars säljer sin fabrik i Chengdu i Kina och merparten av fabriken i Gent i Belgien. Prislappen går på drygt sex miljarder kronor, enligt pressmeddelanden. Pengarna man får in vill Volvo använda för att utveckla en ny bilmodell.",
-          "link": "https://www.sverigesradio.se/artikel/9367954",
-          "date": "2026-12-18T11:54:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-ekonomi-470",
-          "source": "DN Ekonomi",
+          "id": "dn-7",
+          "source": "DN",
           "color": "#0f4c81",
-          "title": "Jonas Fröberg: Volvo köper tid – Kina flyttar fram positionerna",
-          "summary": "Volvo Cars får in drygt 6 miljarder kronor när bolaget säljer en fabrik i Kina och tappar kontrollen över sin belgiska fabrik i Gent till kinesiska Geely. Vd Håkan Samuelsson köper sig tid – men priset är att Kina stärker sitt grepp om Europas bilindustri, skriver DN:s Jonas Fröberg.",
-          "link": "https://www.dn.se/ekonomi/jonas-froberg-volvo-koper-tid-kina-flyttar-fram-positionerna/",
-          "date": "2026-12-18T13:53:28.000Z",
+          "title": "Ulf Kristersson håller jultal: ”En svår tid”",
+          "summary": "Krig, hybridattacker och stigande elpriser. I sitt jultal beskriver statsminister Ulf Kristersson oroligheterna i världen och hur de påverkar svenskarna. – Internationellt är det en svår tid, säger han.",
+          "link": "https://www.dn.se/sverige/ulf-kristersson-haller-jultal-en-svar-tid/",
+          "date": "2026-12-20T10:06:47.000Z",
           "paywall": true
         }
       ]
     },
     {
-      "id": "k-aftonbladet-551",
+      "id": "k-aftonbladet-239",
       "sources": 4,
-      "latest": "2026-12-18T10:45:27.000Z",
+      "latest": "2026-12-19T16:12:00.000Z",
       "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/e3b28a0b-8d9c-4fe3-b5e6-d864fc3f5ae8.jpeg?crop=555%2C311%2Cx1%2Cy31",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/fc321a475fc28bdc94bba2ee964685beb1c38131f67880e4f85aac807aa9cd34",
       "versions": [
         {
-          "id": "expressen-558",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Barnmorskan Agneta Bergenheim döms",
-          "summary": "Agneta Bergenheim, 75, förlöste kvinnor i hemmet trots att hon blivit förbjuden att göra det. Nu döms hon för brott mot patientsäkerhetslagen. – Det ändrar ingenting för min del, jag fortsätter som vanligt, säger hon till P4 Göteborg .",
-          "link": "https://www.expressen.se/nyheter/sverige/barnmorskan-agneta-bergenheim-atalad-nu-kommer-domen/",
-          "date": "2026-12-18T10:06:28.000Z",
+          "id": "svt-inrikes-245",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Polisen varnar personer på läckta kryptolistor",
+          "summary": "Efter flera misstänkta kryptorån har polisen nu skickat sms till personer på läckta listor – för att varna att de kan bli måltavlor. – Vi har kontaktat individer på läckta listor som en brottsförebyggande åtgärd, uppger Karin Styrenius på polisens pressavdelning.",
+          "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
+          "date": "2026-12-19T13:24:05.000Z",
           "paywall": false
         },
         {
-          "id": "aftonbladet-551",
+          "id": "svd-244",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Polisen sms-varnar efter läckta kryptolistor",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81339&utm_medium=rss",
+          "date": "2026-12-19T13:30:06.000Z",
+          "paywall": true
+        },
+        {
+          "id": "aftonbladet-239",
           "source": "Aftonbladet",
           "color": "#c8102e",
-          "title": "Förlöste trots förbud – polariserad debatt",
-          "summary": "Agneta Bergenheim fortsatte att jobba som hembarnmorska, trots förbud från Inspektionen för vård och…",
-          "link": "https://www.aftonbladet.se/nyheter/a/53nWVE/forloste-trots-forbud-polariserad-debatt?utm_medium=rss",
-          "date": "2026-12-18T10:21:01.000Z",
+          "title": "Polisens kryptovarning – de kan bli måltavlor",
+          "summary": "Polisen skickar varnings-sms till personer som finns på läckta listor över personer med tillgångar i…",
+          "link": "https://www.aftonbladet.se/nyheter/a/R1ya7O/polisens-varnings-sms-de-kan-bli-maltavlor?utm_medium=rss",
+          "date": "2026-12-19T13:51:34.000Z",
           "paywall": false,
           "alsoAt": [
             "SvD"
           ]
         },
         {
-          "id": "dn-546",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Tidigare hembarnmorska döms – ”Kommer fortsätta med hemförlossningar”",
-          "summary": "Den tidigare barnmorskan Agneta Bergenheim, som numera titulerar sig jordemor, förlöste fyra kvinnor trots förbud från Ivo. Samtliga fyra vittnande till hennes fördel under rättegången i Alingsås tingsrätt. Nu döms hon för brott mot patientsäkerheten. – Jag är heligt förbannad, säger hon.",
-          "link": "https://www.dn.se/sverige/hon-fortsatte-med-hemfodslar-trots-forbud-doms/",
-          "date": "2026-12-18T10:33:50.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svd-538",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Trots förbudet – bistod vid hemförlossningar",
-          "summary": "Den tidigare hembarnmorskan Agneta Bergenheim, 76, döms för brott mot patientsäkerhetslagen.",
-          "link": "https://www.svd.se/a/z0r6jb/tidigare-barnmorskan-agneta-bergenheim-domd-for-brott-mot-patientsakerhetslagen?utm_medium=rss",
-          "date": "2026-12-18T10:45:27.000Z",
-          "paywall": true
+          "id": "ekot-204",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Varningen efter kryptorån: ”Kontakta polisen omedelbart”",
+          "summary": "Polisen varnar personer vars uppgifter finns på läckta listor kopplade till kryptovalutor, något som SVT Nyheter var först med att rapportera om. Det har varit flera misstänkta rån och rånförsök på kort tid i Sverige.",
+          "link": "https://www.sverigesradio.se/artikel/9368657",
+          "date": "2026-12-19T16:12:00.000Z",
+          "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-21",
+      "id": "k-aftonbladet-102",
       "sources": 3,
       "latest": "2026-12-20T03:08:40.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/024c8afd4db2d28b499101659d05cbe8b92681f70a0ca70f73d28533b512406b",
       "versions": [
         {
-          "id": "svt-utrikes-61",
+          "id": "svt-utrikes-144",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Flera döda i israeliska attacker i Gaza",
@@ -352,7 +323,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-50",
+          "id": "ekot-133",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Åtta döda i israeliska attacker i Gaza på lördagen",
@@ -362,11 +333,11 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-21",
+          "id": "aftonbladet-102",
           "source": "Aftonbladet",
           "color": "#c8102e",
-          "title": "Dödssiffran stiger i Gaza",
-          "summary": "Dödssiffran från lördagens israeliska attacker stiger. Elva personer dödades, enligt palestinska…",
+          "title": "Dödstalet stiger i Gaza: ”Ignorerar vapenvilan”",
+          "summary": "Israeliska styrkor dödade elva personer i Gazaremsan på lördagen, enligt palestinska myndigheter.",
           "link": "https://www.aftonbladet.se/nyheter/a/yz7GJg/dodssiffran-stiger-i-gaza?utm_medium=rss",
           "date": "2026-12-20T03:08:40.000Z",
           "paywall": false
@@ -374,56 +345,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-45",
-      "sources": 3,
-      "latest": "2026-12-19T22:36:03.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/c0d47ca2-4cb4-3b94-ae85-c648a112f685?format=auto&w=1000&s=3e57846ceede1ccd1a65bce6c7bd5d5fcf0dc1a4",
-      "versions": [
-        {
-          "id": "aftonbladet-45",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Våldsamma protester mot Israels nya regering",
-          "summary": "Den tidigare israeliske premiärministern Benjamin Netanyahu uppmanar till kamp mot den nya…",
-          "link": "https://www.aftonbladet.se/nyheter/a/QrxE8J/tusentals-demonstrerar-mot-israels-nya-regering?utm_medium=rss",
-          "date": "2026-12-19T21:25:16.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "svt-utrikes-42",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Tusentals demonstrerar i Tel Aviv – Netanyahu: ”Stolt”",
-          "summary": "Tusentals har tagit sig ut på gatorna i Israels huvudstad för att demonstrera mot den nya regeringen under lördagskvällen. Flera poliser har skadats. – Jag är stolt över er, säger tidigare premiärminister Benjamin Netanyahu till folkmassan.",
-          "link": "https://www.svt.se/nyheter/utrikes/tusentals-demonstrerar-i-tel-aviv-netanyahu-stolt",
-          "date": "2026-12-19T22:10:24.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-41",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Stora demonstrationer i Israel – Netanyahu uppmanar till kamp",
-          "summary": "Tusentals regeringskritiska demonstranter har intagit Tel Avivs gator. De anklagar den nya regeringen för att vara en ”terrorregering”. – Fortsätt kämpa, säger Benjamin Netanyahu till demonstranterna.",
-          "link": "https://www.expressen.se/nyheter/varlden/stora-demonstrationer-i-israel-netanyahu-uppmanar-till-kamp/",
-          "date": "2026-12-19T22:36:03.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-102",
+      "id": "k-aftonbladet-184",
       "sources": 3,
       "latest": "2026-12-19T19:53:07.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b742e73a-8103-3928-a500-86807715d3ce?format=auto&w=1000&s=e0e3e7786887b554d2d0a9fe414ffd5157ad3b88",
       "versions": [
         {
-          "id": "aftonbladet-102",
+          "id": "aftonbladet-184",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "800 kilo kopparkabel hittades i bil – man gripen",
@@ -433,7 +362,7 @@
           "paywall": false
         },
         {
-          "id": "svd-101",
+          "id": "svd-183",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Greps – med 800 kilo koppar i bilen",
@@ -443,7 +372,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-62",
+          "id": "expressen-145",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Hade 793 kilo koppar i bilen",
@@ -455,14 +384,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-209",
+      "id": "k-aftonbladet-291",
       "sources": 3,
       "latest": "2026-12-19T16:32:02.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/68dd612d-68f8-3a30-9e59-2d1da3684d8e?format=auto&w=1000&s=d6d10f29d998e3ef66cfd846b4ab8df0be38cbe0",
       "versions": [
         {
-          "id": "aftonbladet-209",
+          "id": "aftonbladet-291",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Fransk polis rustar för protester: ”Högriskdag”",
@@ -472,7 +401,7 @@
           "paywall": false
         },
         {
-          "id": "svd-210",
+          "id": "svd-292",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "”Högriskdag” får fransk polis att rusta",
@@ -482,7 +411,7 @@
           "paywall": true
         },
         {
-          "id": "svt-utrikes-118",
+          "id": "svt-utrikes-200",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Fransk polis skingrar demonstranter i Paris",
@@ -494,14 +423,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-180",
+      "id": "k-aftonbladet-262",
       "sources": 3,
       "latest": "2026-12-19T16:12:36.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/7cf9028c-73cf-3651-8f47-eb4b8ab59919?format=auto&w=1000&s=76e30a41de0596dea1ef7c74215ecf5cf5715c5f",
       "versions": [
         {
-          "id": "aftonbladet-180",
+          "id": "aftonbladet-262",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Åkesson kräver svar om migrationspolitiken",
@@ -511,7 +440,7 @@
           "paywall": false
         },
         {
-          "id": "svd-181",
+          "id": "svd-263",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Dousa: Samma riktning i migrationspolitiken",
@@ -521,7 +450,7 @@
           "paywall": true
         },
         {
-          "id": "dn-121",
+          "id": "dn-203",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Dousa: Ingen ny riktning i migrationspolitiken",
@@ -533,53 +462,14 @@
       ]
     },
     {
-      "id": "k-dn-ekonomi-485",
-      "sources": 3,
-      "latest": "2026-12-19T15:51:59.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
-      "versions": [
-        {
-          "id": "expressen-529",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Staten går in i krisande Stegra",
-          "summary": "Går in i krisande företaget, enligt uppgifter",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=41efcefc-f650-415f-b943-52dffaa1311a",
-          "date": "2026-12-18T11:10:29.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-ekonomi-485",
-          "source": "DN Ekonomi",
-          "color": "#0f4c81",
-          "title": "Uppgifter: Staten kan bli delägare i Stegra",
-          "summary": "Staten kan gå in med pengar för att rädda det krisande stålbolaget Stegra, rapporterar Dagens Industri. SD dementerar att de skulle ha ingått en överenskommelse med regeringen om saken.",
-          "link": "https://www.dn.se/ekonomi/uppgifter-staten-kan-bli-delagare-i-stegra/",
-          "date": "2026-12-18T13:11:35.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svd-130",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Staten in i Stegra sågas: ”Svårt att förstå”",
-          "summary": "Statens eventuella planer för att rädda krisande Stegra sågas av experterna.",
-          "link": "https://www.svd.se/a/4EzxLE/staten-in-i-stegra-sagas-av-experter-svart-att-forsta?utm_medium=rss",
-          "date": "2026-12-19T15:51:59.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-239",
+      "id": "k-aftonbladet-321",
       "sources": 3,
       "latest": "2026-12-19T11:04:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/95ad592e-bc76-3c5b-be7e-2cffc9156097?format=auto&w=1000&s=0f257d92700a0e889e379d2b4e4f24a946bd2b38",
       "versions": [
         {
-          "id": "aftonbladet-239",
+          "id": "aftonbladet-321",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "USA säljer vapen till Israel – rundar kongressen",
@@ -589,7 +479,7 @@
           "paywall": false
         },
         {
-          "id": "svd-240",
+          "id": "svd-322",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Säljer vapen till Israel – rundar kongressen",
@@ -599,7 +489,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-195",
+          "id": "ekot-277",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "USA godkänner vapenförsäljning till Israel – rundar kongressen",
@@ -611,14 +501,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-202",
+      "id": "k-aftonbladet-284",
       "sources": 3,
       "latest": "2026-12-19T10:39:03.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/b13a3ce6-359d-4187-81e1-e572294aa00b.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-447",
+          "id": "expressen-530",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Rånare i Tyresö kan ha förväxlat sin måltavla",
@@ -628,7 +518,7 @@
           "paywall": false
         },
         {
-          "id": "svd-217",
+          "id": "svd-299",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Tyresö-rånarna var ute efter krypto",
@@ -638,7 +528,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-202",
+          "id": "aftonbladet-284",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Åklagaren: Rånarna i Tyresö var ute efter krypto",
@@ -650,14 +540,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-267",
+      "id": "k-aftonbladet-349",
       "sources": 3,
       "latest": "2026-12-19T07:15:09.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/7caaa41d-6e06-4968-bd00-468d5770a277.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-287",
+          "id": "ekot-370",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Mohamsson: Det blir organiserat samarbete med SD",
@@ -667,7 +557,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-267",
+          "id": "aftonbladet-349",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Mohamsson (L) vill samarbeta med SD",
@@ -680,7 +570,7 @@
           ]
         },
         {
-          "id": "expressen-256",
+          "id": "expressen-338",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Mohamsson (L) vill se samarbete med SD",
@@ -692,14 +582,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-307",
+      "id": "k-aftonbladet-390",
       "sources": 3,
       "latest": "2026-12-19T06:50:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b3c27e8f-5229-33e2-8d98-e9cf4bbd9402?format=auto&w=1000&s=f7feb1a7bab0cd3a2911836843d9d1a984bd98ed",
       "versions": [
         {
-          "id": "aftonbladet-307",
+          "id": "aftonbladet-390",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Flera döda i översvämning i Ecuador",
@@ -712,7 +602,7 @@
           ]
         },
         {
-          "id": "expressen-295",
+          "id": "expressen-378",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Dödlig översvämning",
@@ -722,7 +612,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-258",
+          "id": "ekot-340",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Tiotal döda i översvämningar i Ecuador",
@@ -734,14 +624,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-331",
+      "id": "k-aftonbladet-414",
       "sources": 3,
       "latest": "2026-12-18T23:23:26.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/1f45cc64-5310-34ce-b8d3-80d69bd96e69?format=auto&w=1000&s=7a8a201768c3b20833cc9ff2758ba169280f9dee",
       "versions": [
         {
-          "id": "aftonbladet-331",
+          "id": "aftonbladet-414",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trump planerar möte med Nordkoreas Kim Jong-Un",
@@ -751,7 +641,7 @@
           "paywall": false
         },
         {
-          "id": "svd-332",
+          "id": "svd-415",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Fällde hot – mitt under presidentbesök",
@@ -761,7 +651,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-316",
+          "id": "expressen-399",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Trump planerar möte med Kim Jong-Un",
@@ -773,14 +663,53 @@
       ]
     },
     {
-      "id": "k-aftonbladet-429",
+      "id": "k-dn-ekonomi-568",
+      "sources": 3,
+      "latest": "2026-12-18T17:36:00.000Z",
+      "category": "Ekonomi",
+      "image": "https://static.bonniernews.se/ba/1869bb1a-04e1-4a18-a068-bbe373c9aad3.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-ekonomi-568",
+          "source": "DN Ekonomi",
+          "color": "#0f4c81",
+          "title": "Uppgifter: Staten kan bli delägare i Stegra",
+          "summary": "Staten kan gå in med pengar för att rädda det krisande stålbolaget Stegra, rapporterar Dagens Industri. SD dementerar att de skulle ha ingått en överenskommelse med regeringen om saken.",
+          "link": "https://www.dn.se/ekonomi/uppgifter-staten-kan-bli-delagare-i-stegra/",
+          "date": "2026-12-18T13:11:35.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-567",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "L-toppen: Staten ska inte äga Stegra",
+          "summary": "Staten är på väg att gå in i det krisande stålbolaget Stegra, uppger källor för Di . Men regeringen är oense och Liberalerna ställer sig helt emot ett statligt ägande. – Det vore ett misstag, säger L-toppen Johan Britz (L).",
+          "link": "https://www.expressen.se/nyheter/politik/l-toppen-staten-ska-inte-aga-stegra/",
+          "date": "2026-12-18T13:13:41.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-477",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Politikreportern om regeringens oenighet kring Stegra",
+          "summary": "Inom regeringen råder det en viss oenighet kring frågan om statens ska gå in som storägare i det krisande stålbolaget Stegra, Liberalerna säger nej till statligt ägande. Sverigedemokraterna hävdar att man inte har kommit överens med regeringen om pengar till Stegra.",
+          "link": "https://www.sverigesradio.se/artikel/9368459",
+          "date": "2026-12-18T17:36:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-512",
       "sources": 3,
       "latest": "2026-12-18T15:46:16.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/382e36ed-ad5f-4a57-8226-4ea40a438eb5.jpeg?crop=2174%2C1223%2Cx386%2Cy28",
       "versions": [
         {
-          "id": "expressen-433",
+          "id": "expressen-516",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Annie Lööf opererad för bröstcancer",
@@ -790,7 +719,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-432",
+          "id": "svt-inrikes-515",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Tidigare C-ledaren Annie Lööf opererad för bröstcancer",
@@ -800,7 +729,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-429",
+          "id": "aftonbladet-512",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Annie Lööf har opererats för bröstcancer",
@@ -816,14 +745,14 @@
       ]
     },
     {
-      "id": "k-ekot-495",
+      "id": "k-ekot-578",
       "sources": 3,
       "latest": "2026-12-18T13:40:05.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/1a1f12eb-76b6-4efb-9b5d-0527b68a98ca.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-495",
+          "id": "ekot-578",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nebel häktas misstänkt för terroristbrott",
@@ -833,7 +762,7 @@
           "paywall": false
         },
         {
-          "id": "svd-486",
+          "id": "svd-569",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Liam Nebel häktas misstänkt för terrorbrott",
@@ -843,7 +772,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-476",
+          "id": "expressen-559",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Liam Nebel häktas för terroristbrott",
@@ -855,14 +784,14 @@
       ]
     },
     {
-      "id": "k-ekot-497",
+      "id": "k-ekot-580",
       "sources": 3,
       "latest": "2026-12-18T12:37:00.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81306",
       "versions": [
         {
-          "id": "svd-498",
+          "id": "svd-581",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Brasilien beställer 16 Gripen-plan",
@@ -872,7 +801,7 @@
           "paywall": true
         },
         {
-          "id": "svt-utrikes-499",
+          "id": "svt-utrikes-582",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Brasilien beställer ytterligare 16 Gripen-plan",
@@ -882,7 +811,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-497",
+          "id": "ekot-580",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Saab: Brasilien beställer 16 gripenplan",
@@ -894,14 +823,109 @@
       ]
     },
     {
-      "id": "k-expressen-440",
+      "id": "k-aftonbladet-81",
+      "sources": 2,
+      "latest": "2026-12-20T08:40:09.000Z",
+      "category": "Världen",
+      "image": "https://akamai.vgc.no/v2/images/b51920da-362d-3aa8-8f7a-51f9793ebdaa?format=auto&w=1000&s=7d2ee5055f1f17983ab3d2428f5b0e032057d5f4",
+      "versions": [
+        {
+          "id": "aftonbladet-81",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Krismöten i FN – har ingen ny ledare",
+          "summary": "Vid årsskiftet måste FN ha en ny ledare på plats – då lämnar generalsekreterare António Guterres.",
+          "link": "https://www.aftonbladet.se/nyheter/a/6PkyvQ/krismoten-i-fn-har-ingen-ny-ledare?utm_medium=rss",
+          "date": "2026-12-20T05:00:16.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Norra Skåne",
+            "Kristianstadsbladet"
+          ]
+        },
+        {
+          "id": "svt-utrikes-32",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Efter låsningen – FN väntas tillsätta tillfällig efterträdare",
+          "summary": "Vid årsskiftet lämnar FN:s generalsekreterare António Guterres – men ännu finns ingen efterträdare. Nu kommer sannolikt organisationen att utse diplomaten Catherine Pollard från Guyana till övergångsgeneralsekreterare, enligt mediekällor.",
+          "link": "https://www.svt.se/nyheter/utrikes/efter-lasningen-fn-vantas-tillsatta-tillfallig-eftertradare",
+          "date": "2026-12-20T08:40:09.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-45",
+      "sources": 2,
+      "latest": "2026-12-20T07:40:07.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/6e92bfaf-1796-30a9-aba2-024d3f2fc8a8?format=auto&w=1000&s=e3419ca62b53a2fafce38b960893829946d06568",
+      "versions": [
+        {
+          "id": "aftonbladet-45",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Tre allvarligt skadade i storbråk i Göteborg",
+          "summary": "Ett slagsmål med tiotals personer bröt ut vid en festlokal på Hisingen i Göteborg under natten mot…",
+          "link": "https://www.aftonbladet.se/nyheter/a/JnE358/tre-allvarligt-skadade-i-storbrak-i-goteborg?utm_medium=rss",
+          "date": "2026-12-20T07:40:06.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-44",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Tre allvarligt skadade i storbråk",
+          "summary": "Ett slagsmål med tiotals personer bröt ut vid en festlokal på Hisingen i Göteborg under natten mot…",
+          "link": "https://www.svd.se/a/0v4by6/tre-allvarligt-skadade-i-storbrak-i-goteborg?utm_medium=rss",
+          "date": "2026-12-20T07:40:07.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-48",
+      "sources": 2,
+      "latest": "2026-12-20T07:00:12.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/9d299c6d-0e41-35a4-bdee-d570d0ae4b35?format=auto&w=1000&s=7d042983fb225e768a1c6be92b1a075cf905a4c4",
+      "versions": [
+        {
+          "id": "aftonbladet-48",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Rikspolischefen: Lyckats reducera gängen kraftigt",
+          "summary": "Skjutningar och sprängningar minskar kraftigt – och antalet ungdomar som begår våldsdåd åt gängen…",
+          "link": "https://www.aftonbladet.se/nyheter/a/6PkyAo/rikspolischefen-lyckats-reducera-gangen-kraftigt?utm_medium=rss",
+          "date": "2026-12-20T07:00:12.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Norra Skåne",
+            "Kristianstadsbladet"
+          ]
+        },
+        {
+          "id": "svd-49",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Tydlig gängvändning: ”Kraftigt reducerat”",
+          "summary": "Skjutningar och sprängningar minskar kraftigt – och antalet ungdomar som begår våldsdåd åt gängen…",
+          "link": "https://www.svd.se/a/AR3XVE/rikspolischefen-lyckats-reducera-gangen-kraftigt?utm_medium=rss",
+          "date": "2026-12-20T07:00:12.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-expressen-523",
       "sources": 2,
       "latest": "2026-12-20T02:15:06.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/4f780e43-5ca9-4330-9c06-67dc80e7ca75.jpeg?crop=2549%2C1434%2Cx0%2Cy74",
       "versions": [
         {
-          "id": "expressen-440",
+          "id": "expressen-523",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Drottning Silvia lämnar sin post – prinsessan tar över",
@@ -911,7 +935,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-24",
+          "id": "svt-inrikes-106",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Drottning Silvia lämnar Childhood – prinsessan Madeleine tar över: ”Ta det lugnt”",
@@ -923,48 +947,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-30",
-      "sources": 2,
-      "latest": "2026-12-19T23:19:37.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/1c872e9d-d9cc-4657-ac5d-b049710d4d09.jpeg?io=1&width=1000",
-      "versions": [
-        {
-          "id": "dn-49",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Våldsamma protester i Israel – över 40 poliser skadade",
-          "summary": "45 demonstranter har gripits och över 40 poliser har skadats under våldsamma protester i Israel, rapporterar israeliska medier.",
-          "link": "https://www.dn.se/varlden/valdsamma-protester-i-israel-talmannen-omringades/",
-          "date": "2026-12-19T21:04:43.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-30",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Över 40 gripna i våldsamma protester i Israel",
-          "summary": "Polisen uppger att 45 personer har gripits i våldsamma regeringskritiska protester i israeliska Tel…",
-          "link": "https://www.aftonbladet.se/nyheter/a/kM3eyL/over-20-gripna-i-protester-i-israel?utm_medium=rss",
-          "date": "2026-12-19T23:19:37.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD",
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-59",
+      "id": "k-aftonbladet-142",
       "sources": 2,
       "latest": "2026-12-19T20:05:19.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/b0c9708e-1508-3c6d-ba02-7d40314d97be?format=auto&w=1000&s=e414b894538ebabfa398e8d4daa9f1b8c9130eb4",
       "versions": [
         {
-          "id": "aftonbladet-59",
+          "id": "aftonbladet-142",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kraftig brand i flerfamiljshus i Halmstad",
@@ -974,7 +964,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-57",
+          "id": "expressen-140",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kraftig brand i flerfamiljshus",
@@ -986,14 +976,14 @@
       ]
     },
     {
-      "id": "k-dn-353",
+      "id": "k-dn-436",
       "sources": 2,
       "latest": "2026-12-19T20:04:53.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/f7a11e9d-6ccd-4813-b5fb-c2b6fe23ecfb.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-353",
+          "id": "dn-436",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Källor: USA i hemligt militärt möte om Kubainvasion",
@@ -1003,7 +993,7 @@
           "paywall": true
         },
         {
-          "id": "svd-58",
+          "id": "svd-141",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Källor: Generaler i möte – om operation på Kuba",
@@ -1015,14 +1005,14 @@
       ]
     },
     {
-      "id": "k-dn-100",
+      "id": "k-dn-182",
       "sources": 2,
       "latest": "2026-12-19T17:28:23.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.25/0.25/9e88bd49e007d0d848bd51077d38817fb212866b660e08f820d48e1ecfe1783b",
       "versions": [
         {
-          "id": "svt-sport-106",
+          "id": "svt-sport-188",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Brynäs vann utomhusmatchen i Tierp – efter delikatess av Robert Hägg",
@@ -1032,7 +1022,7 @@
           "paywall": false
         },
         {
-          "id": "dn-100",
+          "id": "dn-182",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Trots trafikkaoset – 17 890 såg utomhusmatchen",
@@ -1048,14 +1038,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-164",
+      "id": "k-aftonbladet-246",
       "sources": 2,
       "latest": "2026-12-19T15:14:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/d902bb6e-a64e-3cb7-86b6-fc769329933b?format=auto&w=1000&s=b8932d94f7d2767fc0ab2fdf75948367bb25e1ed",
       "versions": [
         {
-          "id": "aftonbladet-164",
+          "id": "aftonbladet-246",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Stigande dödstal efter haveri nära Lampedusa",
@@ -1068,7 +1058,7 @@
           ]
         },
         {
-          "id": "ekot-143",
+          "id": "ekot-225",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Flera hittade döda efter båtolycka vid Lampedusa",
@@ -1080,14 +1070,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-156",
+      "id": "k-aftonbladet-238",
       "sources": 2,
       "latest": "2026-12-19T13:52:53.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.39/0.47/23ad7e431976dde88887584e5679fe0267719c258ab8cca0c94aaebb22736681",
       "versions": [
         {
-          "id": "svt-inrikes-475",
+          "id": "svt-inrikes-558",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Trippelsmocka till jul – chatta med professor Gisslén",
@@ -1097,7 +1087,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-156",
+          "id": "aftonbladet-238",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Chatt med professorn om julsmittan",
@@ -1109,14 +1099,14 @@
       ]
     },
     {
-      "id": "k-expressen-174",
+      "id": "k-expressen-256",
       "sources": 2,
       "latest": "2026-12-19T12:48:14.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/1042fc9d-abd0-3e65-b29e-95908be5c510?format=auto&w=1000&s=34e2350ea3fdb7c8d216b77de09f097241f4f663",
       "versions": [
         {
-          "id": "svd-371",
+          "id": "svd-454",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Kryptoprofilen: Sverige otryggast i världen",
@@ -1126,7 +1116,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-174",
+          "id": "expressen-256",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Våg av kryptorån: ”Farligast att bo i Sverige”",
@@ -1138,14 +1128,14 @@
       ]
     },
     {
-      "id": "k-svd-193",
+      "id": "k-svd-275",
       "sources": 2,
       "latest": "2026-12-19T11:10:58.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.26/1a4bb9ed1d759fdbecbe5b8e39383ef3610f4847ae0e270f773b2b6cfb3cf1bf",
       "versions": [
         {
-          "id": "svt-sport-199",
+          "id": "svt-sport-281",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "David Mobärg tar sin 14:e världscupseger",
@@ -1155,7 +1145,7 @@
           "paywall": false
         },
         {
-          "id": "svd-193",
+          "id": "svd-275",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Dubbelseger för Sverige i skicross",
@@ -1167,14 +1157,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-204",
+      "id": "k-aftonbladet-286",
       "sources": 2,
       "latest": "2026-12-19T10:33:08.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/ebf492e3-3697-3412-b0b5-55f33b394654?format=auto&w=1000&s=64a2fb538c8678a0f7f82447c9bdead635438a7f",
       "versions": [
         {
-          "id": "aftonbladet-204",
+          "id": "aftonbladet-286",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Storbrand på fransk försvarsfabrik",
@@ -1187,7 +1177,7 @@
           ]
         },
         {
-          "id": "svd-203",
+          "id": "svd-285",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Våldsam brand på fransk försvarsfabrik",
@@ -1199,14 +1189,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-213",
+      "id": "k-aftonbladet-295",
       "sources": 2,
       "latest": "2026-12-19T10:15:03.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/87d55b50-5cbb-4179-97ed-f256f7067c0d.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-224",
+          "id": "ekot-306",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Misstänkt svensk häktad för människosmuggling i Estland",
@@ -1216,7 +1206,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-213",
+          "id": "aftonbladet-295",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Svensk gripen för människosmuggling i Estland",
@@ -1228,14 +1218,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-234",
+      "id": "k-aftonbladet-316",
       "sources": 2,
       "latest": "2026-12-19T09:36:12.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/3b5d1007-c283-3431-b127-9d9d0db770e5?format=auto&w=1000&s=64f1e7d580a55a4dc373d4f23b5c7c11942174f9",
       "versions": [
         {
-          "id": "aftonbladet-234",
+          "id": "aftonbladet-316",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Fanns hotbild mot Ebba Busch",
@@ -1248,7 +1238,7 @@
           ]
         },
         {
-          "id": "svd-227",
+          "id": "svd-309",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Uppgifter: Fanns hotbild mot Ebba Busch",
@@ -1260,43 +1250,14 @@
       ]
     },
     {
-      "id": "k-dn-276",
-      "sources": 2,
-      "latest": "2026-12-19T07:52:22.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/61421f55-f80b-4aad-b24b-d902e17a4875.jpeg?io=1&width=1000",
-      "versions": [
-        {
-          "id": "dn-276",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "”Elisabeth Thand Ringqvist ville alltid gå högerut”",
-          "summary": "ÖSTERSUND-ÖRNSKÖLDSVIK. I bräschen för Centerpartiets högergir gick en 37-årig politisk kolumnist från Örnsköldsvik. Karin Källström hävdar att Elisabeth Thand Ringqvist alltid ville att Centerpartiet skulle ta plats i en högerregering.",
-          "link": "https://www.dn.se/sverige/elisabeth-thand-ringqvist-ville-alltid-ga-hogerut/",
-          "date": "2026-12-19T05:22:13.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-251",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Mäktiga C-familjen drev på högergir: ”Konspirationsteorin”",
-          "summary": "Den inflytelserika C-familjen Källström skämtar om att de tillhör ”von Papen-Centern”. Som opinionsbildare drev de på för den högergir som de tror att Elisabeth Thand Ringqvist var ute efter hela tiden. – Jag tror att konspirationsteorin är sann, säger ledarskribenten Karin Källström till DN .",
-          "link": "https://www.expressen.se/nyheter/sverige/maktiga-c-familjen--drev-pa-hogergir--konspirationsteorin/",
-          "date": "2026-12-19T07:52:22.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-kristianstadsbladet-269",
+      "id": "k-kristianstadsbladet-351",
       "sources": 2,
       "latest": "2026-12-19T05:33:40.000Z",
       "category": "Lokalt",
       "image": "https://www.nsk.se/assets/static/nsk/og-image-logo.png",
       "versions": [
         {
-          "id": "nsk-270",
+          "id": "nsk-352",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "23-åring startar konsultbolag i Hässleholm",
@@ -1306,7 +1267,7 @@
           "paywall": true
         },
         {
-          "id": "kristianstadsbladet-269",
+          "id": "kristianstadsbladet-351",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "23-åring startar konsultföretag i Hässleholm",
@@ -1318,14 +1279,14 @@
       ]
     },
     {
-      "id": "k-kristianstadsbladet-271",
+      "id": "k-kristianstadsbladet-353",
       "sources": 2,
       "latest": "2026-12-19T05:33:14.000Z",
       "category": "Lokalt",
       "image": "https://www.nsk.se/assets/static/nsk/og-image-logo.png",
       "versions": [
         {
-          "id": "nsk-272",
+          "id": "nsk-354",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Nystartat konsultföretag i Hässleholm",
@@ -1335,7 +1296,7 @@
           "paywall": true
         },
         {
-          "id": "kristianstadsbladet-271",
+          "id": "kristianstadsbladet-353",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "Nystartat konsultbolag i Hässleholm",
@@ -1347,14 +1308,14 @@
       ]
     },
     {
-      "id": "k-kristianstadsbladet-274",
+      "id": "k-kristianstadsbladet-356",
       "sources": 2,
       "latest": "2026-12-19T05:26:05.000Z",
       "category": "Lokalt",
       "image": "https://www.nsk.se/assets/static/nsk/og-image-logo.png",
       "versions": [
         {
-          "id": "nsk-273",
+          "id": "nsk-355",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "39-åring startar transportverksamhet i Kristianstad",
@@ -1364,7 +1325,7 @@
           "paywall": true
         },
         {
-          "id": "kristianstadsbladet-274",
+          "id": "kristianstadsbladet-356",
           "source": "Kristianstadsbladet",
           "color": "#264653",
           "title": "39-åring startar transportföretag i Kristianstad",
@@ -1376,46 +1337,14 @@
       ]
     },
     {
-      "id": "k-nsk-593",
-      "sources": 2,
-      "latest": "2026-12-19T04:56:00.000Z",
-      "category": "Lokalt",
-      "image": "https://static.bonniernews.se/ba/c0e874e6-1475-4ed4-86c3-4da04026767e.png?width=600",
-      "versions": [
-        {
-          "id": "nsk-593",
-          "source": "Norra Skåne",
-          "color": "#6a4c93",
-          "title": "Misstanken: Hund attackerade gravid kvinna på Näsby: ”Stressigt”",
-          "summary": "Den 26-åriga kvinnans hund hade redan bitit en person och hade tvång på munkorg. Trots det slet hunden sig loss och bet en gravid kvinna på Näsby. Nu åtalas ägaren för flera brott. – Jag tror bara att allt var jättestressigt för honom, säger hon.",
-          "link": "https://www.nsk.se/kristianstad/misstanken-hund-attackerade-gravid-kvinna-pa-nasby-stressigt/",
-          "date": "2026-12-18T08:30:00.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "p4-kristianstad-292",
-          "source": "P4 Kristianstad",
-          "color": "#e85d04",
-          "title": "Hunden hade bitit förut – attackerade gravid kvinna",
-          "summary": "Hunden skulle bära munkorg efter att tidigare ha bitit en person. Trots det attackerade den en gravid kvinna på Näsby i Kristianstad. Det berättar Kristianstadsbladet/Norra Skåne. Den gravida kvinnan föll omkull och fick en fraktur i armen. Hon fördes med ambulans till sjukhus, där även fostret kontrollerades.",
-          "link": "https://www.sverigesradio.se/artikel/9368189",
-          "date": "2026-12-19T04:56:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-315",
+      "id": "k-aftonbladet-398",
       "sources": 2,
       "latest": "2026-12-19T02:57:44.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/cb26ee7d-734a-31ec-8aeb-bf8530ced23d?format=auto&w=1000&s=a6f712d0cb7973cae2bcfbcb9c2cbcd581c0dd16",
       "versions": [
         {
-          "id": "aftonbladet-315",
+          "id": "aftonbladet-398",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Soldat bettade på Maduro – döms",
@@ -1428,7 +1357,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-308",
+          "id": "svt-utrikes-391",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Soldat bettade på Maduros avsättning – döms",
@@ -1440,43 +1369,14 @@
       ]
     },
     {
-      "id": "k-expressen-310",
-      "sources": 2,
-      "latest": "2026-12-19T02:26:47.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/62991c77-858c-3eee-93ea-d27b7d073af9?format=auto&w=1000&s=39e7d2d7890584c0b14f439f4b130ba1456275fa",
-      "versions": [
-        {
-          "id": "svd-343",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Slutar – varnar för ”AI-Tjernobyl”",
-          "summary": "Den ledande Google-forskaren Neel Nanda, som arbetat på bolagets AI-avdelning, säger upp sig av…",
-          "link": "https://www.svd.se/a/Xo6zLE/slutar-varnar-for-ai-tjernobyl?utm_medium=rss",
-          "date": "2026-12-18T20:53:26.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-310",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "AI-forskaren slår larm: Risk för ett Tjernobyl",
-          "summary": "En ledande AI-forskare säger upp sig från Google. I stället slår han larm om vart branschen är på väg. – De borde oroa sig för att orsaka en AI-variant av Tjernobyl, säger han.",
-          "link": "https://www.expressen.se/nyheter/varlden/ai-forskaren-slar-larm-risk-for-ett-tjernobyl/",
-          "date": "2026-12-19T02:26:47.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-442",
+      "id": "k-aftonbladet-525",
       "sources": 2,
       "latest": "2026-12-18T18:55:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a70dabb2-cb43-308c-bf03-317640b1ea63?format=auto&w=1000&s=1df493df087300fa0ffddb8b4cfde86e44796e4e",
       "versions": [
         {
-          "id": "aftonbladet-442",
+          "id": "aftonbladet-525",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nu öppnar nya bussterminalen i Slussen",
@@ -1486,13 +1386,100 @@
           "paywall": false
         },
         {
-          "id": "svd-374",
+          "id": "svd-457",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "En katedral i berget – nu öppnar bussterminalen",
           "summary": "Arbetet har försenats och säkerheten kritiserats – efter åtta år öppnar Slussens nya bussterminal…",
           "link": "https://www.svd.se/a/Br3Mwl/en-katedral-i-berget-nu-oppnar-bussterminalen?utm_medium=rss",
           "date": "2026-12-18T18:55:00.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-510",
+      "sources": 2,
+      "latest": "2026-12-18T18:14:04.000Z",
+      "category": "Sverige",
+      "image": "https://aftonbladet.se/monorepo-api/og/bkz4gl.png",
+      "versions": [
+        {
+          "id": "aftonbladet-510",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Tåg kört på träd – passagerare fast i timmar",
+          "summary": "Passagerare har suttit fast på ett tåg i flera timmar efter att tåget körde på ett träd, rapporterar…",
+          "link": "https://www.aftonbladet.se/nyheter/a/bkz4gl/tag-kort-pa-trad-passagerare-fast-i-timmar?utm_medium=rss",
+          "date": "2026-12-18T15:48:50.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-465",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Tåg krockat med träd – fast i flera timmar",
+          "summary": "En olycka har inträffat mellan Hälleforsnäs och Eskilstuna och Trafikverket har stoppat trafiken på sträckan. Tåget ska ha krockat med ett träd och passagerarna evakuerades under fredagskvällen.",
+          "link": "https://www.expressen.se/nyheter/sverige/tag-krockat-med-trad-fast-i-flera-timmar/",
+          "date": "2026-12-18T18:14:04.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-473",
+      "sources": 2,
+      "latest": "2026-12-18T17:57:35.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/77ddbff4-540c-348b-bce4-ded609045444?format=auto&w=1000&s=10a43364923f97a14ee9a0da5a0e4ef0ed34393e",
+      "versions": [
+        {
+          "id": "aftonbladet-473",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Forssmed om smittspridningen: Kontroll på läget",
+          "summary": "Influensa, covid och vinterkräkssjuka. Lagom till jul har smittspridningen verkligen tagit fart.",
+          "link": "https://www.aftonbladet.se/nyheter/a/nLwMV5/forssmed-om-smittspridningen-kontroll-pa-laget?utm_medium=rss",
+          "date": "2026-12-18T17:57:34.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-472",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Ministern: Har koll på smittoläget",
+          "summary": "Influensa, covid och vinterkräkssjuka. Lagom till jul har smittspridningen verkligen tagit fart.",
+          "link": "https://www.svd.se/a/mM1veg/forssmed-om-smittspridningen-kontroll-pa-laget?utm_medium=rss",
+          "date": "2026-12-18T17:57:35.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-svd-481",
+      "sources": 2,
+      "latest": "2026-12-18T17:16:32.000Z",
+      "category": "Sport",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.59/0.49/ae4bf1aca30c756b1d9cad50e0ad79ba16400ce663dce70504d09c7352f0d6ef?template=l4v8pd",
+      "versions": [
+        {
+          "id": "svt-sport-538",
+          "source": "SVT Sport",
+          "color": "#1a1a1a",
+          "title": "Rättegången mot Frida Karlssons stalker måste tas om",
+          "summary": "Rättegången mot den man som misstänks för olaga förföljelse av skidstjärnan Frida Karlsson måste tas om, meddelar Eskilstuna tingsrätt i ett pressmeddelande. Anledningen är att det krävs mer tid för att komplettera utredningen.",
+          "link": "https://www.svt.se/sport/langdskidor/rattegangen-mot-frida-karlssons-stalker-maste-tas-om",
+          "date": "2026-12-18T14:30:17.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-481",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Rättegången mot stalkern tas om",
+          "summary": "Rättegången mot mannen som misstänks för olaga förföljelse av skidstjärnan Frida Karlsson måste tas…",
+          "link": "https://www.svd.se/a/Qrx89W/rattegangen-mot-stalkern-tas-om?utm_medium=rss",
+          "date": "2026-12-18T17:16:32.000Z",
           "paywall": true
         }
       ]
