@@ -1,35 +1,471 @@
 {
-  "updated": "2026-12-21T22:39:15.026Z",
+  "updated": "2026-12-22T03:55:44.693Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-567",
-      "sources": 6,
-      "latest": "2026-12-20T08:51:59.000Z",
+      "id": "k-dn-137",
+      "sources": 5,
+      "latest": "2026-12-21T15:59:01.000Z",
       "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/1c872e9d-d9cc-4657-ac5d-b049710d4d09.jpeg?io=1&width=1000",
+      "image": "https://akamai.vgc.no/v2/images/d57cea4e-9a3d-3afb-87fb-232cff5c24e9?format=auto&w=1000&s=d8f148d52efe09a96d00f683cabc3797b5c5ad8f",
       "versions": [
         {
-          "id": "dn-586",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Våldsamma protester i Israel – över 40 poliser skadade",
-          "summary": "45 demonstranter har gripits och över 40 poliser har skadats under våldsamma protester i Israel, rapporterar israeliska medier.",
-          "link": "https://www.dn.se/varlden/valdsamma-protester-i-israel-talmannen-omringades/",
-          "date": "2026-12-19T21:04:43.000Z",
+          "id": "svd-257",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Får livstids fängelse i brittiskt ”Pelicot-fall”",
+          "summary": "En brittisk man, som drogade och våldtog sin fru i åratal och bjöd in främlingar att delta i…",
+          "link": "https://www.svd.se/a/qORbog/bjod-in-till-overgrepp-pa-frun-nu-kommer-straffet?utm_medium=rss",
+          "date": "2026-12-21T09:25:30.000Z",
           "paywall": true
         },
         {
-          "id": "expressen-578",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Stora demonstrationer i Israel – Netanyahu uppmanar till kamp",
-          "summary": "Tusentals regeringskritiska demonstranter har intagit Tel Avivs gator. De anklagar den nya regeringen för att vara en ”terrorregering”. – Fortsätt kämpa, säger Benjamin Netanyahu till demonstranterna.",
-          "link": "https://www.expressen.se/nyheter/varlden/stora-demonstrationer-i-israel-netanyahu-uppmanar-till-kamp/",
-          "date": "2026-12-19T22:36:03.000Z",
+          "id": "ekot-154",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Brittisk man lät andra män våldta sin fru – döms till livstid",
+          "summary": "Brittiske Philip Young döms till livstids fängelse för att ha drogat och våldtagit sin fru under 13 års tid, och för att ha låtit andra män delta i övergreppen. Fallet har fått stor uppmärksamhet i Storbritannien.",
+          "link": "https://www.sverigesradio.se/artikel/9369454",
+          "date": "2026-12-21T14:48:00.000Z",
           "paywall": false
         },
         {
-          "id": "aftonbladet-567",
+          "id": "svt-utrikes-153",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Philip Young döms till livstids fängelse för övergrepp – jämförs med Pelicot",
+          "summary": "En tidigare brittisk lokalpolitiker drogade och våldtog sin fru i åratal – och bjöd in främlingar att delta. Nu döms han till livstids fängelse. – Tystnad är inget alternativ, säger Joanne Young om övergreppen.",
+          "link": "https://www.svt.se/nyheter/utrikes/bjod-in-till-overgrepp-pa-frun-doms-till-livstid-fangelse",
+          "date": "2026-12-21T14:52:48.000Z",
+          "paywall": false
+        },
+        {
+          "id": "nsk-150",
+          "source": "Norra Skåne",
+          "color": "#6a4c93",
+          "title": "Make får livstids fängelse i brittiskt ”Pelicot-fall”",
+          "summary": "En brittisk man, som drogade och våldtog sin fru i åratal och bjöd in främlingar att delta i övergreppen, döms till livstids fängelse.",
+          "link": "https://www.nsk.se/varlden/make-far-livstids-fangelse-i-brittiskt-pelicot-fall/",
+          "date": "2026-12-21T14:59:05.000Z",
+          "paywall": true,
+          "alsoAt": [
+            "Kristianstadsbladet"
+          ]
+        },
+        {
+          "id": "dn-137",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Man får livstid för våldtäkter på hustrun i brittiskt ”Pelicot-fall”",
+          "summary": "Philip Young drogade sin fru Joanne under 14 års tid, utsatte henne för övergrepp och lät andra män våldföra sig på henne. Nu döms den tidigare lokalpolitikern till livstids fängelse i vad som beskrivs som ett brittiskt ”Pelicot-fall”.",
+          "link": "https://www.dn.se/varlden/man-far-livstid-for-valdtakter-pa-hustrun-i-brittiskt-pelicot-fall/",
+          "date": "2026-12-21T15:59:01.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-52",
+      "sources": 4,
+      "latest": "2026-12-21T20:49:43.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/595479e0-4995-4ac6-bf48-64bde8dd5eb7.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-109",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Årets kortaste dag: ”Nu går vi mot ljusare tider”",
+          "summary": "Idag är det vintersolstånd, när dagen är som kortast och natten är som längst. ”Man vet att det sker och då kommer det där hoppet, nu går vi mot ljusare tider”, säger julgransförsäljaren Mats Persson.",
+          "link": "https://www.sverigesradio.se/artikel/9369554",
+          "date": "2026-12-21T17:54:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-52",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Årets mörkaste dag är här",
+          "summary": "Vintersolstånd",
+          "link": "https://tv.aftonbladet.se/video/412852/arets-moerkaste-dag-aer-haer?utm_medium=rss",
+          "date": "2026-12-21T20:21:21.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-45",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Nu vänder det mot ljusare tider",
+          "summary": "Vintersolståndet här",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=89a017a1-0a1a-4721-9aec-81c94fdd41c6",
+          "date": "2026-12-21T20:49:11.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-inrikes-44",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Årets mörkaste dag – nu blir det ljusare",
+          "summary": "På måndagskvällen inträffar vintersolståndet. Nu går vi mot ljusare tider.",
+          "link": "https://www.svt.se/nyheter/inrikes/arets-morkaste-dag-nu-blir-det-ljusare",
+          "date": "2026-12-21T20:49:43.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-201",
+      "sources": 4,
+      "latest": "2026-12-21T17:55:59.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/5dc739b2-6354-3a32-b596-7afde123ba90?format=auto&w=1000&s=0cf05e2f11b893b0c328ba7ffc988650306cb520",
+      "versions": [
+        {
+          "id": "aftonbladet-201",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Grov våldtäkt utreds efter kryptorån – en anhållen",
+          "summary": "En person har anhållits efter kryptorånet i Tyresö förra veckan, uppger åklagaren.",
+          "link": "https://www.aftonbladet.se/nyheter/a/Lo1Lm9/en-misstankt-efter-kryptoranet-i-tyreso?utm_medium=rss",
+          "date": "2026-12-21T12:24:21.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-202",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Grov våldtäkt utreds efter kryptorån",
+          "summary": "En man har anhållits misstänkt för grovt rån och grov våldtäkt efter kryptorånet i Tyresö förra…",
+          "link": "https://www.svd.se/a/Wmqdxa/en-misstankt-efter-kryptoranet-i-tyreso?utm_medium=rss",
+          "date": "2026-12-21T12:24:21.000Z",
+          "paywall": true
+        },
+        {
+          "id": "dn-176",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Man anhållen efter kryptorån – misstänks för grov våldtäkt",
+          "summary": "En man har anhållits på sannolika skäl misstänkt för grovt rån och grov våldtäkt efter kryptorånet i Tyresö förra veckan.",
+          "link": "https://www.dn.se/sverige/man-anhallen-efter-kryptoran-misstanks-for-grov-valdtakt/",
+          "date": "2026-12-21T13:50:27.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-107",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Misstanken: Grovt rån och dubbel grov våldtäkt",
+          "summary": "Ett par i 60-årsåldern skadades allvarligt när de rånades i sitt hem i Tyresö. Nu har en 18-åring begärts häktad misstänkt för grovt rån – och två fall av grov våldtäkt.",
+          "link": "https://www.expressen.se/nyheter/sverige/misstanken-grovt-ran--och-dubbel-grov-valdtakt/",
+          "date": "2026-12-21T17:55:59.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-232",
+      "sources": 4,
+      "latest": "2026-12-21T16:17:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/5680af9e-7114-38f4-9541-41a97bd046fd?format=auto&w=1000&s=43cba2790f45a755b8e84c16e55546422726c3fb",
+      "versions": [
+        {
+          "id": "aftonbladet-232",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Tidigare premiärminister gripen i Serbien",
+          "summary": "Serbiens tidigare premiärminister och åtta andra har gripits misstänkta för korruption.",
+          "link": "https://www.aftonbladet.se/nyheter/a/2v3K3v/tidigare-premiarminister-gripen-i-serbien?utm_medium=rss",
+          "date": "2026-12-21T10:43:08.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-233",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Serbiens tidigare premiärminister gripen",
+          "summary": "Serbiens tidigare premiärminister och åtta andra har gripits misstänkta för korruption.",
+          "link": "https://www.svd.se/a/Br3d3G/tidigare-premiarminister-gripen-i-serbien?utm_medium=rss",
+          "date": "2026-12-21T10:43:08.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-230",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Serbiens ex-premiärminister gripen",
+          "summary": "Greps med åtta andra • Serbiske politikern misstänks för maktmissbruk",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=564042d0-274a-44b4-a081-e48f5a75001e",
+          "date": "2026-12-21T10:47:17.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-129",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Serbiens tidigare premiärminister gripen misstänkt för korruption",
+          "summary": "Serbiens tidigare premiärminister Milos Vucevic har gripit misstänkt för korruption under sin tid som borgmästare i Novi Sad, Serbiens näst största stad. Totalt har nio personer frihetsberövats misstänkta för bland annat maktmissbruk, skattebrott och penningtvätt.",
+          "link": "https://www.sverigesradio.se/artikel/9369544",
+          "date": "2026-12-21T16:17:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-358",
+      "sources": 4,
+      "latest": "2026-12-21T08:44:00.000Z",
+      "category": "Sverige",
+      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81364",
+      "versions": [
+        {
+          "id": "svd-360",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Ung person allvarligt skadad efter explosion",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81364&utm_medium=rss",
+          "date": "2026-12-20T19:34:10.000Z",
+          "paywall": true
+        },
+        {
+          "id": "aftonbladet-358",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Ung person allvarligt skadad i explosion",
+          "summary": "En ung person har skadats allvarligt i en explosion utanför Norrtälje, skriver polisen på sin sajt.",
+          "link": "https://www.aftonbladet.se/nyheter/a/Wmqe2r/ung-person-allvarligt-skadad-i-explosion?utm_medium=rss",
+          "date": "2026-12-20T19:44:04.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "expressen-343",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Explosion i Norrtälje – barn allvarligt skadat",
+          "summary": "En person i yngre tonåren har skadats allvarligt efter en explosion på Väddö i Norrtälje. Enligt polisen har personen hanterat pyroteknik. – Den här personen har fått skador på olika delar av kroppen, säger Mats Eriksson, polisens presstalesperson.",
+          "link": "https://www.expressen.se/nyheter/sverige/explosion-i-norrtalje-barn-allvarligt-skadat/",
+          "date": "2026-12-20T21:58:53.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-261",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Ung person skadad i explosion – pyroteknik bakom",
+          "summary": "En person i yngre tonåren skadades allvarligt i en explosion på Väddö utanför Norrtälje på söndagskvällen. Personen hade hanterat pyrotekniska ämnen, enligt Ami Hedenborg, presstalesperson vid polisen i region Stockholm.",
+          "link": "https://www.sverigesradio.se/artikel/9369003",
+          "date": "2026-12-21T08:44:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-ekot-262",
+      "sources": 3,
+      "latest": "2026-12-22T00:39:58.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/b2f0d1b9-60f9-4469-ae52-9440bbce7a81.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-262",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Open AI avbryter experiment – AI-modeller satte egna mål",
+          "summary": "Chat GPT-ägaren Open AI avbryter ett internt experiment efter att företagets AI-modeller börjat sätta upp egna mål och runda vissa säkerhetsrutiner, skriver Reuters. En anställd programmerade agenterna felaktigt ock kringgick vissa av företagets säkerhetsrutiner, enligt AFP.",
+          "link": "https://www.sverigesradio.se/artikel/9368993",
+          "date": "2026-12-21T08:39:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-inrikes-75",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Expertens varning: Har inte tekniker för att träna AI-agenter så att de lyder",
+          "summary": "Chat GPT-ägaren Open AI avbryter ett experiment efter att företagets AI-modeller börjat sätta upp egna mål och runda säkerhetsrutiner. Professor i cybersäkerhet på KTH, Pontus Johnson, varnar för större risker när modellerna blir smartare. – Vi har inte tekniker för att träna agenter så att de lyder oss.",
+          "link": "https://www.svt.se/nyheter/inrikes/open-ai-stoppar-projekt-bjod-in-till-brollop",
+          "date": "2026-12-21T19:14:28.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-10",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Open AI lanserar nytt program – för vissa",
+          "summary": "Chat GPT-ägaren Open AI har lanserat ett nytt program vid namn Voyager med nya, mer avancerade…",
+          "link": "https://www.svd.se/a/Br3n99/nytt-open-ai-program-for-vissa?utm_medium=rss",
+          "date": "2026-12-22T00:39:58.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-198",
+      "sources": 3,
+      "latest": "2026-12-21T19:57:34.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/ae930e5f-2e7d-3ac1-b8e0-9aa55fc9dae3?format=auto&w=1000&s=0df7bc93ec280a8a1a1245caa5cc1f73df981469",
+      "versions": [
+        {
+          "id": "aftonbladet-198",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Källor: Tidigare arméchef gripen för hamnexplosion",
+          "summary": "Libanons tidigare arméchef har gripits för kopplingar till en förödande explosion i Beiruts hamn år…",
+          "link": "https://www.aftonbladet.se/nyheter/a/dJmPpj/kallor-tidigare-armechef-gripen-for-hamnexplosion?utm_medium=rss",
+          "date": "2026-12-21T12:38:11.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-70",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Tidigare arméchef gripen för hamnexplosionen i Beirut",
+          "summary": "Drygt sex år efter den stora explosionen i Beiruts hamn har domaren som utreder katastrofen nu väckt åtal. Bland dem som greps under måndagen finns en tidigare arméchef och flera tidigare underrättelsechefer. I augusti 2020 exploderade hundratals ton ammoniumnitrat i Beiruts hamn.",
+          "link": "https://www.sverigesradio.se/artikel/9369637",
+          "date": "2026-12-21T19:31:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-utrikes-60",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Tidigare premiärminister eftersöks för hamnexplosion",
+          "summary": "En arresteringsorder har utfärdats mot den före detta premiärministern Hassan Diab för kopplingar till en förödande explosion i Beiruts hamn år 2020, uppger källor för flera medier. En tidigare arméchef har gripits.",
+          "link": "https://www.svt.se/nyheter/utrikes/tidigare-premiarminister-eftersoks-for-hamnexplosion",
+          "date": "2026-12-21T19:57:34.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-346",
+      "sources": 3,
+      "latest": "2026-12-21T04:10:58.000Z",
+      "category": "Sport",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.59/0.37/0a48df5f10e8862b4431d6da043267cefa040d5ff0c6323d2044b5bd0ddf2c8a",
+      "versions": [
+        {
+          "id": "svt-sport-380",
+          "source": "SVT Sport",
+          "color": "#1a1a1a",
+          "title": "Manchester United sist i Premier League efter förlust mot Arsenal",
+          "summary": "Att det går dåligt för Manchester United är ingen nyhet. Men nu är de sämst av alla. Efter 3–2-förlusten mot Arsenal ligger storklubben sist i Premier League.",
+          "link": "https://www.svt.se/sport/fotboll/manchester-united-sist-i-premier-league",
+          "date": "2026-12-20T18:24:49.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-346",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Manchester Uniteds mardröm: Firar jul som jumbo",
+          "summary": "Manchester United-supportrarna fick en oönskad tidig julklapp. Den forna storklubben är jumbo i Premier League efter 2–3 borta mot serieledaren Arsenal.",
+          "link": "https://www.dn.se/sport/manchester-uniteds-mardrom-firar-jul-som-jumbo/",
+          "date": "2026-12-20T20:59:34.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svd-311",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Uniteds mardröm: Firar jul som jumbo",
+          "summary": "Manchester United-supportrarna fick en oönskad tidig julklapp. Den forna storklubben är jumbo i…",
+          "link": "https://www.svd.se/a/M51p4r/manchester-uniteds-mardrom-firar-jul-som-jumbo?utm_medium=rss",
+          "date": "2026-12-21T04:10:58.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-458",
+      "sources": 3,
+      "latest": "2026-12-20T14:46:30.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/4b7b81ce-2911-392c-a786-8d27323a2d1e?format=auto&w=1000&s=d7ebfae9027bcd7923146405e8e489650fa7a7eb",
+      "versions": [
+        {
+          "id": "aftonbladet-458",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Trump: Vi har lämnat in en rapport om valfusk",
+          "summary": "USA:s president Donald Trump säger att han har skickat in en rapport om valfusk.",
+          "link": "https://www.aftonbladet.se/nyheter/a/Pvye37/trump-vi-har-lamnat-in-en-rapport-om-valfusk?utm_medium=rss",
+          "date": "2026-12-20T12:42:01.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-455",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Donald Trump: Har lämnat in rapport om valfusk",
+          "summary": "USA:s president Donald Trump uppger att han har skickat in en rapport gällande valfusk. ”Vi har i god tid lämnat in en rapport om valfusk och utländsk inblandning i valet. Den är både omfattande och mycket korrekt”, skriver presidenten på sociala medieplattformen Truth Social.",
+          "link": "https://www.sverigesradio.se/artikel/9368801",
+          "date": "2026-12-20T12:54:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-437",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Hävdar valfusk",
+          "summary": "Har lämnat ”detaljerad” rapport",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=76297290-98e2-48b8-b22d-81b958c5a73a",
+          "date": "2026-12-20T14:46:30.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-499",
+      "sources": 3,
+      "latest": "2026-12-20T10:06:47.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/e295c0b6-96a4-33c4-bdce-9b83cf28e2ce?format=auto&w=1000&s=1be224ea0509bc15f2cdeb41c5b1510a652b02e7",
+      "versions": [
+        {
+          "id": "aftonbladet-499",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Statsministern i sitt jultal: ”En svår tid”",
+          "summary": "Statsminister Ulf Kristersson (M) påminner i sitt jultal om det allvarliga säkerhetsläget – med…",
+          "link": "https://www.aftonbladet.se/nyheter/a/4EzVpV/statsministern-i-sitt-jultal-en-svar-tid?utm_medium=rss",
+          "date": "2026-12-20T09:06:16.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-491",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Statsministern håller jultal",
+          "summary": "Kristersson talar till nationen",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=90f7692b-155f-44d5-926e-5f25027f0cc3",
+          "date": "2026-12-20T09:35:04.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-484",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Ulf Kristersson håller jultal: ”En svår tid”",
+          "summary": "Krig, hybridattacker och stigande elpriser. I sitt jultal beskriver statsminister Ulf Kristersson oroligheterna i världen och hur de påverkar svenskarna. – Internationellt är det en svår tid, säger han.",
+          "link": "https://www.dn.se/sverige/ulf-kristersson-haller-jultal-en-svar-tid/",
+          "date": "2026-12-20T10:06:47.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-589",
+      "sources": 3,
+      "latest": "2026-12-20T08:51:59.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/e5e23de1-4ce9-33da-9aa7-5d189660c537?format=auto&w=1000&s=a99d61b4f05bc82c453e9bea4d9366de6c2ef278",
+      "versions": [
+        {
+          "id": "aftonbladet-589",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Över 40 gripna i våldsamma protester i Israel",
@@ -39,7 +475,7 @@
           "paywall": false
         },
         {
-          "id": "svd-566",
+          "id": "svd-588",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Här spårar protesterna ur – sjöng ”död åt araber”",
@@ -49,17 +485,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-563",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Våldsamma protester i Israel mot nya regeringen",
-          "summary": "Den regeringskritiska demonstrationen i Tel Aviv i lördags urartade i våldsamma sammandrabbningar. Flera poliser skadades och ett stort antal demonstranter greps, enligt israelisk polis. Tusentals anhängare till högern och ytterhögern protesterade mot den nya regeringens beroende av stöd från arabiska partier.",
-          "link": "https://www.sverigesradio.se/artikel/9368707",
-          "date": "2026-12-20T01:11:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "nsk-482",
+          "id": "nsk-504",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Våldsam protest i Israel – över 40 poliser skadade",
@@ -74,470 +500,76 @@
       ]
     },
     {
-      "id": "k-dn-115",
-      "sources": 5,
-      "latest": "2026-12-21T15:59:01.000Z",
+      "id": "k-aftonbladet-6",
+      "sources": 2,
+      "latest": "2026-12-22T03:03:00.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/d57cea4e-9a3d-3afb-87fb-232cff5c24e9?format=auto&w=1000&s=d8f148d52efe09a96d00f683cabc3797b5c5ad8f",
+      "image": "https://akamai.vgc.no/v2/images/1e4ddca7-489f-3d9e-8556-51f95ffc07e3?format=auto&w=1000&s=f00b11dedf6b07533f05078b6dea47702f5e9df1",
       "versions": [
         {
-          "id": "svd-235",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Får livstids fängelse i brittiskt ”Pelicot-fall”",
-          "summary": "En brittisk man, som drogade och våldtog sin fru i åratal och bjöd in främlingar att delta i…",
-          "link": "https://www.svd.se/a/qORbog/bjod-in-till-overgrepp-pa-frun-nu-kommer-straffet?utm_medium=rss",
-          "date": "2026-12-21T09:25:30.000Z",
-          "paywall": true
+          "id": "aftonbladet-6",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Järvstammen ökar i Sverige",
+          "summary": "Järvpopulationen i Sverige är stabil och ser ut att öka, visar 2026 års inventering som…",
+          "link": "https://www.aftonbladet.se/nyheter/a/aGWkR2/jarvstammen-okar-i-sverige?utm_medium=rss",
+          "date": "2026-12-22T02:08:13.000Z",
+          "paywall": false
         },
         {
-          "id": "ekot-132",
+          "id": "ekot-2",
           "source": "Ekot",
           "color": "#1d4e89",
-          "title": "Brittisk man lät andra män våldta sin fru – döms till livstid",
-          "summary": "Brittiske Philip Young döms till livstids fängelse för att ha drogat och våldtagit sin fru under 13 års tid, och för att ha låtit andra män delta i övergreppen. Fallet har fått stor uppmärksamhet i Storbritannien.",
-          "link": "https://www.sverigesradio.se/artikel/9369454",
-          "date": "2026-12-21T14:48:00.000Z",
+          "title": "Den svenska järvstammen ökar",
+          "summary": "Järvpopulationen i Sverige är stabil och ser ut att öka, visar 2026 års inventering som Naturvårdsverket gjort. Årets uppskattning landar på 763 järvar, mot uppskattade 702 individer i fjol.",
+          "link": "https://www.sverigesradio.se/artikel/9369688",
+          "date": "2026-12-22T03:03:00.000Z",
           "paywall": false
-        },
-        {
-          "id": "svt-utrikes-131",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Philip Young döms till livstids fängelse för övergrepp – jämförs med Pelicot",
-          "summary": "En tidigare brittisk lokalpolitiker drogade och våldtog sin fru i åratal – och bjöd in främlingar att delta. Nu döms han till livstids fängelse. – Tystnad är inget alternativ, säger Joanne Young om övergreppen.",
-          "link": "https://www.svt.se/nyheter/utrikes/bjod-in-till-overgrepp-pa-frun-doms-till-livstid-fangelse",
-          "date": "2026-12-21T14:52:48.000Z",
-          "paywall": false
-        },
-        {
-          "id": "nsk-128",
-          "source": "Norra Skåne",
-          "color": "#6a4c93",
-          "title": "Make får livstids fängelse i brittiskt ”Pelicot-fall”",
-          "summary": "En brittisk man, som drogade och våldtog sin fru i åratal och bjöd in främlingar att delta i övergreppen, döms till livstids fängelse.",
-          "link": "https://www.nsk.se/varlden/make-far-livstids-fangelse-i-brittiskt-pelicot-fall/",
-          "date": "2026-12-21T14:59:05.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "dn-115",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Man får livstid för våldtäkter på hustrun i brittiskt ”Pelicot-fall”",
-          "summary": "Philip Young drogade sin fru Joanne under 14 års tid, utsatte henne för övergrepp och lät andra män våldföra sig på henne. Nu döms den tidigare lokalpolitikern till livstids fängelse i vad som beskrivs som ett brittiskt ”Pelicot-fall”.",
-          "link": "https://www.dn.se/varlden/man-far-livstid-for-valdtakter-pa-hustrun-i-brittiskt-pelicot-fall/",
-          "date": "2026-12-21T15:59:01.000Z",
-          "paywall": true
         }
       ]
     },
     {
-      "id": "k-aftonbladet-30",
-      "sources": 4,
-      "latest": "2026-12-21T20:49:43.000Z",
+      "id": "k-ekot-53",
+      "sources": 2,
+      "latest": "2026-12-22T00:03:17.000Z",
       "category": "Sverige",
-      "image": "https://image-api.sr.se/v1/static/AA/83/595479e0-4995-4ac6-bf48-64bde8dd5eb7.jpg?w=1200&h=675&q=75",
+      "image": "https://image-api.sr.se/v1/static/AA/83/3452ab75-b4c8-420d-b72e-093d721e818e.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-87",
+          "id": "ekot-53",
           "source": "Ekot",
           "color": "#1d4e89",
-          "title": "Årets kortaste dag: ”Nu går vi mot ljusare tider”",
-          "summary": "Idag är det vintersolstånd, när dagen är som kortast och natten är som längst. ”Man vet att det sker och då kommer det där hoppet, nu går vi mot ljusare tider”, säger julgransförsäljaren Mats Persson.",
-          "link": "https://www.sverigesradio.se/artikel/9369554",
-          "date": "2026-12-21T17:54:00.000Z",
+          "title": "Suhonen döms för förtal: ”Ber om ursäkt”",
+          "summary": "Den socialdemokratiskt kopplade debattören Daniel Suhonen döms till skadestånd för förtal mot SD-toppen Gustav Gellerbrandts sambo. Daniel Suhonen fälls i en så kallad tredskodom, vilket innebär att den som har stämts inte har svarat rätten.",
+          "link": "https://www.sverigesradio.se/artikel/9369656",
+          "date": "2026-12-21T20:21:00.000Z",
           "paywall": false
         },
         {
-          "id": "aftonbladet-30",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Årets mörkaste dag är här",
-          "summary": "Vintersolstånd",
-          "link": "https://tv.aftonbladet.se/video/412852/arets-moerkaste-dag-aer-haer?utm_medium=rss",
-          "date": "2026-12-21T20:21:21.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-23",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Nu vänder det mot ljusare tider",
-          "summary": "Vintersolståndet här",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=89a017a1-0a1a-4721-9aec-81c94fdd41c6",
-          "date": "2026-12-21T20:49:11.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-inrikes-22",
+          "id": "svt-inrikes-12",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
-          "title": "Årets mörkaste dag – nu blir det ljusare",
-          "summary": "På måndagskvällen inträffar vintersolståndet. Nu går vi mot ljusare tider.",
-          "link": "https://www.svt.se/nyheter/inrikes/arets-morkaste-dag-nu-blir-det-ljusare",
-          "date": "2026-12-21T20:49:43.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-179",
-      "sources": 4,
-      "latest": "2026-12-21T17:55:59.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/5dc739b2-6354-3a32-b596-7afde123ba90?format=auto&w=1000&s=0cf05e2f11b893b0c328ba7ffc988650306cb520",
-      "versions": [
-        {
-          "id": "aftonbladet-179",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Grov våldtäkt utreds efter kryptorån – en anhållen",
-          "summary": "En person har anhållits efter kryptorånet i Tyresö förra veckan, uppger åklagaren.",
-          "link": "https://www.aftonbladet.se/nyheter/a/Lo1Lm9/en-misstankt-efter-kryptoranet-i-tyreso?utm_medium=rss",
-          "date": "2026-12-21T12:24:21.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-180",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Grov våldtäkt utreds efter kryptorån",
-          "summary": "En man har anhållits misstänkt för grovt rån och grov våldtäkt efter kryptorånet i Tyresö förra…",
-          "link": "https://www.svd.se/a/Wmqdxa/en-misstankt-efter-kryptoranet-i-tyreso?utm_medium=rss",
-          "date": "2026-12-21T12:24:21.000Z",
-          "paywall": true
-        },
-        {
-          "id": "dn-154",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Man anhållen efter kryptorån – misstänks för grov våldtäkt",
-          "summary": "En man har anhållits på sannolika skäl misstänkt för grovt rån och grov våldtäkt efter kryptorånet i Tyresö förra veckan.",
-          "link": "https://www.dn.se/sverige/man-anhallen-efter-kryptoran-misstanks-for-grov-valdtakt/",
-          "date": "2026-12-21T13:50:27.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-85",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Misstanken: Grovt rån och dubbel grov våldtäkt",
-          "summary": "Ett par i 60-årsåldern skadades allvarligt när de rånades i sitt hem i Tyresö. Nu har en 18-åring begärts häktad misstänkt för grovt rån – och två fall av grov våldtäkt.",
-          "link": "https://www.expressen.se/nyheter/sverige/misstanken-grovt-ran--och-dubbel-grov-valdtakt/",
-          "date": "2026-12-21T17:55:59.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-210",
-      "sources": 4,
-      "latest": "2026-12-21T16:17:00.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/5680af9e-7114-38f4-9541-41a97bd046fd?format=auto&w=1000&s=43cba2790f45a755b8e84c16e55546422726c3fb",
-      "versions": [
-        {
-          "id": "aftonbladet-210",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Tidigare premiärminister gripen i Serbien",
-          "summary": "Serbiens tidigare premiärminister och åtta andra har gripits misstänkta för korruption.",
-          "link": "https://www.aftonbladet.se/nyheter/a/2v3K3v/tidigare-premiarminister-gripen-i-serbien?utm_medium=rss",
-          "date": "2026-12-21T10:43:08.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-211",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Serbiens tidigare premiärminister gripen",
-          "summary": "Serbiens tidigare premiärminister och åtta andra har gripits misstänkta för korruption.",
-          "link": "https://www.svd.se/a/Br3d3G/tidigare-premiarminister-gripen-i-serbien?utm_medium=rss",
-          "date": "2026-12-21T10:43:08.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-208",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Serbiens ex-premiärminister gripen",
-          "summary": "Greps med åtta andra • Serbiske politikern misstänks för maktmissbruk",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=564042d0-274a-44b4-a081-e48f5a75001e",
-          "date": "2026-12-21T10:47:17.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-107",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Serbiens tidigare premiärminister gripen misstänkt för korruption",
-          "summary": "Serbiens tidigare premiärminister Milos Vucevic har gripit misstänkt för korruption under sin tid som borgmästare i Novi Sad, Serbiens näst största stad. Totalt har nio personer frihetsberövats misstänkta för bland annat maktmissbruk, skattebrott och penningtvätt.",
-          "link": "https://www.sverigesradio.se/artikel/9369544",
-          "date": "2026-12-21T16:17:00.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-336",
-      "sources": 4,
-      "latest": "2026-12-21T08:44:00.000Z",
-      "category": "Sverige",
-      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81364",
-      "versions": [
-        {
-          "id": "svd-338",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Ung person allvarligt skadad efter explosion",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81364&utm_medium=rss",
-          "date": "2026-12-20T19:34:10.000Z",
-          "paywall": true
-        },
-        {
-          "id": "aftonbladet-336",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Ung person allvarligt skadad i explosion",
-          "summary": "En ung person har skadats allvarligt i en explosion utanför Norrtälje, skriver polisen på sin sajt.",
-          "link": "https://www.aftonbladet.se/nyheter/a/Wmqe2r/ung-person-allvarligt-skadad-i-explosion?utm_medium=rss",
-          "date": "2026-12-20T19:44:04.000Z",
+          "title": "S-profilen döms för förtal",
+          "summary": "S-debattören Daniel Suhonen, chef för tankesmedjan Katalys, döms för förtal av SD:s topptjänsteman Gustav Gellerbrants sambo, rapporterar Sveriges Radio Ekot.",
+          "link": "https://www.svt.se/nyheter/inrikes/s-profilen-doms-for-fortal",
+          "date": "2026-12-22T00:03:17.000Z",
           "paywall": false,
           "alsoAt": [
+            "Aftonbladet",
             "SvD"
           ]
-        },
-        {
-          "id": "expressen-321",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Explosion i Norrtälje – barn allvarligt skadat",
-          "summary": "En person i yngre tonåren har skadats allvarligt efter en explosion på Väddö i Norrtälje. Enligt polisen har personen hanterat pyroteknik. – Den här personen har fått skador på olika delar av kroppen, säger Mats Eriksson, polisens presstalesperson.",
-          "link": "https://www.expressen.se/nyheter/sverige/explosion-i-norrtalje-barn-allvarligt-skadat/",
-          "date": "2026-12-20T21:58:53.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-239",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Ung person skadad i explosion – pyroteknik bakom",
-          "summary": "En person i yngre tonåren skadades allvarligt i en explosion på Väddö utanför Norrtälje på söndagskvällen. Personen hade hanterat pyrotekniska ämnen, enligt Ami Hedenborg, presstalesperson vid polisen i region Stockholm.",
-          "link": "https://www.sverigesradio.se/artikel/9369003",
-          "date": "2026-12-21T08:44:00.000Z",
-          "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-176",
-      "sources": 3,
-      "latest": "2026-12-21T19:57:34.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/ae930e5f-2e7d-3ac1-b8e0-9aa55fc9dae3?format=auto&w=1000&s=0df7bc93ec280a8a1a1245caa5cc1f73df981469",
-      "versions": [
-        {
-          "id": "aftonbladet-176",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Källor: Tidigare arméchef gripen för hamnexplosion",
-          "summary": "Libanons tidigare arméchef har gripits för kopplingar till en förödande explosion i Beiruts hamn år…",
-          "link": "https://www.aftonbladet.se/nyheter/a/dJmPpj/kallor-tidigare-armechef-gripen-for-hamnexplosion?utm_medium=rss",
-          "date": "2026-12-21T12:38:11.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-48",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Tidigare arméchef gripen för hamnexplosionen i Beirut",
-          "summary": "Drygt sex år efter den stora explosionen i Beiruts hamn har domaren som utreder katastrofen nu väckt åtal. Bland dem som greps under måndagen finns en tidigare arméchef och flera tidigare underrättelsechefer. I augusti 2020 exploderade hundratals ton ammoniumnitrat i Beiruts hamn.",
-          "link": "https://www.sverigesradio.se/artikel/9369637",
-          "date": "2026-12-21T19:31:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-utrikes-38",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Tidigare premiärminister eftersöks för hamnexplosion",
-          "summary": "En arresteringsorder har utfärdats mot den före detta premiärministern Hassan Diab för kopplingar till en förödande explosion i Beiruts hamn år 2020, uppger källor för flera medier. En tidigare arméchef har gripits.",
-          "link": "https://www.svt.se/nyheter/utrikes/tidigare-premiarminister-eftersoks-for-hamnexplosion",
-          "date": "2026-12-21T19:57:34.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-324",
-      "sources": 3,
-      "latest": "2026-12-21T04:10:58.000Z",
-      "category": "Sport",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.59/0.37/0a48df5f10e8862b4431d6da043267cefa040d5ff0c6323d2044b5bd0ddf2c8a",
-      "versions": [
-        {
-          "id": "svt-sport-358",
-          "source": "SVT Sport",
-          "color": "#1a1a1a",
-          "title": "Manchester United sist i Premier League efter förlust mot Arsenal",
-          "summary": "Att det går dåligt för Manchester United är ingen nyhet. Men nu är de sämst av alla. Efter 3–2-förlusten mot Arsenal ligger storklubben sist i Premier League.",
-          "link": "https://www.svt.se/sport/fotboll/manchester-united-sist-i-premier-league",
-          "date": "2026-12-20T18:24:49.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-324",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Manchester Uniteds mardröm: Firar jul som jumbo",
-          "summary": "Manchester United-supportrarna fick en oönskad tidig julklapp. Den forna storklubben är jumbo i Premier League efter 2–3 borta mot serieledaren Arsenal.",
-          "link": "https://www.dn.se/sport/manchester-uniteds-mardrom-firar-jul-som-jumbo/",
-          "date": "2026-12-20T20:59:34.000Z",
-          "paywall": true
-        },
-        {
-          "id": "svd-289",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Uniteds mardröm: Firar jul som jumbo",
-          "summary": "Manchester United-supportrarna fick en oönskad tidig julklapp. Den forna storklubben är jumbo i…",
-          "link": "https://www.svd.se/a/M51p4r/manchester-uniteds-mardrom-firar-jul-som-jumbo?utm_medium=rss",
-          "date": "2026-12-21T04:10:58.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-436",
-      "sources": 3,
-      "latest": "2026-12-20T14:46:30.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/4b7b81ce-2911-392c-a786-8d27323a2d1e?format=auto&w=1000&s=d7ebfae9027bcd7923146405e8e489650fa7a7eb",
-      "versions": [
-        {
-          "id": "aftonbladet-436",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Trump: Vi har lämnat in en rapport om valfusk",
-          "summary": "USA:s president Donald Trump säger att han har skickat in en rapport om valfusk.",
-          "link": "https://www.aftonbladet.se/nyheter/a/Pvye37/trump-vi-har-lamnat-in-en-rapport-om-valfusk?utm_medium=rss",
-          "date": "2026-12-20T12:42:01.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-433",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Donald Trump: Har lämnat in rapport om valfusk",
-          "summary": "USA:s president Donald Trump uppger att han har skickat in en rapport gällande valfusk. ”Vi har i god tid lämnat in en rapport om valfusk och utländsk inblandning i valet. Den är både omfattande och mycket korrekt”, skriver presidenten på sociala medieplattformen Truth Social.",
-          "link": "https://www.sverigesradio.se/artikel/9368801",
-          "date": "2026-12-20T12:54:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-415",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Hävdar valfusk",
-          "summary": "Har lämnat ”detaljerad” rapport",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=76297290-98e2-48b8-b22d-81b958c5a73a",
-          "date": "2026-12-20T14:46:30.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-477",
-      "sources": 3,
-      "latest": "2026-12-20T10:06:47.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/e295c0b6-96a4-33c4-bdce-9b83cf28e2ce?format=auto&w=1000&s=1be224ea0509bc15f2cdeb41c5b1510a652b02e7",
-      "versions": [
-        {
-          "id": "aftonbladet-477",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Statsministern i sitt jultal: ”En svår tid”",
-          "summary": "Statsminister Ulf Kristersson (M) påminner i sitt jultal om det allvarliga säkerhetsläget – med…",
-          "link": "https://www.aftonbladet.se/nyheter/a/4EzVpV/statsministern-i-sitt-jultal-en-svar-tid?utm_medium=rss",
-          "date": "2026-12-20T09:06:16.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-469",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Statsministern håller jultal",
-          "summary": "Kristersson talar till nationen",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=90f7692b-155f-44d5-926e-5f25027f0cc3",
-          "date": "2026-12-20T09:35:04.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-462",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Ulf Kristersson håller jultal: ”En svår tid”",
-          "summary": "Krig, hybridattacker och stigande elpriser. I sitt jultal beskriver statsminister Ulf Kristersson oroligheterna i världen och hur de påverkar svenskarna. – Internationellt är det en svår tid, säger han.",
-          "link": "https://www.dn.se/sverige/ulf-kristersson-haller-jultal-en-svar-tid/",
-          "date": "2026-12-20T10:06:47.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-556",
-      "sources": 3,
-      "latest": "2026-12-20T03:08:40.000Z",
-      "category": "Världen",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/024c8afd4db2d28b499101659d05cbe8b92681f70a0ca70f73d28533b512406b",
-      "versions": [
-        {
-          "id": "svt-utrikes-598",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Flera döda i israeliska attacker i Gaza",
-          "summary": "Elva personer dödades i israeliska attacker i Gaza på lördagen, däribland en kvinna och en tonårig flicka.",
-          "link": "https://www.svt.se/nyheter/utrikes/atta-doda-i-israeliska-attacker-i-gaza",
-          "date": "2026-12-19T19:58:25.000Z",
-          "paywall": false
-        },
-        {
-          "id": "ekot-587",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Åtta döda i israeliska attacker i Gaza på lördagen",
-          "summary": "Åtta personer har dödats i israeliska attacker i Gaza i dag. Bland annat dödades en man och en kvinna i 40-årsåldern samt en tonårig flicka, i en attack mot ett flyktingläger, uppger lokala hälsomyndigheter. Enligt Israels militär riktades attacken mot en Hamasmedlem i området.",
-          "link": "https://www.sverigesradio.se/artikel/9368700",
-          "date": "2026-12-19T20:49:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "aftonbladet-556",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Dödstalet stiger i Gaza: ”Ignorerar vapenvilan”",
-          "summary": "Israeliska styrkor dödade elva personer i Gazaremsan på lördagen, enligt palestinska myndigheter.",
-          "link": "https://www.aftonbladet.se/nyheter/a/yz7GJg/dodssiffran-stiger-i-gaza?utm_medium=rss",
-          "date": "2026-12-20T03:08:40.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-267",
+      "id": "k-aftonbladet-289",
       "sources": 2,
       "latest": "2026-12-21T22:31:11.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/8121f917-2dee-3350-acc6-05f5227bef01?format=auto&w=1000&s=1bb870f3acf3825a376415bd9413ae1504527867",
       "versions": [
         {
-          "id": "aftonbladet-267",
+          "id": "aftonbladet-289",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Expert: Kuba ”svårare nöt att knäcka”",
@@ -552,7 +584,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-0",
+          "id": "svt-utrikes-23",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Experten om uppgifter om att USA kan gå in i Kuba: ”En på fyra”",
@@ -564,14 +596,14 @@
       ]
     },
     {
-      "id": "k-ekot-198",
+      "id": "k-ekot-220",
       "sources": 2,
       "latest": "2026-12-21T20:59:21.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/d83286cc-4cda-436a-a623-c39c2d09b9d9.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-198",
+          "id": "ekot-220",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Grönland förberedde sig för amerikanskt bortförande av Nielsen",
@@ -581,7 +613,7 @@
           "paywall": false
         },
         {
-          "id": "svd-17",
+          "id": "svd-39",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Grönlands hemliga plan under krisen med USA",
@@ -593,14 +625,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-96",
+      "id": "k-aftonbladet-118",
       "sources": 2,
       "latest": "2026-12-21T19:46:55.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/787d942d-f664-3ec2-9651-72eb31723f00?format=auto&w=1000&s=50a8dd6bbfed1c0df2f5331a0e2d9938a8d4f570",
       "versions": [
         {
-          "id": "aftonbladet-96",
+          "id": "aftonbladet-118",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Grav kopplad till Ramses II hittad i Egypten",
@@ -610,7 +642,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-43",
+          "id": "expressen-65",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Grav kopplad till Ramses II hittad",
@@ -622,43 +654,14 @@
       ]
     },
     {
-      "id": "k-ekot-240",
-      "sources": 2,
-      "latest": "2026-12-21T19:14:28.000Z",
-      "category": "Sverige",
-      "image": "https://image-api.sr.se/v1/static/AA/83/b2f0d1b9-60f9-4469-ae52-9440bbce7a81.jpg?w=1200&h=675&q=75",
-      "versions": [
-        {
-          "id": "ekot-240",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Open AI avbryter experiment – AI-modeller satte egna mål",
-          "summary": "Chat GPT-ägaren Open AI avbryter ett internt experiment efter att företagets AI-modeller börjat sätta upp egna mål och runda vissa säkerhetsrutiner, skriver Reuters. En anställd programmerade agenterna felaktigt ock kringgick vissa av företagets säkerhetsrutiner, enligt AFP.",
-          "link": "https://www.sverigesradio.se/artikel/9368993",
-          "date": "2026-12-21T08:39:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svt-inrikes-53",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Expertens varning: Har inte tekniker för att träna AI-agenter så att de lyder",
-          "summary": "Chat GPT-ägaren Open AI avbryter ett experiment efter att företagets AI-modeller börjat sätta upp egna mål och runda säkerhetsrutiner. Professor i cybersäkerhet på KTH, Pontus Johnson, varnar för större risker när modellerna blir smartare. – Vi har inte tekniker för att träna agenter så att de lyder oss.",
-          "link": "https://www.svt.se/nyheter/inrikes/open-ai-stoppar-projekt-bjod-in-till-brollop",
-          "date": "2026-12-21T19:14:28.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-expressen-255",
+      "id": "k-expressen-277",
       "sources": 2,
       "latest": "2026-12-21T15:00:00.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-255",
+          "id": "expressen-277",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Grov misshandel – kvinna till sjukhus",
@@ -668,7 +671,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-127",
+          "id": "nsk-149",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Man misshandlades i Osby – fördes till sjukhus",
@@ -683,14 +686,14 @@
       ]
     },
     {
-      "id": "k-dn-200",
+      "id": "k-dn-222",
       "sources": 2,
       "latest": "2026-12-21T14:58:35.000Z",
       "category": "Sport",
       "image": "https://static.bonniernews.se/ba/ad43d731-e85c-4ee3-891e-4ac8ee998a6d.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-200",
+          "id": "dn-222",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Franska stjärnskottet bad själv om att diskas – förlorade andraplats",
@@ -700,7 +703,7 @@
           "paywall": true
         },
         {
-          "id": "svt-sport-129",
+          "id": "svt-sport-151",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Antoine Azzolin diskar sig själv efter karriärens första pallplats",
@@ -712,14 +715,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-153",
+      "id": "k-aftonbladet-175",
       "sources": 2,
       "latest": "2026-12-21T14:06:18.000Z",
       "category": "Världen",
       "image": "https://aftonbladet.se/monorepo-api/og/j3zXE0.png",
       "versions": [
         {
-          "id": "aftonbladet-153",
+          "id": "aftonbladet-175",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Larm om tiotals döda i ras i guldgruva",
@@ -729,7 +732,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-148",
+          "id": "svt-utrikes-170",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Många döda i ras i guldgruva i Sudan",
@@ -741,14 +744,14 @@
       ]
     },
     {
-      "id": "k-expressen-157",
+      "id": "k-expressen-179",
       "sources": 2,
       "latest": "2026-12-21T13:41:37.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/f537dbf456301c6d1bf9943c51f8c3bff74199e715e4b30d373915f44c6aecf9",
       "versions": [
         {
-          "id": "svt-inrikes-166",
+          "id": "svt-inrikes-188",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Bank-id fungerar igen efter överbelastningsattack",
@@ -763,7 +766,7 @@
           ]
         },
         {
-          "id": "expressen-157",
+          "id": "expressen-179",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Bank-id låg nere – utsatt för överbelastningsattack",
@@ -775,14 +778,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-167",
+      "id": "k-aftonbladet-189",
       "sources": 2,
       "latest": "2026-12-21T13:26:33.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/f61ac4b2-0b2d-38e0-adbb-a703799cc9a9?format=auto&w=1000&s=ec70d0e8304f9b6e30b02a3319dcbd9066f07941",
       "versions": [
         {
-          "id": "aftonbladet-167",
+          "id": "aftonbladet-189",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Uppräkningen av elskatten pausas från februari",
@@ -797,7 +800,7 @@
           ]
         },
         {
-          "id": "svt-inrikes-164",
+          "id": "svt-inrikes-186",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Regeringen vill pausa indexeringen på elskatt",
@@ -809,14 +812,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-513",
+      "id": "k-aftonbladet-535",
       "sources": 2,
       "latest": "2026-12-21T11:22:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/90ec2f87-d057-3310-8b1a-c3d9f81dc3b7?format=auto&w=1000&s=3a9fb175962cef0a2098e89981a509c174b070de",
       "versions": [
         {
-          "id": "aftonbladet-513",
+          "id": "aftonbladet-535",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ryssland: Nya attacker mot Krimbron",
@@ -826,7 +829,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-201",
+          "id": "ekot-223",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Färjor ersätter tågtrafiken mellan Ryssland och Krim",
@@ -838,14 +841,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-405",
+      "id": "k-aftonbladet-427",
       "sources": 2,
       "latest": "2026-12-21T09:41:49.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/20873cf9-34c8-36b6-999c-6e349b0bfc1c?format=auto&w=1000&s=93904caf35c283db5eceb7be5fd06bea470b6d1f",
       "versions": [
         {
-          "id": "aftonbladet-405",
+          "id": "aftonbladet-427",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Frankrike fördömer israeliska bosättningar",
@@ -855,7 +858,7 @@
           "paywall": false
         },
         {
-          "id": "svd-228",
+          "id": "svd-250",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Frankrikes utrikesminister i Gaza – först ut",
@@ -867,14 +870,14 @@
       ]
     },
     {
-      "id": "k-dn-266",
+      "id": "k-dn-288",
       "sources": 2,
       "latest": "2026-12-21T07:13:13.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/9a956992-0a6b-4b1a-90c7-dab775b730c8.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-266",
+          "id": "dn-288",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Rekordmånga barn får obesitasläkemedel",
@@ -884,7 +887,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-247",
+          "id": "svt-inrikes-269",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Rekordmånga barn och unga får obesitasläkemedel",
@@ -896,14 +899,14 @@
       ]
     },
     {
-      "id": "k-ekot-257",
+      "id": "k-ekot-279",
       "sources": 2,
       "latest": "2026-12-21T05:20:00.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.49/0.35/e0f1a9a35e0bfc0210f19aa845255d0dfb33788a5d922f7a2ba324e770905916",
       "versions": [
         {
-          "id": "svt-utrikes-370",
+          "id": "svt-utrikes-392",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Premiärminister Gadi Eisenkot fördömer protestvåld i Israel",
@@ -913,7 +916,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-257",
+          "id": "ekot-279",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Fortsatta protester och växande oro bland Israels araber",
@@ -925,14 +928,14 @@
       ]
     },
     {
-      "id": "k-expressen-282",
+      "id": "k-expressen-304",
       "sources": 2,
       "latest": "2026-12-21T04:45:46.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/da9fe238-ca14-48ae-8576-b679b496dc55.jpeg?crop=2557%2C1435%2Cx0%2Cy52",
       "versions": [
         {
-          "id": "expressen-282",
+          "id": "expressen-304",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Ikoniska artisten Frankie Valli död",
@@ -942,7 +945,7 @@
           "paywall": false
         },
         {
-          "id": "svd-281",
+          "id": "svd-303",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Sångaren Frankie Valli död",
@@ -954,14 +957,14 @@
       ]
     },
     {
-      "id": "k-expressen-302",
+      "id": "k-expressen-324",
       "sources": 2,
       "latest": "2026-12-21T02:57:42.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81355",
       "versions": [
         {
-          "id": "svd-437",
+          "id": "svd-459",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Trump hävdar nytt valfusk",
@@ -971,7 +974,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-302",
+          "id": "expressen-324",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Donald Trump i gång igen – hävdar bevis för valfusk",
@@ -983,14 +986,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-312",
+      "id": "k-aftonbladet-334",
       "sources": 2,
       "latest": "2026-12-21T01:55:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/71a90edd-eb85-34d9-8e42-9cf068262656?format=auto&w=1000&s=1e7c6207b8957d1598dac983709104aff33f0883",
       "versions": [
         {
-          "id": "aftonbladet-312",
+          "id": "aftonbladet-334",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Flera döda i skjutning i Colombia",
@@ -1004,7 +1007,7 @@
           ]
         },
         {
-          "id": "ekot-305",
+          "id": "ekot-327",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Åtta personer döda efter skjutning i Colombia",
@@ -1016,14 +1019,14 @@
       ]
     },
     {
-      "id": "k-ekot-351",
+      "id": "k-ekot-373",
       "sources": 2,
       "latest": "2026-12-20T18:51:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-355",
+          "id": "expressen-377",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Dataläcka hos Ikea",
@@ -1033,7 +1036,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-351",
+          "id": "ekot-373",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Ikea drabbat av dataläcka",
@@ -1045,14 +1048,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-380",
+      "id": "k-aftonbladet-402",
       "sources": 2,
       "latest": "2026-12-20T18:22:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/dbd8fdc5-ba91-37ff-a398-69978fb2b4dc?format=auto&w=1000&s=9babb2c94080dee7efd3ba991cfabd083663217b",
       "versions": [
         {
-          "id": "aftonbladet-380",
+          "id": "aftonbladet-402",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Politiker ”mejlbombas” om elskatten",
@@ -1065,7 +1068,7 @@
           ]
         },
         {
-          "id": "ekot-361",
+          "id": "ekot-383",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Kampanj mot höga elavgifter – politiker får tusentals mejl",
@@ -1077,43 +1080,14 @@
       ]
     },
     {
-      "id": "k-dn-394",
-      "sources": 2,
-      "latest": "2026-12-20T15:39:48.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/5917ed55-a904-44e4-ab9c-f9b8fc788d60.jpeg?crop=2557%2C1436%2Cx0%2Cy0",
-      "versions": [
-        {
-          "id": "expressen-583",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Melania Trumps rasande motangrepp",
-          "summary": "Kongressledamoten Thomas Massie tror att Donald Trump försöker stoppa Epstein-lagen för Melanias skull. Nu går hon till rasande motangrepp mot Massie. ”Lär dig tala sanning”, skriver hon på X .",
-          "link": "https://www.expressen.se/nyheter/varlden/melania-trumps-rasande-motangrepp/",
-          "date": "2026-12-19T21:20:01.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-394",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Melania Trump slår tillbaka: Inget pinsamt i Epsteinfilerna",
-          "summary": "Donald Trump vill dölja något pinsamt om sin fru Melania Trump i Epsteinfilerna, tror republikanen Thomas Massie. Något som tillbakavisas av USA:s första dam. ”Dina anklagelser och antydningar är lögner” skriver hon på X.",
-          "link": "https://www.dn.se/varlden/melania-trump-slar-tillbaka-inget-pinsamt-i-epsteinfilerna/",
-          "date": "2026-12-20T15:39:48.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-dn-ekonomi-410",
+      "id": "k-dn-ekonomi-432",
       "sources": 2,
       "latest": "2026-12-20T15:31:05.000Z",
       "category": "Ekonomi",
       "image": "https://static.bonniernews.se/ba/5cec602c-6332-4d9f-8511-6e388ba60ed4.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-ekonomi-410",
+          "id": "dn-ekonomi-432",
           "source": "DN Ekonomi",
           "color": "#0f4c81",
           "title": "Källor: Serbienfabriken fanns uppsatt på rysk mållista",
@@ -1123,7 +1097,7 @@
           "paywall": true
         },
         {
-          "id": "svd-398",
+          "id": "svd-420",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Uppgifter: Sprängda fabriken fanns på rysk lista",
@@ -1135,14 +1109,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-444",
+      "id": "k-aftonbladet-466",
       "sources": 2,
       "latest": "2026-12-20T15:25:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/ba878d60-49ef-31fd-88d7-3ab621e7def7?format=auto&w=1000&s=1444c4a666d6df041e181d062fd45ca1037787ab",
       "versions": [
         {
-          "id": "aftonbladet-444",
+          "id": "aftonbladet-466",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Libanon: Enorm protest till stöd för Hizbollah",
@@ -1152,7 +1126,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-400",
+          "id": "ekot-422",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Skottlossning vid protester i Libanon – två döda",
@@ -1164,14 +1138,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-535",
+      "id": "k-aftonbladet-557",
       "sources": 2,
       "latest": "2026-12-20T08:40:09.000Z",
       "category": "Världen",
       "image": "https://akamai.vgc.no/v2/images/b51920da-362d-3aa8-8f7a-51f9793ebdaa?format=auto&w=1000&s=7d2ee5055f1f17983ab3d2428f5b0e032057d5f4",
       "versions": [
         {
-          "id": "aftonbladet-535",
+          "id": "aftonbladet-557",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Krismöten i FN – har ingen ny ledare",
@@ -1185,7 +1159,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-486",
+          "id": "svt-utrikes-508",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Efter låsningen – FN väntas tillsätta tillfällig efterträdare",
@@ -1197,14 +1171,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-499",
+      "id": "k-aftonbladet-521",
       "sources": 2,
       "latest": "2026-12-20T07:40:07.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/6e92bfaf-1796-30a9-aba2-024d3f2fc8a8?format=auto&w=1000&s=e3419ca62b53a2fafce38b960893829946d06568",
       "versions": [
         {
-          "id": "aftonbladet-499",
+          "id": "aftonbladet-521",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tre allvarligt skadade i storbråk i Göteborg",
@@ -1214,7 +1188,7 @@
           "paywall": false
         },
         {
-          "id": "svd-498",
+          "id": "svd-520",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Tre allvarligt skadade i storbråk",
@@ -1226,14 +1200,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-502",
+      "id": "k-aftonbladet-524",
       "sources": 2,
       "latest": "2026-12-20T07:00:12.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/9d299c6d-0e41-35a4-bdee-d570d0ae4b35?format=auto&w=1000&s=7d042983fb225e768a1c6be92b1a075cf905a4c4",
       "versions": [
         {
-          "id": "aftonbladet-502",
+          "id": "aftonbladet-524",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Rikspolischefen: Lyckats reducera gängen kraftigt",
@@ -1247,7 +1221,7 @@
           ]
         },
         {
-          "id": "svd-503",
+          "id": "svd-525",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Tydlig gängvändning: ”Kraftigt reducerat”",
@@ -1255,35 +1229,6 @@
           "link": "https://www.svd.se/a/AR3XVE/rikspolischefen-lyckats-reducera-gangen-kraftigt?utm_medium=rss",
           "date": "2026-12-20T07:00:12.000Z",
           "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-596",
-      "sources": 2,
-      "latest": "2026-12-19T20:05:19.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/b0c9708e-1508-3c6d-ba02-7d40314d97be?format=auto&w=1000&s=e414b894538ebabfa398e8d4daa9f1b8c9130eb4",
-      "versions": [
-        {
-          "id": "aftonbladet-596",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Kraftig brand i flerfamiljshus i Halmstad",
-          "summary": "Det brinner kraftigt i ett flerfamiljshus i centrala Halmstad. Ambulans, polis och räddningstjänst…",
-          "link": "https://www.aftonbladet.se/nyheter/a/3B6o5M/kraftig-brand-i-flerfamiljshus-i-halmstad?utm_medium=rss",
-          "date": "2026-12-19T20:02:02.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-594",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Kraftig brand i flerfamiljshus",
-          "summary": "Två förda till sjukhus",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=ad60f312-4ccc-4ebb-a115-77a394dcfd86",
-          "date": "2026-12-19T20:05:19.000Z",
-          "paywall": false
         }
       ]
     }
