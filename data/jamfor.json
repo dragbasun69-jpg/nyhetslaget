@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24T16:29:33.604Z",
+  "updated": "2026-12-24T21:58:42.061Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-369",
+      "id": "k-aftonbladet-420",
       "sources": 4,
       "latest": "2026-12-24T13:17:15.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/07e8fe00-86ba-3d72-bbb5-c21e6de26940?format=auto&w=1000&s=b2e5c297501ddca9a55317aea011959e41fa598b",
       "versions": [
         {
-          "id": "aftonbladet-369",
+          "id": "aftonbladet-420",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Finland har skjutit ned misstänkt drönare",
@@ -19,7 +19,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-368",
+          "id": "ekot-419",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Finland har skjutit ner drönare över Österbotten",
@@ -29,7 +29,7 @@
           "paywall": false
         },
         {
-          "id": "dn-362",
+          "id": "dn-413",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Finland har skjutit ner misstänkt drönare",
@@ -42,7 +42,7 @@
           ]
         },
         {
-          "id": "expressen-33",
+          "id": "expressen-84",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Ryska orden om finska drönaren",
@@ -54,14 +54,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-64",
+      "id": "k-aftonbladet-115",
       "sources": 4,
       "latest": "2026-12-24T11:28:55.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/9d44c70f-0917-4d80-bfa4-4abc647ef59e.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-68",
+          "id": "expressen-119",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Rojavakommittéernas aktion – heilande docka",
@@ -71,7 +71,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-64",
+          "id": "aftonbladet-115",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ringqvistdocka utreds som hets mot folkgrupp",
@@ -84,7 +84,7 @@
           ]
         },
         {
-          "id": "dn-61",
+          "id": "dn-112",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Heilande docka utreds som hets mot folkgrupp",
@@ -94,7 +94,7 @@
           "paywall": true
         },
         {
-          "id": "svt-inrikes-57",
+          "id": "svt-inrikes-108",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Polisen beslagtog skyltdocka – utreder hets mot folkgrupp",
@@ -106,14 +106,14 @@
       ]
     },
     {
-      "id": "k-dn-399",
+      "id": "k-dn-450",
       "sources": 4,
       "latest": "2026-12-23T15:59:00.000Z",
       "category": "Sverige",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.45/0.57/82ac909af1540c00aec28ab1d4759e255ea3b52a8897443c2c1e51943febd9a9?template=jtw2a7",
       "versions": [
         {
-          "id": "svt-utrikes-483",
+          "id": "svt-utrikes-534",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Filmlegendaren Clint Eastwood död – blev 96 år",
@@ -123,7 +123,7 @@
           "paywall": false
         },
         {
-          "id": "svd-475",
+          "id": "svd-526",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Hollywoodlegendaren Clint Eastwood död",
@@ -137,7 +137,7 @@
           ]
         },
         {
-          "id": "dn-399",
+          "id": "dn-450",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Filmsverige om giganten: ”Överraskade med sin mångkunnighet”",
@@ -147,7 +147,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-300",
+          "id": "ekot-351",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "”Min pappa förväxlades ofta med Eastwood”",
@@ -159,66 +159,53 @@
       ]
     },
     {
-      "id": "k-dn-554",
-      "sources": 4,
-      "latest": "2026-12-22T21:48:17.000Z",
+      "id": "k-ekot-53",
+      "sources": 3,
+      "latest": "2026-12-24T20:37:18.000Z",
       "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/9c4527eb-4328-49ec-b6a7-fd926d349c32.jpeg?io=1&width=1000",
+      "image": "https://www.svd.se/monorepo-api/og/ja1n9q.png?pinnedEntry=81502",
       "versions": [
         {
-          "id": "dn-554",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "DN Debatt. ”Gå från 30-stråk till 30-städer för att minska olyckorna”",
-          "summary": "DN DEBATT. Nollvisionen om att ingen ska dö i trafiken måste nu ta nästa steg. Det är dags att sluta se 30 kilometer i timmen som en hastighetsgräns för enskilda gator och börja se den som en utgångspunkt för hela stadsmiljöer, skriver Trafikverkets Roberto Maiorana, rikspolischef Petra Lundh och Lars Lööw på …",
-          "link": "https://www.dn.se/debatt/ga-fran-30-strak-till-30-stader-for-att-minska-olyckorna/",
-          "date": "2026-12-22T19:00:00.000Z",
+          "id": "svd-122",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Ryssland anklagar Ukraina för brott mot vapenvila",
+          "summary": "",
+          "link": "https://www.svd.se/a/ja1n9q/konflikten-mellan-ukraina-och-ryssland-har-ar-senaste-nytt?pinnedEntry=81502&utm_medium=rss",
+          "date": "2026-12-24T09:39:12.000Z",
           "paywall": true
         },
         {
-          "id": "svt-inrikes-542",
-          "source": "SVT Nyheter",
-          "color": "#1a1a1a",
-          "title": "Myndigheter vill sänka farten i städer till 30",
-          "summary": "Inför 30 kilometer i timmen som generell hastighetsgräns i städer, i stället för bara på enstaka stråk. Det föreslår Trafikverket, polisen och Arbetsmiljöverket på DN Debatt.",
-          "link": "https://www.svt.se/nyheter/inrikes/myndigheter-vill-sanka-farten-i-stader-till-30",
-          "date": "2026-12-22T19:35:15.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "Aftonbladet"
-          ]
-        },
-        {
-          "id": "ekot-528",
+          "id": "ekot-53",
           "source": "Ekot",
           "color": "#1d4e89",
-          "title": "Tre myndigheter: Inför generell hastighetsgräns i städer",
-          "summary": "30 kilometer i timmen borde bli en generell hastighetsgräns i städer, i stället för bara på enskilda gator, tycker Trafikverket, polisen och Arbetsmiljöverket. Myndigheterna skriver i en debattartikel i DN att \"många europeiska städer redan har tagit steget”.",
-          "link": "https://www.sverigesradio.se/artikel/9370513",
-          "date": "2026-12-22T20:35:00.000Z",
+          "title": "Både Ryssland och Ukraina anklagas för att bryta mot vapenvila",
+          "summary": "Ryssland och Ukraina anklagar varandra för att bryta mot vapenvilan som trädde i kraft natten till i dag. Fredrik Wadström, Sveriges Radios Rysslandskorrespondent, berättar att det kommit hundratals anklagelser om brott mot vapenvilan men också att inga större attacker rapporterats.",
+          "link": "https://www.sverigesradio.se/artikel/9371403",
+          "date": "2026-12-24T16:15:00.000Z",
           "paywall": false
         },
         {
-          "id": "expressen-510",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Förslaget: Max 30 km/h i svenska städer",
-          "summary": "Polismyndigheten, Trafikverket och Arbetsmiljöverket vill se en generell hastighetsgräns på 30 kilometer i timmen i svenska städer. Syftet är framför allt att skydda fotgängare och cyklister. ”Den potentiella nyttan är stor”, skriver de på DN Debatt.",
-          "link": "https://www.expressen.se/nyheter/sverige/forslaget-max-30-kmh-i-svenska-stader/",
-          "date": "2026-12-22T21:48:17.000Z",
+          "id": "svt-utrikes-11",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Skakig vapenvila i Ukraina – länderna anklagar varandra",
+          "summary": "Vapenvilan som är utlyst mellan Ryssland och Ukraina har börjat skakigt. Båda länder har anklaga varandra för att bryta mot eldupphöret.",
+          "link": "https://www.svt.se/nyheter/utrikes/skakig-vapenvila-i-ukraina-landerna-anklagar-varandra",
+          "date": "2026-12-24T20:37:18.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-31",
+      "id": "k-aftonbladet-82",
       "sources": 3,
       "latest": "2026-12-24T13:29:16.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/efac58cc-80a8-4e00-aeaf-24a799994cd6.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-310",
+          "id": "ekot-361",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Utländsk medborgare häktad – ska ha förberett sabotage",
@@ -228,7 +215,7 @@
           "paywall": false
         },
         {
-          "id": "dn-307",
+          "id": "dn-358",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Misstänkt sabotageplan i Karlskoga – utländsk man häktad",
@@ -238,7 +225,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-31",
+          "id": "aftonbladet-82",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Häktad för sabotageplan nära försvarsindustrin",
@@ -250,14 +237,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-108",
+      "id": "k-aftonbladet-159",
       "sources": 3,
       "latest": "2026-12-24T08:44:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/AR3Mpz.png",
       "versions": [
         {
-          "id": "aftonbladet-108",
+          "id": "aftonbladet-159",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Bank-id utsatt för attack – problemet löst",
@@ -267,7 +254,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-106",
+          "id": "svt-inrikes-157",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Problemet hos Bank-id är löst",
@@ -277,7 +264,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-88",
+          "id": "ekot-139",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Bank-id utsatt för överbelastningsattack",
@@ -289,14 +276,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-137",
+      "id": "k-aftonbladet-188",
       "sources": 3,
       "latest": "2026-12-24T06:06:13.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/1b1cde82-a1d6-3113-97d5-d8379771458a?format=auto&w=1000&s=11c1498b497a3e0326ffddfe0bcf0c230724cc5e",
       "versions": [
         {
-          "id": "aftonbladet-137",
+          "id": "aftonbladet-188",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Nedskjutna drönaren hittad",
@@ -306,7 +293,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-133",
+          "id": "ekot-184",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nedskjutna luftfarkosten har hittats i Finland",
@@ -316,7 +303,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-131",
+          "id": "svt-utrikes-182",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Polisen till Yle: Misstänkta drönaren i Finland hittad",
@@ -328,14 +315,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-178",
+      "id": "k-aftonbladet-229",
       "sources": 3,
       "latest": "2026-12-24T05:54:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/8b1d6e87-d1d7-3048-b120-f992518ae82e?format=auto&w=1000&s=c8c2ef7d8cf4c436683df9ecea1da510aa3dfebc",
       "versions": [
         {
-          "id": "aftonbladet-178",
+          "id": "aftonbladet-229",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Minst 25 räddade ur gruva",
@@ -345,7 +332,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-172",
+          "id": "svt-utrikes-223",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Minst 25 räddade ur gruva i Bolivia",
@@ -355,7 +342,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-139",
+          "id": "ekot-190",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Gruvarbetare räddade – var instängda i guldgruva",
@@ -367,14 +354,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-486",
+      "id": "k-aftonbladet-537",
       "sources": 3,
       "latest": "2026-12-23T18:21:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/0676680b-3fd4-3608-9800-3edd1d1139a3?format=auto&w=1000&s=95be7a955d28b67fa99885fe8b28d978f2e7dc96",
       "versions": [
         {
-          "id": "aftonbladet-486",
+          "id": "aftonbladet-537",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Dödliga ryska bombningar inför vapenvilan",
@@ -387,7 +374,7 @@
           ]
         },
         {
-          "id": "svd-485",
+          "id": "svd-536",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Sju döda i ryska attacker",
@@ -397,7 +384,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-262",
+          "id": "ekot-313",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Flera döda i ryska attacker – Röda korsetbyggnad i lågor i Kyjiv",
@@ -409,58 +396,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-491",
-      "sources": 3,
-      "latest": "2026-12-23T05:25:32.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/d64f5c03-2c7f-3c8a-8a92-2aa7501d638c?format=auto&w=1000&s=57d2cfa325bbebe301751741a71c958f535cf360",
-      "versions": [
-        {
-          "id": "aftonbladet-491",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "USA: Inga planer på nya Iranattacker i närtid",
-          "summary": "USA och Israel har inga planer på att vidta nya militära åtgärder mot Iran i närtid.",
-          "link": "https://www.aftonbladet.se/nyheter/a/Br32B7/usa-inga-planer-pa-ny-iranattack?utm_medium=rss",
-          "date": "2026-12-22T23:53:26.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD",
-            "Norra Skåne",
-            "Kristianstadsbladet"
-          ]
-        },
-        {
-          "id": "ekot-488",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Trump: Inga omedelbara planer på ny Iranattack",
-          "summary": "USA:s president Donald Trump säger att det inte finns några omedelbara planer på nya militära angrepp mot Iran, efter mötet med Israels nyblivna premiärminister Gadi Eisenkott. På mötet diskuterades också Hamas avväpning och USA:s stöd till Israel.",
-          "link": "https://www.sverigesradio.se/artikel/9370534",
-          "date": "2026-12-23T00:07:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-448",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Trump: Inga planer på nya Iranattacker",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81472&utm_medium=rss",
-          "date": "2026-12-23T05:25:32.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-512",
+      "id": "k-ekot-563",
       "sources": 3,
       "latest": "2026-12-22T22:54:14.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81467",
       "versions": [
         {
-          "id": "svd-515",
+          "id": "svd-566",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Källor: Drönare orsakade explosionen i Serbien",
@@ -470,7 +413,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-512",
+          "id": "ekot-563",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Uppgifter: Drönarattack bakom explosionerna i Serbien",
@@ -480,7 +423,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-504",
+          "id": "svt-utrikes-555",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Uppgifter: Drönare bakom explosionerna i Serbien – Ryssland pekas ut",
@@ -492,43 +435,120 @@
       ]
     },
     {
-      "id": "k-ekot-2",
-      "sources": 2,
-      "latest": "2026-12-24T16:15:00.000Z",
+      "id": "k-ekot-579",
+      "sources": 3,
+      "latest": "2026-12-22T21:48:17.000Z",
       "category": "Sverige",
-      "image": "https://www.svd.se/monorepo-api/og/ja1n9q.png?pinnedEntry=81502",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svd-71",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Ryssland anklagar Ukraina för brott mot vapenvila",
-          "summary": "",
-          "link": "https://www.svd.se/a/ja1n9q/konflikten-mellan-ukraina-och-ryssland-har-ar-senaste-nytt?pinnedEntry=81502&utm_medium=rss",
-          "date": "2026-12-24T09:39:12.000Z",
-          "paywall": true
+          "id": "svt-inrikes-593",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Myndigheter vill sänka farten i städer till 30",
+          "summary": "Inför 30 kilometer i timmen som generell hastighetsgräns i städer, i stället för bara på enstaka stråk. Det föreslår Trafikverket, polisen och Arbetsmiljöverket på DN Debatt.",
+          "link": "https://www.svt.se/nyheter/inrikes/myndigheter-vill-sanka-farten-i-stader-till-30",
+          "date": "2026-12-22T19:35:15.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Aftonbladet"
+          ]
         },
         {
-          "id": "ekot-2",
+          "id": "ekot-579",
           "source": "Ekot",
           "color": "#1d4e89",
-          "title": "Både Ryssland och Ukraina anklagas för att bryta mot vapenvila",
-          "summary": "Ryssland och Ukraina anklagar varandra för att bryta mot vapenvilan som trädde i kraft natten till i dag. Fredrik Wadström, Sveriges Radios Rysslandskorrespondent, berättar att det kommit hundratals anklagelser om brott mot vapenvilan men också att inga större attacker rapporterats.",
-          "link": "https://www.sverigesradio.se/artikel/9371403",
-          "date": "2026-12-24T16:15:00.000Z",
+          "title": "Tre myndigheter: Inför generell hastighetsgräns i städer",
+          "summary": "30 kilometer i timmen borde bli en generell hastighetsgräns i städer, i stället för bara på enskilda gator, tycker Trafikverket, polisen och Arbetsmiljöverket. Myndigheterna skriver i en debattartikel i DN att \"många europeiska städer redan har tagit steget”.",
+          "link": "https://www.sverigesradio.se/artikel/9370513",
+          "date": "2026-12-22T20:35:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-561",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Förslaget: Max 30 km/h i svenska städer",
+          "summary": "Polismyndigheten, Trafikverket och Arbetsmiljöverket vill se en generell hastighetsgräns på 30 kilometer i timmen i svenska städer. Syftet är framför allt att skydda fotgängare och cyklister. ”Den potentiella nyttan är stor”, skriver de på DN Debatt.",
+          "link": "https://www.expressen.se/nyheter/sverige/forslaget-max-30-kmh-i-svenska-stader/",
+          "date": "2026-12-22T21:48:17.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-13",
+      "id": "k-aftonbladet-35",
+      "sources": 2,
+      "latest": "2026-12-24T18:09:31.000Z",
+      "category": "Sverige",
+      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81516",
+      "versions": [
+        {
+          "id": "svd-41",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Man påkörd av spårvagn i Göteborg",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81516&utm_medium=rss",
+          "date": "2026-12-24T17:24:21.000Z",
+          "paywall": true
+        },
+        {
+          "id": "aftonbladet-35",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Person påkörd av spårvagn i Göteborg",
+          "summary": "En person har blivit påkörd av en spårvagn i Göteborg på julaftonen. Skadeläget är enligt polisen…",
+          "link": "https://www.aftonbladet.se/nyheter/a/Ebwn02/person-pakord-av-sparvagn-i-goteborg?utm_medium=rss",
+          "date": "2026-12-24T18:09:31.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "Expressen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-48",
+      "sources": 2,
+      "latest": "2026-12-24T17:42:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/57c583e1-6c89-3fc0-8c0e-77f4950e5cba?format=auto&w=1000&s=617c9fe5befefac055218fc5ecfdfa111f10be78",
+      "versions": [
+        {
+          "id": "aftonbladet-48",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Snöoväder lamslår delar av USA",
+          "summary": "Snöoväder, hårda vindar och kraftig nederbörd ställer till det för mer än 121 miljoner människor…",
+          "link": "https://www.aftonbladet.se/nyheter/a/aGWogL/snoovader-lamslar-delar-av-usa?utm_medium=rss",
+          "date": "2026-12-24T16:45:23.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SVT Utrikes"
+          ]
+        },
+        {
+          "id": "ekot-38",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Oväder runt om i USA – hundratals flygavgångar inställda",
+          "summary": "Snöoväder, hårda vindar och kraftig nederbörd ställer till det i delar av USA under julhelgen. Hittills har omkring 500 flygavgångar ställts in och tusentals avgångar försenats, rapporterar amerikanska medier. Över 200 000 hushåll, företag och andra elkunder är strömlösa.",
+          "link": "https://www.sverigesradio.se/artikel/9371409",
+          "date": "2026-12-24T17:42:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-64",
       "sources": 2,
       "latest": "2026-12-24T15:28:39.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/06461c75-e342-3a9a-a1e9-c601b43d0898?format=auto&w=1000&s=927d3162ddc0953bfc68649632991483a06fcffd",
       "versions": [
         {
-          "id": "svd-98",
+          "id": "svd-149",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Kastade bebisar från lägenhet",
@@ -538,7 +558,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-13",
+          "id": "aftonbladet-64",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Dådet i franska förorten: Kastade ner tvillingbebisar",
@@ -550,14 +570,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-34",
+      "id": "k-aftonbladet-85",
       "sources": 2,
       "latest": "2026-12-24T13:11:29.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-39",
+          "id": "expressen-90",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kvinna hittad död i Västerås",
@@ -567,7 +587,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-34",
+          "id": "aftonbladet-85",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kvinna hittad död – man anhållen",
@@ -579,14 +599,14 @@
       ]
     },
     {
-      "id": "k-ekot-56",
+      "id": "k-ekot-107",
       "sources": 2,
       "latest": "2026-12-24T13:03:49.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/f49ba8d0-9e7f-4ce8-8cb5-b9cb1ce0c1bf.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-56",
+          "id": "ekot-107",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Nederländerna stoppar Metas AI-glasögon",
@@ -596,7 +616,7 @@
           "paywall": false
         },
         {
-          "id": "svd-35",
+          "id": "svd-86",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Nederländerna förbjuder Metas glasögon",
@@ -611,14 +631,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-47",
+      "id": "k-aftonbladet-98",
       "sources": 2,
       "latest": "2026-12-24T12:34:59.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/e98035a2-d8c7-4251-9c3b-42685a5128bf.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-237",
+          "id": "expressen-288",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Zelenskyjs ilska",
@@ -628,7 +648,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-47",
+          "id": "aftonbladet-98",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Zelenskyj: Ryska kränkningar under vapenvilan",
@@ -640,14 +660,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-53",
+      "id": "k-aftonbladet-104",
       "sources": 2,
       "latest": "2026-12-24T12:27:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/0756ce7c-608d-3a17-8afe-6d6bdb437fc3?format=auto&w=1000&s=d5de130f70ffef9b30289823c8010523523f42af",
       "versions": [
         {
-          "id": "aftonbladet-53",
+          "id": "aftonbladet-104",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Många döda i bombdåd vid begravning i Pakistan",
@@ -657,7 +677,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-49",
+          "id": "ekot-100",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Bombdåd mot begravning i Pakistan – minst 27 döda",
@@ -669,14 +689,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-157",
+      "id": "k-aftonbladet-208",
       "sources": 2,
       "latest": "2026-12-24T08:34:41.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/e547f693-83c5-3c8b-97d5-179046a31655?format=auto&w=1000&s=7f73a47eb27dbd289baba50f68efaaec1e411158",
       "versions": [
         {
-          "id": "aftonbladet-157",
+          "id": "aftonbladet-208",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Så driver kvinnor hemliga salonger i Afghanistan",
@@ -691,7 +711,7 @@
           ]
         },
         {
-          "id": "dn-91",
+          "id": "dn-142",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Kvinnornas flykt i Kabul: Driver hemliga salonger",
@@ -703,14 +723,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-184",
+      "id": "k-aftonbladet-235",
       "sources": 2,
       "latest": "2026-12-24T08:04:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/63d867b1-3cfb-31b9-99f3-650e37d457fc?format=auto&w=1000&s=e6b959a49957c49432615b26203680e6c0f0c224",
       "versions": [
         {
-          "id": "aftonbladet-184",
+          "id": "aftonbladet-235",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Rio de Janeiro inför turistskatt",
@@ -724,7 +744,7 @@
           ]
         },
         {
-          "id": "ekot-102",
+          "id": "ekot-153",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Brasilien inför turistskatt – då blir det dyrare",
@@ -736,14 +756,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-126",
+      "id": "k-aftonbladet-177",
       "sources": 2,
       "latest": "2026-12-24T07:37:26.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/491c32fb-493d-3a23-adfe-6cd84347ac8e?format=auto&w=1000&s=96edab7b00b161bce9e6c37a2d3b18934c7cddfb",
       "versions": [
         {
-          "id": "aftonbladet-126",
+          "id": "aftonbladet-177",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Finland: Nedskjuten farkost har hittats",
@@ -753,7 +773,7 @@
           "paywall": false
         },
         {
-          "id": "svd-109",
+          "id": "svd-160",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Teorin: Farkosten kan ha varit ukrainsk",
@@ -765,14 +785,14 @@
       ]
     },
     {
-      "id": "k-expressen-116",
+      "id": "k-expressen-167",
       "sources": 2,
       "latest": "2026-12-24T07:15:59.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/518c9a69-7337-39b7-8b59-a6ce3c56ddcc?format=auto&w=1000&s=ff469e78f6a0c03036de5f92557891173c5c3b96",
       "versions": [
         {
-          "id": "svd-146",
+          "id": "svd-197",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Räkning på 175 000 – är nyårstraditionen hotad?",
@@ -782,7 +802,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-116",
+          "id": "expressen-167",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kallbadhusets elräkning: 175 000 kronor",
@@ -794,14 +814,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-128",
+      "id": "k-aftonbladet-179",
       "sources": 2,
       "latest": "2026-12-24T07:03:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/a96c8ba5-e995-3f5d-8c5d-89c6e678a24d?format=auto&w=1000&s=5fd88c5c6860ce98ab36aa4d71559dc299af629d",
       "versions": [
         {
-          "id": "aftonbladet-128",
+          "id": "aftonbladet-179",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Fler döda hittas efter skred i Peru",
@@ -814,11 +834,11 @@
           ]
         },
         {
-          "id": "ekot-119",
+          "id": "ekot-170",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Över 60 döda efter jordskredet i Peru",
-          "summary": "Dödssiffran stiger i sydöstra Peru stiger efter jordskredet i måndags kväll. Över 60 människor har nu konstaterats döda uppger myndigheter enligt AFP. Utöver de dödsfall som hittills har bekräftats rapporteras att ett 60-tal personer fortfarande saknas efter jordskredet i måndags.",
+          "summary": "Dödstalet stiger i sydöstra Peru stiger efter jordskredet i måndags kväll. Över 60 människor har nu konstaterats döda uppger myndigheter, enligt AFP. Utöver de dödsfall som hittills har bekräftats rapporteras att ett 60-tal personer fortfarande saknas efter jordskredet.",
           "link": "https://www.sverigesradio.se/artikel/9370581",
           "date": "2026-12-24T07:03:00.000Z",
           "paywall": false
@@ -826,14 +846,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-140",
+      "id": "k-aftonbladet-191",
       "sources": 2,
       "latest": "2026-12-24T05:50:27.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/6a06ab17-a57f-4684-a4f8-ce27f4ec1775.jpeg?crop=2553%2C1430%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-182",
+          "id": "expressen-233",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Elon Musk erkänner: ”Häpnadsväckande”",
@@ -843,7 +863,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-140",
+          "id": "aftonbladet-191",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Erkänner: Begränsade Starlink för Ukraina",
@@ -855,14 +875,14 @@
       ]
     },
     {
-      "id": "k-expressen-153",
+      "id": "k-expressen-204",
       "sources": 2,
       "latest": "2026-12-24T05:28:09.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-153",
+          "id": "expressen-204",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Brand på Gekås",
@@ -872,7 +892,7 @@
           "paywall": false
         },
         {
-          "id": "svd-150",
+          "id": "svd-201",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Brand på Gekås i Ullared",
@@ -884,14 +904,14 @@
       ]
     },
     {
-      "id": "k-expressen-272",
+      "id": "k-expressen-323",
       "sources": 2,
       "latest": "2026-12-23T22:04:02.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/ba/03f573d8-c981-41ec-884b-718eaadabfe7.jpeg?crop=714%2C401%2Cx0%2Cy1",
       "versions": [
         {
-          "id": "expressen-272",
+          "id": "expressen-323",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "De sista-minuten-shoppar: \"Man lär sig aldrig\"",
@@ -901,7 +921,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-201",
+          "id": "nsk-252",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "De handlar sista minuten-klappar: ”Det blir jul ändå”",
@@ -916,14 +936,14 @@
       ]
     },
     {
-      "id": "k-ekot-203",
+      "id": "k-ekot-254",
       "sources": 2,
       "latest": "2026-12-23T21:33:00.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81494",
       "versions": [
         {
-          "id": "svd-207",
+          "id": "svd-258",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "USA och Kina förlänger tullpaus",
@@ -933,7 +953,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-203",
+          "id": "ekot-254",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "USA och Kina förlänger tullpausen",
@@ -945,14 +965,14 @@
       ]
     },
     {
-      "id": "k-dn-276",
+      "id": "k-dn-327",
       "sources": 2,
       "latest": "2026-12-23T17:05:48.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.73/0.58/78f92a39a99901965a891b1205735de29526f31d320536901cf6c09d5b60c3a3",
       "versions": [
         {
-          "id": "svt-sport-284",
+          "id": "svt-sport-335",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Roganovic missar VM – Carlsbogård ersätter",
@@ -962,7 +982,7 @@
           "paywall": false
         },
         {
-          "id": "dn-276",
+          "id": "dn-327",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Svensk mardröm – Roganovic missar VM",
@@ -974,14 +994,14 @@
       ]
     },
     {
-      "id": "k-expressen-367",
+      "id": "k-expressen-418",
       "sources": 2,
       "latest": "2026-12-23T14:48:08.000Z",
       "category": "Världen",
       "image": "https://static.bonniernews.se/ba/75448e0d-5cd8-45bd-9cf0-de6b1ca50623.jpeg?crop=2482%2C1394%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-367",
+          "id": "expressen-418",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Finska flygvapnet har skjutit ner drönare",
@@ -991,7 +1011,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-320",
+          "id": "svt-utrikes-371",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Kristersson: ”Redo att hjälpa vårt grannland”",
@@ -1003,14 +1023,14 @@
       ]
     },
     {
-      "id": "k-ekot-380",
+      "id": "k-ekot-431",
       "sources": 2,
       "latest": "2026-12-23T14:12:51.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/94b88ab1-905c-440b-afb7-e8d9a587e522.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-380",
+          "id": "ekot-431",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Influensa och covid-19 fortsätter öka",
@@ -1023,7 +1043,7 @@
           ]
         },
         {
-          "id": "expressen-325",
+          "id": "expressen-376",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Dubbel smäll inför julafton: Influensan rusar och covid-19 ökar",
@@ -1035,14 +1055,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-334",
+      "id": "k-aftonbladet-385",
       "sources": 2,
       "latest": "2026-12-23T13:31:05.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/dcfb6213-b994-3575-a925-f4c5eba4e64f?format=auto&w=1000&s=d570691552481055340867e80ac389f3a4c1ccb6",
       "versions": [
         {
-          "id": "aftonbladet-334",
+          "id": "aftonbladet-385",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Expert: Explosion i Serbien kan vara ryskt misstag",
@@ -1052,7 +1072,7 @@
           "paywall": false
         },
         {
-          "id": "svd-333",
+          "id": "svd-384",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Expert: Explosion i Serbien kan vara rysk markering",
@@ -1068,14 +1088,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-451",
+      "id": "k-aftonbladet-502",
       "sources": 2,
       "latest": "2026-12-23T12:32:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/1v7zKB.png",
       "versions": [
         {
-          "id": "aftonbladet-451",
+          "id": "aftonbladet-502",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Afghanistan: Flera uppges döda i attacker",
@@ -1085,7 +1105,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-352",
+          "id": "ekot-403",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "12 uppges döda i Afghanistan efter pakistanska attacker",
@@ -1097,14 +1117,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-387",
+      "id": "k-aftonbladet-438",
       "sources": 2,
       "latest": "2026-12-23T10:54:49.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/ad17f81f-ab68-3d3d-a926-fdf1b5426672?format=auto&w=1000&s=a6add1bd043aa5da699e6343ce4c648216b77e8e",
       "versions": [
         {
-          "id": "aftonbladet-387",
+          "id": "aftonbladet-438",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Andreas Norlén första ord om frun",
@@ -1114,7 +1134,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-383",
+          "id": "expressen-434",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Talmannen tackar för stödet efter fruns bortgång",
@@ -1126,14 +1146,14 @@
       ]
     },
     {
-      "id": "k-dn-388",
+      "id": "k-dn-439",
       "sources": 2,
       "latest": "2026-12-23T10:46:46.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81478",
       "versions": [
         {
-          "id": "svd-390",
+          "id": "svd-441",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "21-åring häktas efter kryptorånet i Tyresö",
@@ -1143,7 +1163,7 @@
           "paywall": true
         },
         {
-          "id": "dn-388",
+          "id": "dn-439",
           "source": "DN",
           "color": "#0f4c81",
           "title": "21-åring häktad efter kryptorånet i Tyresö",
@@ -1155,14 +1175,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-397",
+      "id": "k-aftonbladet-448",
       "sources": 2,
       "latest": "2026-12-23T10:39:06.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/1v73GK.png",
       "versions": [
         {
-          "id": "aftonbladet-397",
+          "id": "aftonbladet-448",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tre döda i helikopterkrasch i Pyrenéerna",
@@ -1172,7 +1192,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-394",
+          "id": "expressen-445",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Tre döda i helikopterkrasch i Spanien",
@@ -1184,14 +1204,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-428",
+      "id": "k-aftonbladet-479",
       "sources": 2,
       "latest": "2026-12-23T06:48:46.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/077acc84-26f0-37b5-8644-3e636d1dd781?format=auto&w=1000&s=179aa4330cde89954af1dbefbc49f3acc685a1d1",
       "versions": [
         {
-          "id": "aftonbladet-428",
+          "id": "aftonbladet-479",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Rekord: 300 svenskar gripna utomlands i år",
@@ -1201,7 +1221,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-426",
+          "id": "expressen-477",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "300 svenskar gripna",
@@ -1213,43 +1233,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-555",
+      "id": "k-ekot-539",
       "sources": 2,
-      "latest": "2026-12-22T20:44:01.000Z",
+      "latest": "2026-12-23T05:25:32.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/40fd23c8-f81e-37a4-9374-cae47635adad?format=auto&w=1000&s=f21f7ac0070f058dc6ee866181635fa429d96db7",
+      "image": "https://image-api.sr.se/v1/static/AA/83/90a64ed6-437c-4ff5-96fc-fc4fe7931ffe.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "aftonbladet-555",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Kung Haakon: Rädd för att Mette-Marit skulle dö",
-          "summary": "Norges kung Haakon var rädd för att dåvarande kronprinsessan och nuvarande drottning Mette-Marit…",
-          "link": "https://www.aftonbladet.se/nyheter/a/bkzJ8l/kung-haakon-radd-for-att-mette-marit-skulle-do?utm_medium=rss",
-          "date": "2026-12-22T18:59:14.000Z",
+          "id": "ekot-539",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Trump: Inga omedelbara planer på ny Iranattack",
+          "summary": "USA:s president Donald Trump säger att det inte finns några omedelbara planer på nya militära angrepp mot Iran, efter mötet med Israels nyblivna premiärminister Gadi Eisenkott. På mötet diskuterades också Hamas avväpning och USA:s stöd till Israel.",
+          "link": "https://www.sverigesradio.se/artikel/9370534",
+          "date": "2026-12-23T00:07:00.000Z",
           "paywall": false
         },
         {
-          "id": "expressen-526",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Haakon: Jag var rädd att förlora Mette-Marit",
-          "summary": "Kung Haakon var rädd att förlora sin hustru. Nu berättar han om den dramatiska tiden före drottning Mette-Marits lungtransplantation – och bakslagen efter operationen. – Vi har haft en del turer in och ut från sjukhuset, säger han till NRK .",
-          "link": "https://www.expressen.se/nyheter/kungligt/haakon-jag-var-radd-att-forlora-mette-marit/",
-          "date": "2026-12-22T20:44:01.000Z",
-          "paywall": false
+          "id": "svd-499",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Trump: Inga planer på nya Iranattacker",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81472&utm_medium=rss",
+          "date": "2026-12-23T05:25:32.000Z",
+          "paywall": true
         }
       ]
     },
     {
-      "id": "k-aftonbladet-546",
+      "id": "k-aftonbladet-597",
       "sources": 2,
       "latest": "2026-12-22T19:46:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/176eb25d-6e66-31ce-8503-bed31caa0a45?format=auto&w=1000&s=5eda65550ce4e8bae25fab8a4bac708a0d939f08",
       "versions": [
         {
-          "id": "aftonbladet-546",
+          "id": "aftonbladet-597",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Regeringen fryser 4,4 miljarder i bistånd",
@@ -1262,7 +1282,7 @@
           ]
         },
         {
-          "id": "ekot-539",
+          "id": "ekot-590",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Regeringen pausar delar av biståndet – tunga FN-organ berörs",
@@ -1270,35 +1290,6 @@
           "link": "https://www.sverigesradio.se/artikel/9370498",
           "date": "2026-12-22T19:46:00.000Z",
           "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-dn-545",
-      "sources": 2,
-      "latest": "2026-12-22T19:25:41.000Z",
-      "category": "Världen",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/c4cb3c0ee58858ec6132a672ddc0e003278cb06ebc7714a7fff23721ba6d5bd2",
-      "versions": [
-        {
-          "id": "svt-utrikes-570",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Unik mosaik vid Alexander den stores skola upptäckt",
-          "summary": "Grekiska arkeologer har grävt fram en mosaik från 300-talet före Kristus. Mosaiken upptäcktes vid den skola där Aristoteles tros ha undervisat Alexander den store.",
-          "link": "https://www.svt.se/nyheter/utrikes/unik-mosaik-vid-alexander-den-stores-skola-upptackt",
-          "date": "2026-12-22T18:18:10.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-545",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Mosaik hittad i antik skola – här undervisades Alexander den store av Aristoteles",
-          "summary": "Grekiska arkeologer har grävt fram en stor mosaik vid en antik skola som kopplas till Aristoteles och Alexander den store. ”Här undervisades de unga makedonierna som förändrade den antika världen”, säger Greklands kulturminister.",
-          "link": "https://www.dn.se/varlden/mosaik-hittad-i-antik-skola-har-undervisades-alexander-den-store-av-aristoteles/",
-          "date": "2026-12-22T19:25:41.000Z",
-          "paywall": true
         }
       ]
     }
