@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29T09:31:45.112Z",
+  "updated": "2026-12-29T17:59:27.907Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-220",
+      "id": "k-aftonbladet-357",
       "sources": 6,
       "latest": "2026-12-28T16:50:00.000Z",
       "category": "Sverige",
       "image": "https://www.expressen.se/Static/images/rss/getting_rss.png",
       "versions": [
         {
-          "id": "expressen-264",
+          "id": "expressen-401",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Ebba Busch om USA:s attack mot Kuba",
@@ -19,7 +19,7 @@
           "paywall": false
         },
         {
-          "id": "svd-259",
+          "id": "svd-396",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Busch om Kuba: Uppmanar till nedtrappning",
@@ -29,7 +29,7 @@
           "paywall": true
         },
         {
-          "id": "dn-253",
+          "id": "dn-390",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Kristersson om attacken mot Kuba: ”Alla stater har ett ansvar”",
@@ -39,7 +39,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-220",
+          "id": "aftonbladet-357",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kristersson om Kuba: Undvik eskalering",
@@ -49,7 +49,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-209",
+          "id": "svt-utrikes-346",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Internationella fördömanden mot USA:s attack",
@@ -59,7 +59,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-189",
+          "id": "ekot-326",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Regeringen kritiseras för lam reaktion efter USA:s Kubaattack",
@@ -71,14 +71,204 @@
       ]
     },
     {
-      "id": "k-aftonbladet-370",
+      "id": "k-aftonbladet-351",
+      "sources": 6,
+      "latest": "2026-12-28T16:26:40.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/a379b79d-7722-36cc-8e7e-4bd865309e00?format=auto&w=1000&s=52a1fd7fe1d98d2fbc3a4ece19e1ad5ac8bb759a",
+      "versions": [
+        {
+          "id": "svd-354",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Putin: Robot över Finland av misstag",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81616&utm_medium=rss",
+          "date": "2026-12-28T15:12:07.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svt-utrikes-352",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "Finlands president: Putin har erkänt att roboten var rysk",
+          "summary": "Rysslands president Vladimir Putin bekräftar att det var en rysk kryssningsrobot som flög in i finskt luftrum den 23 december. Enligt Putin berodde intrånget på ett tekniskt fel, uppger Finlands presidentkansli.",
+          "link": "https://www.svt.se/nyheter/utrikes/finlands-president-putin-har-erkant-att-roboten-var-rysk",
+          "date": "2026-12-28T15:14:36.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-351",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Putin erkänner rysk kryssningsrobot i Finland",
+          "summary": "Rysslands president Vladimir Putin har medgett att det var en rysk kryssningsrobot som flög in över…",
+          "link": "https://www.aftonbladet.se/nyheter/a/yz7o7r/putin-erkanner-rysk-kryssningsrobot-i-finland?utm_medium=rss",
+          "date": "2026-12-28T15:16:51.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "ekot-350",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Stubb: Putin medger att roboten var rysk",
+          "summary": "Rysslands president Vladimir Putin medger att det va en rysk robot som kränkte finskt luftrum förra veckan, uppger Finlands president Alexander Stubb för Reuters. Putin har på måndagen ringt Alexander Stubb och sagt att orsaken var ett tekniskt fel, skriver Reuters.",
+          "link": "https://www.sverigesradio.se/artikel/9372378",
+          "date": "2026-12-28T15:19:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-339",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Putin medger: Rysk robot som sköts ned i Finland",
+          "summary": "Rysslands president Vladimir Putin medger att roboten som sköts ned i Finland den 23 december var rysk och hävdar att den var ett misstag. – Jag har i dag pratat i telefon med president Putin.",
+          "link": "https://www.dn.se/varlden/president-stubb-putin-medger-rysk-robot-over-finland/",
+          "date": "2026-12-28T15:56:21.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-337",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Putin: Roboten i Finland var rysk",
+          "summary": "Bekräftar efter robotkaoset i Finland",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=32635029-2c42-4493-9156-d907aeb50ab9",
+          "date": "2026-12-28T16:26:40.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-117",
+      "sources": 5,
+      "latest": "2026-12-29T12:36:23.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/29c1d547-f5bc-4358-94d0-f6f169dd474d.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-146",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Tonåringar begärs häktade efter dubbelmordet – en till misstänkt",
+          "summary": "Två minderåriga tonårspojkar begärs häktade efter dubbelmordet i Tallkrogen, och ytterligare en person misstänks efter dådet. Enligt uppgifter till DN miste en mamma och hennes son livet i skjutningen.",
+          "link": "https://www.dn.se/sverige/tonaringar-begars-haktade-efter-dubbelmordet-en-till-misstankt/",
+          "date": "2026-12-29T08:42:33.000Z",
+          "paywall": true
+        },
+        {
+          "id": "svd-120",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Släpptes på fri fot – dagar innan mordet",
+          "summary": "Två tonårspojkar häktades på tisdagen misstänkta för dubbelmordet i Tallkrogen.",
+          "link": "https://www.svd.se/a/Wmqpe2/ville-hakta-tonarspojken-dagar-innan-mordet?utm_medium=rss",
+          "date": "2026-12-29T11:25:25.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-119",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Misstänkt Tallkrogen-mördare anklagad för flera barnvåldtäkter",
+          "summary": "En av de misstänkta tonårspojkarna släpptes efter en häktningsförhandling en dryg vecka innan han misstänks ha skjutit ihjäl en polisanställd mamma och hennes son. Han misstänks för flera barnvåldtäkter. – Jag begärde ju honom häktad eftersom jag ansåg att det förelåg sannolika skäl.",
+          "link": "https://www.expressen.se/nyheter/sverige/misstankt-tallkrogen-mordare-anklagad-for-flera-barnvaldtakter-/",
+          "date": "2026-12-29T11:29:12.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-117",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Misstänktes för barnvåldtäkt – släpptes dagar före dubbelmordet",
+          "summary": "Begärdes häktat innan dubbelmordet",
+          "link": "https://www.aftonbladet.se/nyheter/a/7P58e4/mordmisstankt-tonaring-slapptes-dagar-fore-dubbelmordet?utm_medium=rss",
+          "date": "2026-12-29T11:34:41.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svt-inrikes-108",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Misstänkt i dubbelmordet begärdes häktad dagar innan – för andra grova brott",
+          "summary": "En av de tonårspojkar som misstänks för dubbelmordet i Tallkrogen släpptes från en häktningsförhandling en dryg vecka före morden. Han hade begärts häktad av åklagare för andra grova brott. Tingsrätten bedömde dock att han inte kunde anses vara på sannolika skäl misstänkt för brotten och han förblev på fri fot.",
+          "link": "https://www.svt.se/nyheter/inrikes/misstankt-i-dubbelmordet-begardes-haktad-dagar-innan",
+          "date": "2026-12-29T12:36:23.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-506",
+      "sources": 5,
+      "latest": "2026-12-28T09:29:00.000Z",
+      "category": "Sverige",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.46/0.4/9bdb4ba13cfb495c38ed4bf196f54a9e91f9df63c090f8cd8fb82e6b0822c1bd",
+      "versions": [
+        {
+          "id": "svt-inrikes-554",
+          "source": "SVT Nyheter",
+          "color": "#1a1a1a",
+          "title": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
+          "summary": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.",
+          "link": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
+          "date": "2026-12-27T16:06:28.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-528",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Boende chockade över misstänkta dubbelmordet",
+          "summary": "Boende i Tallkrogen i södra Stockholm är chockade över söndagens misstänkta dubbelmord, då en mamma och hennes son sköts ihjäl. – Det är tragiskt, säger en kvinna som bor i närheten.",
+          "link": "https://www.dn.se/sverige/boende-chockade-over-misstankta-dubbelmordet/",
+          "date": "2026-12-27T18:22:14.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-515",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Ulf Kristersson kommenterar mordet i Tallkrogen",
+          "summary": "”Har ingen plats i vårt land”",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
+          "date": "2026-12-27T19:15:21.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-506",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Polisen befarar ytterligare dåd efter dubbelmordet i Tallkrogen",
+          "summary": "Foxtrot tros vara inblandade ✓ Befarar fler dåd",
+          "link": "https://www.aftonbladet.se/nyheter/a/4Ezk7G/uppgifter-polisen-befarar-ytterligare-dad-efter-mordet-i-tallkrogen?utm_medium=rss",
+          "date": "2026-12-27T20:21:45.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-425",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Uppgifter om dubbelmordet i Tallkrogen: Kan vara Foxtrot-nätverket",
+          "summary": "Det var en kvinna och hennes son som sköts till döds i en villa i Tallkrogen, i södra Stockholm, natten till i söndags, och Foxtrot-nätverket kan vara inblandat, enligt uppgifter till P3 Krim. Utöver två redan anhållna, är nu ytterligare en person anhållen, misstänkt för inblandning i dubbelmordet.",
+          "link": "https://www.sverigesradio.se/artikel/9372074",
+          "date": "2026-12-28T09:29:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-507",
       "sources": 5,
       "latest": "2026-12-28T04:27:20.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/dd73d8ff-b22c-400d-a9c8-fde3384160e3.jpeg?io=1&width=1000",
       "versions": [
         {
-          "id": "dn-392",
+          "id": "dn-529",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Radomir Saicic blir Serbiens nästa president",
@@ -88,7 +278,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-370",
+          "id": "aftonbladet-507",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Serbien: Studentlistan utropar seger i presidentval",
@@ -101,7 +291,7 @@
           ]
         },
         {
-          "id": "svt-utrikes-365",
+          "id": "svt-utrikes-502",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Radomir Saicic storsegrare i Serbiens presidentval",
@@ -111,7 +301,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-359",
+          "id": "ekot-496",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Studentlistan utropar Saicic till vinnare i Serbiens presidentval",
@@ -121,7 +311,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-332",
+          "id": "expressen-469",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Myndighet: Saicic vinnare i Serbien",
@@ -133,14 +323,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-441",
+      "id": "k-aftonbladet-578",
       "sources": 5,
       "latest": "2026-12-27T14:46:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/8PBMgx.png",
       "versions": [
         {
-          "id": "aftonbladet-441",
+          "id": "aftonbladet-578",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tåg evakuerades i Danmark – en gripen",
@@ -150,7 +340,7 @@
           "paywall": false
         },
         {
-          "id": "svd-440",
+          "id": "svd-577",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Tåg evakueras i Danmark – uppgifter om terrorhot",
@@ -160,7 +350,7 @@
           "paywall": true
         },
         {
-          "id": "svt-utrikes-439",
+          "id": "svt-utrikes-576",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Tåg evakueras i Danmark – en gripen för olaga hot",
@@ -170,7 +360,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-436",
+          "id": "expressen-573",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Tåg evakueras i Danmark – rapporter om terrorhot",
@@ -180,7 +370,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-430",
+          "id": "ekot-567",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Tåg i Danmark evakuerades – en person gripen",
@@ -192,118 +382,134 @@
       ]
     },
     {
-      "id": "k-aftonbladet-21",
-      "sources": 4,
-      "latest": "2026-12-29T08:42:33.000Z",
-      "category": "Sverige",
-      "image": "https://verifiedupload.ifragasatt.se/99a59614-bf6e-49b5-890e-febdd72d0be4.jpeg",
+      "id": "k-aftonbladet-48",
+      "sources": 3,
+      "latest": "2026-12-29T15:38:23.000Z",
+      "category": "Lokalt",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "expressen-23",
+          "id": "svt-skane-433",
+          "source": "SVT Skåne",
+          "color": "#2a9d8f",
+          "title": "Grov misshandel i Malmö – man till sjukhus",
+          "summary": "En man i 40-årsåldern har förts till sjukhus efter att ha blivit misshandlad i en lägenhet i Malmö på måndagsmorgonen. Det finns ingen misstänkt i nuläget.",
+          "link": "https://www.svt.se/nyheter/lokalt/skane/man-till-sjukhus-efter-misshandel-i-malmo-92rr25",
+          "date": "2026-12-28T06:48:05.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-58",
           "source": "Expressen",
           "color": "#d2232a",
-          "title": "Ännu en misstänkt för dubbelmordet i Tallkrogen",
-          "summary": "Enligt SVT",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=29a7a3be-833e-4524-a07a-e75b47a0ed44",
-          "date": "2026-12-29T07:34:56.000Z",
+          "title": "Fullt utvecklad brand i lägenhetshus",
+          "summary": "Stor insats – två personer till sjukhus",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=42ae3746-8de8-4063-87dd-3df0819c67f4",
+          "date": "2026-12-29T15:09:43.000Z",
           "paywall": false
         },
         {
-          "id": "aftonbladet-21",
+          "id": "aftonbladet-48",
           "source": "Aftonbladet",
           "color": "#c8102e",
-          "title": "Tonårskillar begärs häktade för dubbelmordet",
-          "summary": "Två tonårskillar begärs häktade misstänkta för dubbelmordet i Tallkrogen i Stockholm.",
-          "link": "https://www.aftonbladet.se/nyheter/a/M51y5m/tva-begars-haktade-efter-dubbelmordet-i-tallkrogen?utm_medium=rss",
-          "date": "2026-12-29T07:41:57.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SvD"
-          ]
-        },
-        {
-          "id": "svd-20",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Två begärs häktade för dubbelmordet i Tallkrogen",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81638&utm_medium=rss",
-          "date": "2026-12-29T07:48:31.000Z",
-          "paywall": true
-        },
-        {
-          "id": "dn-9",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Tonåringar begärs häktade efter dubbelmordet – en till misstänkt",
-          "summary": "Två minderåriga tonårspojkar begärs häktade efter dubbelmordet i Tallkrogen, och ytterligare en person misstänks efter dådet. Enligt uppgifter till DN miste en mamma och hennes son livet i skjutningen.",
-          "link": "https://www.dn.se/sverige/tonaringar-begars-haktade-efter-dubbelmordet-en-till-misstankt/",
-          "date": "2026-12-29T08:42:33.000Z",
-          "paywall": true
+          "title": "Två till sjukhus efter brand i Eskilstuna",
+          "summary": "Två personer har förts till sjukhus efter en lägenhetsbrand i Eskilstuna.",
+          "link": "https://www.aftonbladet.se/nyheter/a/Br3pz7/tva-till-sjukhus-efter-brand-i-eskilstuna?utm_medium=rss",
+          "date": "2026-12-29T15:38:23.000Z",
+          "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-559",
-      "sources": 4,
-      "latest": "2026-12-26T23:59:00.000Z",
+      "id": "k-ekot-295",
+      "sources": 3,
+      "latest": "2026-12-29T12:44:31.000Z",
       "category": "Sverige",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.68/0.41/26d3b2236416409f1fb0c25cdba6aabf065990adcd2b81480b977ec3696f3027",
+      "image": "https://image-api.sr.se/v1/static/AA/83/585ccd9f-9734-4860-a03b-645fcba93134.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "svt-utrikes-583",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Nya protester i Israel – efter Netanyahus uppmaning",
-          "summary": "Nya protester ägde rum på Israels gator på lördagskvällen. Demonstranterna samlades efter en uppmaning från den tidigare premiärministern och oppositionsledaren Benjamin Netanyahu. Omkring 100 personer ska ha gripits och över 70 skadats i samband med protesterna, enligt israeliska medier.",
-          "link": "https://www.svt.se/nyheter/utrikes/nya-protester-i-israel-efter-netanyahus-uppmaning",
-          "date": "2026-12-26T21:08:53.000Z",
+          "id": "ekot-295",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Transportstyrelsen: Ja till Teslas förarassistans",
+          "summary": "Bilistorganisationen M Sverige ser Transportstyrelsens besked som ett positivt steg för utvecklingen av avancerad förarassistans och självkörande teknik. M Sverige menar att systemen nu kan testas mer på allvar i svensk trafik.",
+          "link": "https://www.sverigesradio.se/artikel/9372474",
+          "date": "2026-12-28T18:01:00.000Z",
           "paywall": false
         },
         {
-          "id": "dn-568",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Polis och demonstranter har drabbat samman i Tel Aviv",
-          "summary": "Minst 100 personer har gripits i samband med att demonstrationerna mot Israels nya regering urartat i Tel Aviv.",
-          "link": "https://www.dn.se/varlden/polis-och-demonstranter-har-drabbat-samman-i-tel-aviv/",
-          "date": "2026-12-26T22:27:32.000Z",
-          "paywall": true
+          "id": "expressen-287",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Självkörande bilar i Sverige",
+          "summary": "Tesla får grönt ljus",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f4603daf-5f96-439b-b7bb-056bfd7e0c69",
+          "date": "2026-12-28T18:37:24.000Z",
+          "paywall": false
         },
         {
-          "id": "aftonbladet-559",
+          "id": "svd-105",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Grönt ljus för Tesla – men inte självkörande",
+          "summary": "Du måste fortfarande hålla händerna i närheten av ratten, fötterna vid pedalerna och ha full…",
+          "link": "https://www.svd.se/a/GPQV1B/gront-ljus-for-tesla-men-inte-sjalvkorande?utm_medium=rss",
+          "date": "2026-12-29T12:44:31.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-164",
+      "sources": 3,
+      "latest": "2026-12-29T11:48:00.000Z",
+      "category": "Sverige",
+      "image": "https://aftonbladet.se/monorepo-api/og/j3zW0A.png",
+      "versions": [
+        {
+          "id": "aftonbladet-164",
           "source": "Aftonbladet",
           "color": "#c8102e",
-          "title": "Skadade och gripna i israeliska protester",
-          "summary": "Omkring 100 personer har gripits i samband med våldsamma demonstrationer i Tel Aviv mot Israels nya…",
-          "link": "https://www.aftonbladet.se/nyheter/a/9BE1kr/skadade-och-gripna-i-protester?utm_medium=rss",
-          "date": "2026-12-26T23:15:00.000Z",
+          "title": "Tankesmedja: Putins ursäkt ett förtäckt hot",
+          "summary": "Vladimir Putins ursäkt till Finland efter att en rysk kryssningsrobot avfyrats in i grannlandet var…",
+          "link": "https://www.aftonbladet.se/nyheter/a/j3zW0A/tankesmedja-putins-ursakt-ett-fortackt-hot?utm_medium=rss",
+          "date": "2026-12-29T07:15:31.000Z",
           "paywall": false,
           "alsoAt": [
             "SvD"
           ]
         },
         {
-          "id": "ekot-557",
+          "id": "svt-utrikes-125",
+          "source": "SVT Utrikes",
+          "color": "#1a1a1a",
+          "title": "ISW: Putins ursäkt – förtäckt kärnvapenhot mot Finland",
+          "summary": "Vladimir Putin bekräftar att det var en rysk kryssningsrobot som avfyrades in i Finland strax innan jul. Han uppger att det ska ha berott på ett ”tekniskt fel”. Enligt tankesmedjan ISW kan ursäkten dock betraktas som ett förtäckt hot.",
+          "link": "https://www.svt.se/nyheter/utrikes/isw-putins-ursakt-fortackt-karnvapenhot-mot-finland",
+          "date": "2026-12-29T10:56:45.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-116",
           "source": "Ekot",
           "color": "#1d4e89",
-          "title": "Över 120 skadade i våldsamma protester i Tel Aviv",
-          "summary": "Över 120 personer, däribland 37 poliser, har fått vård efter att regeringskritiska demonstrationer i Tel Aviv återigen urartat i våld. Omkring hundra personer har gripits.",
-          "link": "https://www.sverigesradio.se/artikel/9371769",
-          "date": "2026-12-26T23:59:00.000Z",
+          "title": "Rapport: Ryska ursäkten kan ha varit kärnvapenhot",
+          "summary": "Rysslands president Vladimir Putins ursäkt till Finlands president Alexander Stubb, för den ryska kryssningsroboten som kränkte finskt luftrum i förra veckan, kan i själva verket ha varit ett förtäckt kärnvapenhot, menar den amerikanska tankesmedjan ISW.",
+          "link": "https://www.sverigesradio.se/artikel/9372825",
+          "date": "2026-12-29T11:48:00.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-aftonbladet-68",
+      "id": "k-aftonbladet-205",
       "sources": 3,
       "latest": "2026-12-29T04:25:39.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/31aa8216-fa57-412c-ad31-3220dbd3636f.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-112",
+          "id": "ekot-249",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Kubas president: ”Vi kommer aldrig attackera USA”",
@@ -313,7 +519,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-111",
+          "id": "expressen-248",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kubas president: Kommer aldrig attackera USA",
@@ -323,7 +529,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-68",
+          "id": "aftonbladet-205",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Detta vet vi om USA:s attack mot Kuba",
@@ -338,92 +544,159 @@
       ]
     },
     {
-      "id": "k-dn-285",
-      "sources": 3,
-      "latest": "2026-12-28T09:48:57.000Z",
+      "id": "k-ekot-22",
+      "sources": 2,
+      "latest": "2026-12-29T17:10:00.000Z",
       "category": "Sverige",
-      "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
+      "image": "https://static.bonniernews.se/ba/768854f9-644e-4f05-bf36-e8f1437fe5e1.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-524",
+          "id": "expressen-24",
           "source": "Expressen",
           "color": "#d2232a",
-          "title": "Nio döda på konsert",
-          "summary": "Otäck olycka i Kamerun",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=190928b5-d148-4972-b39f-0a922c3fc925",
-          "date": "2026-12-27T05:18:29.000Z",
+          "title": "Hårda ord om USA:s Kubaattack i FN:s säkerhetsråd",
+          "summary": "USA får hård kritik i FN:s säkerhetsråds extrainkallade möte för attackerna mot Kuba. – Jag fördömer attackerna som ett brott mot internationell lag, säger FN-chefen António Guterres.",
+          "link": "https://www.expressen.se/nyheter/varlden/harda-ord-om-usas-kubaattack-i-fns-sakerhetsrad/",
+          "date": "2026-12-29T17:04:36.000Z",
           "paywall": false
         },
         {
-          "id": "svt-utrikes-509",
-          "source": "SVT Utrikes",
-          "color": "#1a1a1a",
-          "title": "Minst nio döda i konsertolycka",
-          "summary": "Minst nio kvinnor har klämts ihjäl i samband med att en stor folkmassa försökte ta sig in på en konsert i Kameruns huvudstad Yaoundé, på lördagen.",
-          "link": "https://www.svt.se/nyheter/utrikes/minst-nio-doda-i-konsertolycka",
-          "date": "2026-12-27T06:36:38.000Z",
+          "id": "ekot-22",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Flera länder rasar mot USA: ”Brott mot folkrätten”",
+          "summary": "FN:s säkerhetsråd håller ett extrainsatt möte om USA:s attacker mot Kuba. Generalsekreteraren António Guterres beskriver attackerna mot Havanna som ett uppenbart brott mot folkrätten. ”Lagens makt måste väga tyngre än den starkes rätt”, säger FN-chefen.",
+          "link": "https://www.sverigesradio.se/artikel/9373144",
+          "date": "2026-12-29T17:10:00.000Z",
           "paywall": false
-        },
-        {
-          "id": "dn-285",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Rappare ställer in turné efter dödlig trängselolycka",
-          "summary": "Den franske rapparen Tiakola ställer in den återstående delen av sin Afrikaturné. Det efter att 21 personer dött i samband med hans konsert i Kameruns huvudstad Yaoundé på lördagen.",
-          "link": "https://www.dn.se/kultur/rappare-staller-in-turne-efter-dodlig-trangselolycka/",
-          "date": "2026-12-28T09:48:57.000Z",
-          "paywall": true
         }
       ]
     },
     {
-      "id": "k-aftonbladet-386",
-      "sources": 3,
-      "latest": "2026-12-27T18:45:12.000Z",
+      "id": "k-aftonbladet-79",
+      "sources": 2,
+      "latest": "2026-12-29T14:09:48.000Z",
       "category": "Sverige",
-      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81558",
+      "image": "https://verifiedupload.ifragasatt.se/5c08b17d-31bd-4ddb-9d6a-cd054de712a8.jpeg",
       "versions": [
         {
-          "id": "svd-597",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "USA flyttar militärflyg närmare Kuba",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81558&utm_medium=rss",
-          "date": "2026-12-26T19:59:42.000Z",
-          "paywall": true
-        },
-        {
-          "id": "expressen-577",
+          "id": "expressen-85",
           "source": "Expressen",
           "color": "#d2232a",
-          "title": "USA flyttar militärflyg nära Kuba",
-          "summary": "USA:s drag – närmar sig Kuba",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=86a95d8b-40c0-4897-a375-dec920e23b0c",
-          "date": "2026-12-26T21:14:00.000Z",
+          "title": "Ica återkallar haricot verts",
+          "summary": "Ica: ”Ser allvarligt på det inträffade”",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=5022d30c-6b2f-4a18-ad8c-8b7fb6eb7ed9",
+          "date": "2026-12-29T13:47:41.000Z",
           "paywall": false
         },
         {
-          "id": "aftonbladet-386",
+          "id": "aftonbladet-79",
           "source": "Aftonbladet",
           "color": "#c8102e",
-          "title": "USA flyttar militära resurser närmare Kuba",
-          "summary": "”Kommer inte kapitulera”",
-          "link": "https://www.aftonbladet.se/nyheter/a/Xo61E7/usa-flyttar-militara-resurser-narmare-kuba?utm_medium=rss",
-          "date": "2026-12-27T18:45:12.000Z",
+          "title": "Ica återkallar bönor – allergirisk",
+          "summary": "Ica återkallar Ica I love eco haricots verts, skriver företaget i ett pressmeddelande.",
+          "link": "https://www.aftonbladet.se/nyheter/a/nLwqLx/ica-aterkallar-bonor-allergirisk?utm_medium=rss",
+          "date": "2026-12-29T14:09:48.000Z",
           "paywall": false
         }
       ]
     },
     {
-      "id": "k-nsk-28",
+      "id": "k-aftonbladet-102",
+      "sources": 2,
+      "latest": "2026-12-29T13:24:00.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/56d5b89d-72fb-3e2f-9355-8c98dfeec88a?format=auto&w=1000&s=b585144036782c15bd25fa985867d08d59586903",
+      "versions": [
+        {
+          "id": "aftonbladet-102",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Oppositionsledare gripen på Kuba",
+          "summary": "Oppositionsledaren Manuel Cuesta Morúa har gripits av kubanska myndigheter, rapporterar AFP.",
+          "link": "https://www.aftonbladet.se/nyheter/a/qORqL1/oppositionsledare-gripen-pa-kuba?utm_medium=rss",
+          "date": "2026-12-29T12:51:40.000Z",
+          "paywall": false
+        },
+        {
+          "id": "ekot-93",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Kubas oppositionsledare bortförd",
+          "summary": "Kubas oppositionsledare Manuel Cuesta Morúa fördes bort från sitt hem i Havanna i går av säkerhetsagenter, uppger oppositionsgruppen han leder. Företrädare för gruppen säger att de inte har någon information om var deras ledare befinner sig.",
+          "link": "https://www.sverigesradio.se/artikel/9372899",
+          "date": "2026-12-29T13:24:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-dn-100",
+      "sources": 2,
+      "latest": "2026-12-29T12:59:11.000Z",
+      "category": "Sport",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.6/0.27/19e528dced95e89efe42af432092be0546155d1692dab08bc587df5d866875ca",
+      "versions": [
+        {
+          "id": "svt-sport-101",
+          "source": "SVT Sport",
+          "color": "#1a1a1a",
+          "title": "Ledande Anna Swenn Larsson missade snöpligt pallen: ”Känns skit”",
+          "summary": "Anna Swenn Larsson gick ut i ledning i det andra slalomåket i Gosau, Österrike. Det slutade med en snöplig fjärdeplats.",
+          "link": "https://www.svt.se/sport/alpint/ledande-anna-swenn-larsson-missade-pallen",
+          "date": "2026-12-29T12:55:09.000Z",
+          "paywall": false
+        },
+        {
+          "id": "dn-100",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Swenn-Larsson tappade ledning – och missade pallen",
+          "summary": "Anna Swenn-Larsson hade ett gyllene läge att ta karriärens tredje världscupseger. Men det blev ingen pallplats i österrikiska Gosau. Den svenska slalomstjärnan tappade en klar ledning – och slutade fyra.",
+          "link": "https://www.dn.se/sport/swenn-larsson-tappade-ledning-och-missade-pallen/",
+          "date": "2026-12-29T12:59:11.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-109",
+      "sources": 2,
+      "latest": "2026-12-29T12:11:31.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/3f91fe63-b346-49f2-9ca6-b1c1b2e58277.jpeg?crop=1547%2C871%2Cx823%2Cy609",
+      "versions": [
+        {
+          "id": "expressen-230",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Påven har fått en hund: ”Nunnorna tar hand om den”",
+          "summary": "Påve Leo XIV har fått en fyrbent, fluffig och vit vän i Vatikanen. Nu gör den honom sällskap i den påvliga våningen. ”Nunnorna tar hand om den”, skriver Heliga stolens presskontor.",
+          "link": "https://www.expressen.se/nyheter/varlden/paven-har-fatt-en-hund-nunnorna-tar-hand-om-den/",
+          "date": "2026-12-28T23:03:16.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-109",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Påven har fått en hund",
+          "summary": "Vov! Det påvliga palatset har fått en fluffig och fyrfota inneboende.",
+          "link": "https://www.aftonbladet.se/nyheter/a/kM3nA9/paven-har-fatt-en-hund?utm_medium=rss",
+          "date": "2026-12-29T12:11:31.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-nsk-165",
       "sources": 2,
       "latest": "2026-12-29T08:01:00.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/ba/6aedcfd6-00df-4537-b7f1-2e08fc554433.jpeg?width=600",
       "versions": [
         {
-          "id": "nsk-28",
+          "id": "nsk-165",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Fyrverkeripjäs skjuten mot polis på Gamlegården",
@@ -436,7 +709,7 @@
           ]
         },
         {
-          "id": "p4-kristianstad-17",
+          "id": "p4-kristianstad-154",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Fyrverkerier avfyrades mot polisen – igen",
@@ -448,14 +721,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-100",
+      "id": "k-aftonbladet-237",
       "sources": 2,
       "latest": "2026-12-28T23:15:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/8PBa0x.png",
       "versions": [
         {
-          "id": "aftonbladet-100",
+          "id": "aftonbladet-237",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Tusentals demonstrerade mot USA:s attack i Kuba",
@@ -465,7 +738,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-92",
+          "id": "ekot-229",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Tusentals demonstrerade: ”De har vapen – men vi har enighet”",
@@ -477,14 +750,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-165",
+      "id": "k-aftonbladet-302",
       "sources": 2,
       "latest": "2026-12-28T19:33:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/2v3aoq.png",
       "versions": [
         {
-          "id": "aftonbladet-165",
+          "id": "aftonbladet-302",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "75 000 palestinier dödade i Gaza",
@@ -494,7 +767,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-131",
+          "id": "ekot-268",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Över 75 000 palestinier dödade i Gazakriget",
@@ -506,14 +779,14 @@
       ]
     },
     {
-      "id": "k-dn-216",
+      "id": "k-dn-353",
       "sources": 2,
       "latest": "2026-12-28T15:14:19.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.28/0.54/b5659b133e1f4628c4fc072053a8663b83643b4b1333179f97a69e593469b3df",
       "versions": [
         {
-          "id": "svt-utrikes-286",
+          "id": "svt-utrikes-423",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Folkrättsprofessorn om anfallet: ”Laglöst”",
@@ -523,7 +796,7 @@
           "paywall": false
         },
         {
-          "id": "dn-216",
+          "id": "dn-353",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Folkrättsexpert: USA:s attack mot Kuba kan gynna Ryssland",
@@ -535,14 +808,43 @@
       ]
     },
     {
-      "id": "k-nsk-240",
+      "id": "k-expressen-366",
+      "sources": 2,
+      "latest": "2026-12-28T14:22:36.000Z",
+      "category": "Sverige",
+      "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81577",
+      "versions": [
+        {
+          "id": "svd-435",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Tredje person anhållen efter dubbelmordet i Tallkrogen",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81577&utm_medium=rss",
+          "date": "2026-12-28T06:19:13.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-366",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Tredje gripne mannen i Tallkrogen släppt",
+          "summary": "Misstänktes för inblandning i dubbelmordet",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=962d3fd7-094f-4205-ab81-529ca22302dd",
+          "date": "2026-12-28T14:22:36.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-nsk-377",
       "sources": 2,
       "latest": "2026-12-28T13:34:51.000Z",
       "category": "Lokalt",
       "image": "https://image-api.sr.se/v1/static/AA/101/e1d0e273-e08e-4710-8f02-fd4534ca29ec.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "p4-kristianstad-277",
+          "id": "p4-kristianstad-414",
           "source": "P4 Kristianstad",
           "color": "#e85d04",
           "title": "Knivhögg man före julafton – 32-åring häktad",
@@ -552,7 +854,7 @@
           "paywall": false
         },
         {
-          "id": "nsk-240",
+          "id": "nsk-377",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Känd kriminell häktad för mordförsök vid stationen",
@@ -567,14 +869,14 @@
       ]
     },
     {
-      "id": "k-expressen-309",
+      "id": "k-expressen-446",
       "sources": 2,
       "latest": "2026-12-28T06:00:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/f4c8a5ed-e31f-4643-8c0c-563fea549ef0.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-309",
+          "id": "expressen-446",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Swag-gap och helveteslarv – här nyorden 2026",
@@ -584,7 +886,7 @@
           "paywall": false
         },
         {
-          "id": "svd-306",
+          "id": "svd-443",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Årets 23 nyord – vet du vad ”larpa” betyder?",
@@ -596,14 +898,14 @@
       ]
     },
     {
-      "id": "k-dn-347",
+      "id": "k-dn-484",
       "sources": 2,
       "latest": "2026-12-27T23:06:24.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.72/0.37/f32b64d6b7b183bbddea780961d1350631426a8dde6134a2186e30bc449d8690",
       "versions": [
         {
-          "id": "svt-sport-348",
+          "id": "svt-sport-485",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Eddie Genborg hattrickhjälte mot Slovakien: ”Magnifikt”",
@@ -613,7 +915,7 @@
           "paywall": false
         },
         {
-          "id": "dn-347",
+          "id": "dn-484",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Lagkaptenen hyllas efter revanschen: ”Grymt bra”",
@@ -625,43 +927,14 @@
       ]
     },
     {
-      "id": "k-svd-385",
-      "sources": 2,
-      "latest": "2026-12-27T18:54:30.000Z",
-      "category": "Sport",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.55/0.53/8720b206127b67c09c6a0b2e67311ed3b686b9087dec3907c8da8e673668eea5",
-      "versions": [
-        {
-          "id": "svt-sport-390",
-          "source": "SVT Sport",
-          "color": "#1a1a1a",
-          "title": "Manchester United ovanför nedflyttningsstrecket i Premier League",
-          "summary": "Manchester United har hållit sin första PL-nolla för säsongen. Nu rycker storlaget i bottenstriden.",
-          "link": "https://www.svt.se/sport/fotboll/manchester-united-ovanfor-nedflyttningsstrecket-i-premier-league",
-          "date": "2026-12-27T18:24:14.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-385",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Blytung Man United-seger – lämnar jumboplatsen",
-          "summary": "Manchester United är inte längre sist i Premier League. 2–0 hemma mot Nottingham Forest gör att…",
-          "link": "https://www.svd.se/a/qOR4Pg/blytung-man-united-seger-lamnar-jumboplatsen?utm_medium=rss",
-          "date": "2026-12-27T18:54:30.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-expressen-399",
+      "id": "k-expressen-536",
       "sources": 2,
       "latest": "2026-12-27T17:52:34.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/3c623a90-289c-495e-a261-5884ddbeb0a5.jpeg?crop=1517%2C854%2Cx162%2Cy659",
       "versions": [
         {
-          "id": "expressen-399",
+          "id": "expressen-536",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Larm om hög smäll i Tensta",
@@ -671,7 +944,7 @@
           "paywall": false
         },
         {
-          "id": "svd-397",
+          "id": "svd-534",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Larm om smäll i Tensta",
@@ -679,276 +952,6 @@
           "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81570&utm_medium=rss",
           "date": "2026-12-27T17:52:34.000Z",
           "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-500",
-      "sources": 2,
-      "latest": "2026-12-27T16:47:24.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/909c8ad1-0002-3364-b453-9518bd1b5e00?format=auto&w=1000&s=239c0640c45d17ad1b96148180d26606b07a70c3",
-      "versions": [
-        {
-          "id": "aftonbladet-500",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Varnar: Planerar massiv attack – före vapenvila",
-          "summary": "Zelenskyj kräver svar ✓ Mellan vapenvilorna",
-          "link": "https://www.aftonbladet.se/nyheter/a/PvyJ5X/zelenskyj-varnar-for-massiva-ryska-attacker-infor-vapenvilan?utm_medium=rss",
-          "date": "2026-12-27T07:45:19.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-410",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Zelenskyj varnar för massiv attack",
-          "summary": "Zelenskyj varnar i sitt videotal för att Putin planerar en massiv attack innan nyårsafton och hävdar att Ryssland använder nordkoreanska robotar för att bomba ukrainska kraftverk. – Putin visar att hans hat för Ukraina betyder mycket mer för honom än något annat, säger presidenten.",
-          "link": "https://www.expressen.se/nyheter/varlden/zelenskyj-varnar--for-massiv-attack/",
-          "date": "2026-12-27T16:47:24.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-nsk-445",
-      "sources": 2,
-      "latest": "2026-12-27T13:07:24.000Z",
-      "category": "Sport",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.34/0.86/3c4d9c730b9b40836bdf193c58f44b460f27d6778be9d2aa777006b9dc4bd5cd",
-      "versions": [
-        {
-          "id": "svt-sport-486",
-          "source": "SVT Sport",
-          "color": "#1a1a1a",
-          "title": "Sarah Sjöströms drömjul: ”Vår längsta tur hittills”",
-          "summary": "Sex veckors träning och umgänge med familjen i Sydafrika. Det ska ge Sarah Sjöström sol, harmoni och kraft att utmana en amerikansk värstingduo. – Det skulle vara så coolt att slå mina personliga rekord efter att ha blivit mamma, säger den 33-åriga simstjärnan.",
-          "link": "https://www.svt.se/sport/simning/sarah-sjostroms-dromjul-var-langsta-tur-hittills",
-          "date": "2026-12-27T09:38:46.000Z",
-          "paywall": false
-        },
-        {
-          "id": "nsk-445",
-          "source": "Norra Skåne",
-          "color": "#6a4c93",
-          "title": "Sjöströms drömjul: ”Vår längsta tur hittills”",
-          "summary": "Sex veckors träning och umgänge med familjen i Sydafrika. Det ska ge Sarah Sjöström sol, harmoni och kraft att utmana en amerikansk värstingduo. – Det skulle vara så coolt att slå mina personliga rekord efter att ha blivit mamma, säger den 33-åriga simstjärnan.",
-          "link": "https://www.nsk.se/sport/sjostroms-dromjul-var-langsta-tur-hittills/",
-          "date": "2026-12-27T13:07:24.000Z",
-          "paywall": true,
-          "alsoAt": [
-            "Kristianstadsbladet"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-495",
-      "sources": 2,
-      "latest": "2026-12-27T10:20:15.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/818ea0b9-62cd-332b-be49-318b8a7388c3?format=auto&w=1000&s=b2c9d0b499a597bacc2186cab017a2acc20652f5",
-      "versions": [
-        {
-          "id": "aftonbladet-495",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Gul varning för snö och vind – ”ställ in”",
-          "summary": "SMHI har utfärdat gula varningar för snö och vind i norra Sverige.",
-          "link": "https://www.aftonbladet.se/nyheter/a/QrxzX4/gul-varning-for-sno-och-vind-stall-in?utm_medium=rss",
-          "date": "2026-12-27T08:09:48.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-477",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Gul varning för snö och vind",
-          "summary": "SMHI: ”Ställ in fjällturen”",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d3577842-246f-4ad8-b354-af2d8b5597d1",
-          "date": "2026-12-27T10:20:15.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-506",
-      "sources": 2,
-      "latest": "2026-12-27T07:17:01.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/473c3621-bfbc-36f5-b9b4-90c9505dc343?format=auto&w=1000&s=a7ad10f63a34271c68a87fcf02fee2f33802a9e3",
-      "versions": [
-        {
-          "id": "aftonbladet-506",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Nu går Serbien till presidentval",
-          "summary": "Omkring sex och en halv miljon får rösta när Serbien väljer president på söndagen.",
-          "link": "https://www.aftonbladet.se/nyheter/a/qORaX1/vallokalerna-oppna-i-serbien?utm_medium=rss",
-          "date": "2026-12-27T07:12:46.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-505",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Vallokalerna öppna i Serbien",
-          "summary": "Omkring sex och en halv miljon får rösta när Serbien väljer president på söndagen. Valet kommer efter en turbulent höst – inte minst på grund av den dödliga explosionen i en fabrik i mitten av december.",
-          "link": "https://www.expressen.se/nyheter/varlden/vallokalerna-oppna-i-serbien/",
-          "date": "2026-12-27T07:17:01.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-507",
-      "sources": 2,
-      "latest": "2026-12-27T06:54:35.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/0bc92e13-71cd-346f-b129-b714b0cd7db0?format=auto&w=1000&s=67475c784708a7e1594abe06f69d762011091372",
-      "versions": [
-        {
-          "id": "aftonbladet-507",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Ambulanspersonal hotades – hade nekats polishjälp",
-          "summary": "Personalen i en ambulans på utryckning i Sundbyberg under natten till juldagen hotades av en…",
-          "link": "https://www.aftonbladet.se/nyheter/a/JnE8qJ/ambulanspersonal-hotades-hade-nekats-polishjalp?utm_medium=rss",
-          "date": "2026-12-27T06:54:35.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "Expressen"
-          ]
-        },
-        {
-          "id": "svd-508",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Ambulanspersonal nekades polishjälp",
-          "summary": "Personalen i en ambulans på utryckning i Sundbyberg under natten till juldagen hotades av en…",
-          "link": "https://www.svd.se/a/z0r2br/ambulanspersonal-hotades-hade-nekats-polishjalp?utm_medium=rss",
-          "date": "2026-12-27T06:54:35.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-584",
-      "sources": 2,
-      "latest": "2026-12-27T05:36:14.000Z",
-      "category": "Sverige",
-      "image": "https://image-api.sr.se/v1/static/AA/83/b9b2d191-8245-4ec6-adb8-b60b5db3adc6.jpg?w=1200&h=675&q=75",
-      "versions": [
-        {
-          "id": "ekot-584",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Hizbollahledare dödad i israelisk attack",
-          "summary": "Den Iranstödda shiamilisen Hizbollah bekräftar att dess militära stabschef dödats i en israelisk attack. Israel utförde attacken mot Libanon på annandagskvällen med stabschefen Bilal Abu Issa som måltavla, men det dröjde till omkring klockan 05 innan dödsbudet kom.",
-          "link": "https://www.sverigesradio.se/artikel/9371749",
-          "date": "2026-12-26T21:00:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-521",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Hizbollah bekräftar toppens död – avslutar blockad",
-          "summary": "Den Iranstödda shiamilisen Hizbollah bekräftar att dess militära stabschef dödats i en israelisk attack. Efter beskedet har söndagens blockad av vägar till flygplatsen ställts in för att ge anhöriga möjlighet att sörja.",
-          "link": "https://www.expressen.se/nyheter/varlden/hizbollah-bekraftar-toppens-dod-avslutar-blockad/",
-          "date": "2026-12-27T05:36:14.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-expressen-539",
-      "sources": 2,
-      "latest": "2026-12-27T05:29:46.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/161bc5ed-9387-4b47-a2d7-b6f77e63d7ca.jpeg?crop=2554%2C1432%2Cx0%2Cy0",
-      "versions": [
-        {
-          "id": "expressen-539",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Skottlossning vid villa i Tallkrogen i Stockholm – två döda",
-          "summary": "En skottlossning har ägt rum vid en villa i södra Stockholm. Två personer har dött. – Det var fler personer där än de som träffades, säger Daniel Wikdahl på polisen. Polisen vill inte gå in på de skjutnas kön eller ålder, men det ska inte röra sig om barn.",
-          "link": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm/",
-          "date": "2026-12-27T03:52:33.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-522",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Polisanställd skjuten till döds i Tallkrogen",
-          "summary": "Två personer är döda efter en skottlossning i Tallkrogen i södra Stockholm.",
-          "link": "https://www.svd.se/a/bkzxjk/tva-doda-efter-skjutning-i-tallkrogen-i-sodra-stockholm?utm_medium=rss",
-          "date": "2026-12-27T05:29:46.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-549",
-      "sources": 2,
-      "latest": "2026-12-27T01:34:08.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/57da58f7-1274-3ed0-9ca9-53519147e9eb?format=auto&w=1000&s=bb6af24d3876236c36857ac8f4e9a1dd2a61f9b8",
-      "versions": [
-        {
-          "id": "aftonbladet-549",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Presidenten: Kuba ger inte upp",
-          "summary": "Kuba är berett på ett amerikanskt angrepp, och kommer inte att kapitulera, säger landets president…",
-          "link": "https://www.aftonbladet.se/nyheter/a/7P5vq3/presidenten-kuba-ger-inte-upp?utm_medium=rss",
-          "date": "2026-12-27T01:34:08.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-550",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Kuba gör sig redo för ett amerikanskt angrepp",
-          "summary": "Kuba är berett på ett amerikanskt angrepp, och kommer inte att kapitulera, säger landets president…",
-          "link": "https://www.svd.se/a/GPQRBx/presidenten-kuba-ger-inte-upp?utm_medium=rss",
-          "date": "2026-12-27T01:34:08.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-590",
-      "sources": 2,
-      "latest": "2026-12-26T21:13:25.000Z",
-      "category": "Sverige",
-      "image": "https://aftonbladet.se/monorepo-api/og/kM3V3B.png",
-      "versions": [
-        {
-          "id": "aftonbladet-590",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Israel: Attack mot Hizbollah-ledare i Libanon",
-          "summary": "Israel har slagit till mot en av de högst uppsatta Hizbollah-ledarna, uppger den israeliska…",
-          "link": "https://www.aftonbladet.se/nyheter/a/kM3V3B/israel-attack-mot-hizbollah-ledare-i-libanon?utm_medium=rss",
-          "date": "2026-12-26T20:26:58.000Z",
-          "paywall": false,
-          "alsoAt": [
-            "SVT Utrikes"
-          ]
-        },
-        {
-          "id": "expressen-579",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Hizbollah-ledare dödad i Libanon",
-          "summary": "Israelisk attack: ”Omedelbart hot”",
-          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=820a94bf-a550-4966-a7c3-f1b6b8085c52",
-          "date": "2026-12-26T21:13:25.000Z",
-          "paywall": false
         }
       ]
     }
