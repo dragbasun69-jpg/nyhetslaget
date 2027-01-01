@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31T18:43:37.234Z",
+  "updated": "2027-01-01T00:33:09.949Z",
   "clusters": [
     {
-      "id": "k-aftonbladet-178",
+      "id": "k-aftonbladet-226",
       "sources": 4,
       "latest": "2026-12-31T07:29:24.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/cf755ee8-6cee-3d11-b0d6-d8de53f88b4f?format=auto&w=1000&s=437fafddd61e891d13bf3493ea2174c0e813959f",
       "versions": [
         {
-          "id": "aftonbladet-178",
+          "id": "aftonbladet-226",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Störtade 50 meter – över 20 döda i bussolycka",
@@ -19,7 +19,7 @@
           "paywall": false
         },
         {
-          "id": "svt-utrikes-171",
+          "id": "svt-utrikes-219",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "Tjugotal döda i bussolycka i Turkiet",
@@ -29,7 +29,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-166",
+          "id": "expressen-214",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Turistbuss störtade 50 meter – 23 döda i Turkiet",
@@ -39,7 +39,7 @@
           "paywall": false
         },
         {
-          "id": "svd-142",
+          "id": "svd-190",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Buss störtade 50 meter – över 20 döda i Turkiet",
@@ -51,14 +51,53 @@
       ]
     },
     {
-      "id": "k-aftonbladet-84",
+      "id": "k-ekot-178",
+      "sources": 3,
+      "latest": "2026-12-31T21:13:04.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/fcfe21ec-c7a8-4346-a248-56f26aa2fe5b.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-178",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Gul varning för ishalka längs E4 – från Gävleborg till Härnösand",
+          "summary": "SMHI varnar för plötslig ishalka på nyårsafton. Varningen gäller från norra Gävleborg längs kusten hela vägen upp till Härnösand. Bilister uppmanas ta det lugnt, men även busstrafikanter, cyklister och fotgängare uppmärksammas på hala vägar.",
+          "link": "https://www.sverigesradio.se/artikel/9374014",
+          "date": "2026-12-31T08:35:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "svd-177",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "SMHI varnar för plötslig ishalka",
+          "summary": "",
+          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81690&utm_medium=rss",
+          "date": "2026-12-31T08:35:57.000Z",
+          "paywall": true
+        },
+        {
+          "id": "expressen-23",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "SMHI varnar för kraftigt snöfall och ishalka",
+          "summary": "Ishalka och kraftigt snöfall. Nu varnar SMHI för väder som kan ställa till det ordentligt i nyårstrafiken.",
+          "link": "https://www.expressen.se/nyheter/vader/smhi-varnar-kraftigt-snofall-och-ishalka-/",
+          "date": "2026-12-31T21:13:04.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-132",
       "sources": 3,
       "latest": "2026-12-31T12:56:36.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81697",
       "versions": [
         {
-          "id": "svd-86",
+          "id": "svd-134",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Man gripen misstänkt för mord i Övertorneå",
@@ -68,7 +107,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-84",
+          "id": "aftonbladet-132",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Misstänkt mord – äldre man hittad död",
@@ -78,7 +117,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-72",
+          "id": "expressen-120",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Misstänkt mord i Övertorneå",
@@ -90,14 +129,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-114",
+      "id": "k-aftonbladet-162",
       "sources": 3,
       "latest": "2026-12-31T10:41:53.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81692",
       "versions": [
         {
-          "id": "svd-117",
+          "id": "svd-165",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Kristersson: Ryska roboten färdades mot Sverige",
@@ -107,7 +146,7 @@
           "paywall": true
         },
         {
-          "id": "aftonbladet-114",
+          "id": "aftonbladet-162",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kristersson: Vi hade skjutit ned rysk robot",
@@ -117,7 +156,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-102",
+          "id": "expressen-150",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Kristersson: Ryska roboten var på väg i riktning mot Sverige",
@@ -129,14 +168,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-128",
+      "id": "k-aftonbladet-176",
       "sources": 3,
       "latest": "2026-12-31T09:15:00.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/kM3lAa.png",
       "versions": [
         {
-          "id": "aftonbladet-128",
+          "id": "aftonbladet-176",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Minst 60 befaras döda i lavin i Kashmir",
@@ -149,7 +188,7 @@
           ]
         },
         {
-          "id": "svd-127",
+          "id": "svd-175",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Minst 60 befaras döda i lavin i Indien",
@@ -159,7 +198,7 @@
           "paywall": true
         },
         {
-          "id": "ekot-122",
+          "id": "ekot-170",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "60 befaras omkomna i lavin i Kashmir",
@@ -171,14 +210,14 @@
       ]
     },
     {
-      "id": "k-ekot-313",
+      "id": "k-ekot-361",
       "sources": 3,
       "latest": "2026-12-30T17:18:42.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/131d936e-8ff8-4b72-96c2-b3a29d00a5fb.jpeg?crop=2557%2C1440%2Cx0%2Cy0",
       "versions": [
         {
-          "id": "expressen-412",
+          "id": "expressen-460",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Lyx-vd:n Luca de Meo: Våra kunder är galna – vi mjölkar dem",
@@ -188,7 +227,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-313",
+          "id": "ekot-361",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Experten: ”Säger något om varumärket”",
@@ -198,7 +237,7 @@
           "paywall": false
         },
         {
-          "id": "svd-308",
+          "id": "svd-356",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Chefen: Kunderna galna – vi mjölkar dem",
@@ -210,14 +249,14 @@
       ]
     },
     {
-      "id": "k-expressen-351",
+      "id": "k-expressen-399",
       "sources": 3,
       "latest": "2026-12-30T15:34:51.000Z",
       "category": "Lokalt",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.63/0.32/b920a60cb00bb274b43cbf374e529ca6b7c0ffebcfc9c39f4005317b59c78955",
       "versions": [
         {
-          "id": "svt-skane-371",
+          "id": "svt-skane-419",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Emma Köster (M) utesluts: ”Beklagar partistyrelsens beslut”",
@@ -227,7 +266,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-351",
+          "id": "expressen-399",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "M utesluter kommunalrådet i Lomma",
@@ -237,7 +276,7 @@
           "paywall": false
         },
         {
-          "id": "svd-341",
+          "id": "svd-389",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Moderaterna utesluter åtta lokalpolitiker",
@@ -249,14 +288,14 @@
       ]
     },
     {
-      "id": "k-dn-438",
+      "id": "k-dn-486",
       "sources": 3,
       "latest": "2026-12-30T09:42:00.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/5f4c9ba3-cb80-482c-b2d6-aa74bcbc9a48.jpeg?crop=2557%2C1437%2Cx0%2Cy157",
       "versions": [
         {
-          "id": "expressen-449",
+          "id": "expressen-497",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "15-årig flicka åtalas för mord i Vårby",
@@ -269,7 +308,7 @@
           ]
         },
         {
-          "id": "dn-438",
+          "id": "dn-486",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Tonårsflicka misstänks för dödsskjutning – häktad för ytterligare mord",
@@ -279,7 +318,7 @@
           "paywall": true
         },
         {
-          "id": "svd-434",
+          "id": "svd-482",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "16-årig flicka åtalas efter dödskjutningen i Vårby",
@@ -291,14 +330,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-525",
+      "id": "k-aftonbladet-573",
       "sources": 3,
       "latest": "2026-12-30T06:16:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/9e39fc51-4444-32ea-bc07-1350816be04d?format=auto&w=1000&s=4d8801f1cfbdfcffb9e2993004319375dcca8ecd",
       "versions": [
         {
-          "id": "aftonbladet-525",
+          "id": "aftonbladet-573",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trump: Rubio för extremt bra samtal med Kuba",
@@ -313,7 +352,7 @@
           ]
         },
         {
-          "id": "expressen-522",
+          "id": "expressen-570",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Rubio i samtal med Kuba",
@@ -323,7 +362,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-472",
+          "id": "ekot-520",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Trump: Det pågår samtal med Kuba",
@@ -335,14 +374,133 @@
       ]
     },
     {
-      "id": "k-aftonbladet-10",
+      "id": "k-dn-54",
+      "sources": 2,
+      "latest": "2026-12-31T22:35:00.000Z",
+      "category": "Sverige",
+      "image": "https://static.bonniernews.se/ba/044dd6f2-7e00-49be-bed5-c0f5a1d8d8df.jpeg?io=1&width=1000",
+      "versions": [
+        {
+          "id": "dn-54",
+          "source": "DN",
+          "color": "#0f4c81",
+          "title": "Man sköt ihjäl nioårig flicka – misstänks ha hotat familjen",
+          "summary": "En man som redan misstänktes för att ha postat rasistiska hot mot romer i sociala medier – har gripits efter att en nioårig flicka skjutits till döds i sitt hem i Ungern. – Ett fruktansvärt brott som är omöjligt att förstå eller förklara, säger landets premiärminister Peter Magyar enligt Reuters.",
+          "link": "https://www.dn.se/varlden/man-skot-ihjal-nioarig-flicka-misstanks-ha-hotat-familjen/",
+          "date": "2026-12-31T18:01:26.000Z",
+          "paywall": true
+        },
+        {
+          "id": "ekot-15",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Nioårig romsk flicka skjuten till döds i Ungern",
+          "summary": "En nioårig romsk flicka har skjutits ihjäl inför sina föräldrar i västra Ungern av en man som familjen dagen innan hade polisanmält för rasistiska hot, rapporterar Reuters. Landets premiärminister Péter Magyar säger att det är en förlust för hela landet och att mordet ska utredas om det har rasistiska motiv.",
+          "link": "https://www.sverigesradio.se/artikel/9374186",
+          "date": "2026-12-31T22:35:00.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-46",
+      "sources": 2,
+      "latest": "2026-12-31T21:43:35.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/d254307f-a1c9-394b-b65c-38f6d77ef20a?format=auto&w=1000&s=0bc7ca41085b1652fc6626de6c6ecaf90e6e8c28",
+      "versions": [
+        {
+          "id": "aftonbladet-46",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Kvinna huggen i ryggen – ingen gripen",
+          "summary": "En kvinna har förts till sjukhus efter att ha blivit skadad med ett vasst föremål i Upplands…",
+          "link": "https://www.aftonbladet.se/nyheter/a/r8Wkj8/kvinna-huggen-i-ryggen-ingen-gripen?utm_medium=rss",
+          "date": "2026-12-31T18:50:18.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-21",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "Kvinna huggen i ryggen",
+          "summary": "Misstänkt jagas norr om Stockholm",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
+          "date": "2026-12-31T21:43:35.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-171",
+      "sources": 2,
+      "latest": "2026-12-31T19:59:36.000Z",
+      "category": "Sverige",
+      "image": "https://akamai.vgc.no/v2/images/f22901be-5ae5-38a4-9129-d6c627445395?format=auto&w=1000&s=454da1db543c41c3ddd0e3ac950ee3c2bced2316",
+      "versions": [
+        {
+          "id": "aftonbladet-171",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "SMHI vädervarnar – ishalka och snö",
+          "summary": "SMHI har utfärdat gula varningar för ishalka och snöfall längs Norrlandskusten under nyårsdagarna.",
+          "link": "https://www.aftonbladet.se/nyheter/a/r8Wo0e/smhi-vadervarnar-ishalka-och-sno?utm_medium=rss",
+          "date": "2026-12-31T09:08:32.000Z",
+          "paywall": false
+        },
+        {
+          "id": "expressen-28",
+          "source": "Expressen",
+          "color": "#d2232a",
+          "title": "SMHI utfärdar gul varning för snöfall",
+          "summary": "SMHI utfärdar gul varning",
+          "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f9847f32-9c73-4502-bf93-4f1bf61a2a19",
+          "date": "2026-12-31T19:59:36.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-576",
+      "sources": 2,
+      "latest": "2026-12-31T18:55:29.000Z",
+      "category": "Sverige",
+      "image": "https://aftonbladet.se/monorepo-api/og/0v42K2.png",
+      "versions": [
+        {
+          "id": "aftonbladet-576",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Pensionär vräks efter Airbnb-uthyrning",
+          "summary": "En man i 70-årsåldern vräks från sitt seniorboende i centrala Stockholm efter att ha hyrt ut rum via…",
+          "link": "https://www.aftonbladet.se/nyheter/a/0v42K2/pensionar-vraks-efter-airbnb-uthyrning?utm_medium=rss",
+          "date": "2026-12-29T23:51:55.000Z",
+          "paywall": false,
+          "alsoAt": [
+            "SvD"
+          ]
+        },
+        {
+          "id": "svd-44",
+          "source": "SvD",
+          "color": "#2b2b2b",
+          "title": "Pensionär vräks efter uthyrning på Airbnb",
+          "summary": "En man i 70-årsåldern vräks från sin seniorbostad i centrala Stockholm sedan han hyrt ut via Airbnb.",
+          "link": "https://www.svd.se/a/8PBnd2/pensionar-vraks-efter-uthyrning-pa-airbnb?utm_medium=rss",
+          "date": "2026-12-31T18:55:29.000Z",
+          "paywall": true
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-57",
       "sources": 2,
       "latest": "2026-12-31T17:44:18.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-15",
+          "id": "expressen-62",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Testar för ebola efter dödsfall",
@@ -352,7 +510,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-10",
+          "id": "aftonbladet-57",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Danska myndigheter testar för ebola efter dödsfall",
@@ -364,14 +522,14 @@
       ]
     },
     {
-      "id": "k-nsk-394",
+      "id": "k-nsk-442",
       "sources": 2,
       "latest": "2026-12-31T16:36:59.000Z",
       "category": "Lokalt",
       "image": "https://static.bonniernews.se/ba/4f6d2386-0aff-443a-b831-ef291bd9bed5.jpeg?width=600",
       "versions": [
         {
-          "id": "nsk-394",
+          "id": "nsk-442",
           "source": "Norra Skåne",
           "color": "#6a4c93",
           "title": "Bilist smet efter krock i CSK-rondellen",
@@ -384,7 +542,7 @@
           ]
         },
         {
-          "id": "svt-skane-19",
+          "id": "svt-skane-66",
           "source": "SVT Skåne",
           "color": "#2a9d8f",
           "title": "Krock på E6 utanför Ängelholm",
@@ -396,14 +554,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-59",
+      "id": "k-aftonbladet-107",
       "sources": 2,
       "latest": "2026-12-31T16:34:00.000Z",
       "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/c2e08a95-ba99-3f85-a05f-4d69d443f73e?format=auto&w=1000&s=1f8a4ec03a9fd09e4f0ce01fcc37cdb6e782d99c",
+      "image": "https://akamai.vgc.no/v2/images/9dac1ce1-e0da-3ce3-bb93-4cb6834dfbaa?format=auto&w=1000&s=ffdaa8473bd7e3195206f16bc2831fe16174e670",
       "versions": [
         {
-          "id": "aftonbladet-59",
+          "id": "aftonbladet-107",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Barn dödat i rysk drönarattack – trots vapenvila",
@@ -412,11 +570,12 @@
           "date": "2026-12-31T14:01:45.000Z",
           "paywall": false,
           "alsoAt": [
+            "DN",
             "SvD"
           ]
         },
         {
-          "id": "ekot-22",
+          "id": "ekot-69",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "”Väldigt tuff nyårshelg – trots vapenvilan”",
@@ -428,14 +587,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-63",
+      "id": "k-aftonbladet-111",
       "sources": 2,
       "latest": "2026-12-31T16:16:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/f596e404-ca38-3e96-934b-0edc447ced19?format=auto&w=1000&s=2742efa5f173887fb5eafb74ff114f840f417f3b",
       "versions": [
         {
-          "id": "aftonbladet-63",
+          "id": "aftonbladet-111",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Kubansk oppositionsledare har släppts",
@@ -445,7 +604,7 @@
           "paywall": false
         },
         {
-          "id": "ekot-27",
+          "id": "ekot-74",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Kubansk oppositionsledare släppt efter USA:s attack",
@@ -457,14 +616,14 @@
       ]
     },
     {
-      "id": "k-dn-40",
+      "id": "k-dn-87",
       "sources": 2,
       "latest": "2026-12-31T15:25:57.000Z",
       "category": "Sport",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.73/0.31/e94a18c3f577aa5c82bee4354567b48adf60561b7f0859df070a512b20c2df07?template=q1mcfv",
       "versions": [
         {
-          "id": "svt-sport-87",
+          "id": "svt-sport-135",
           "source": "SVT Sport",
           "color": "#1a1a1a",
           "title": "Väderkaos inför Tour de Ski: ”Det går inte”",
@@ -474,7 +633,7 @@
           "paywall": false
         },
         {
-          "id": "dn-40",
+          "id": "dn-87",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Efter väderkaoset – Tour de Ski flyttas",
@@ -486,14 +645,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-93",
+      "id": "k-aftonbladet-141",
       "sources": 2,
       "latest": "2026-12-31T11:29:06.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/471ee28d-c11b-3b81-9c34-d58b04fad3c0?format=auto&w=1000&s=b6b2e4e1429d8ed27db02dfd1b9f8c7ecaf56317",
       "versions": [
         {
-          "id": "aftonbladet-93",
+          "id": "aftonbladet-141",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Misstänkt mord i Borlänge – man anhållen",
@@ -503,7 +662,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-90",
+          "id": "expressen-138",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "En hittad död i Borlänge – misstänkt mord",
@@ -515,14 +674,14 @@
       ]
     },
     {
-      "id": "k-expressen-94",
+      "id": "k-expressen-142",
       "sources": 2,
       "latest": "2026-12-31T11:08:14.000Z",
       "category": "Sverige",
       "image": "https://www.svd.se/monorepo-api/og/wA9Gmd.png?pinnedEntry=81695",
       "versions": [
         {
-          "id": "svd-95",
+          "id": "svd-143",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Misstänkt mord i Borlänge – man gripen",
@@ -532,7 +691,7 @@
           "paywall": true
         },
         {
-          "id": "expressen-94",
+          "id": "expressen-142",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Misstänkt mord",
@@ -544,14 +703,14 @@
       ]
     },
     {
-      "id": "k-expressen-125",
+      "id": "k-expressen-173",
       "sources": 2,
       "latest": "2026-12-31T09:37:59.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/images/60/f9/60f9718a9e2947c6a21855b91be6842c/16x9/original.png",
       "versions": [
         {
-          "id": "expressen-125",
+          "id": "expressen-173",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Trump förbjuder kinesiska bilar i 15 år",
@@ -561,7 +720,7 @@
           "paywall": false
         },
         {
-          "id": "svd-116",
+          "id": "svd-164",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Trump skrev på i natt – förbud mot kinabilar",
@@ -573,43 +732,14 @@
       ]
     },
     {
-      "id": "k-ekot-130",
-      "sources": 2,
-      "latest": "2026-12-31T08:35:57.000Z",
-      "category": "Sverige",
-      "image": "https://image-api.sr.se/v1/static/AA/83/fcfe21ec-c7a8-4346-a248-56f26aa2fe5b.jpg?w=1200&h=675&q=75",
-      "versions": [
-        {
-          "id": "ekot-130",
-          "source": "Ekot",
-          "color": "#1d4e89",
-          "title": "Gul varning för ishalka längs E4 – från Gävleborg till Härnösand",
-          "summary": "SMHI varnar för plötslig ishalka på nyårsafton. Varningen gäller från norra Gävleborg längs kusten hela vägen upp till Härnösand. Bilister uppmanas ta det lugnt, men även busstrafikanter, cyklister och fotgängare uppmärksammas på hala vägar.",
-          "link": "https://www.sverigesradio.se/artikel/9374014",
-          "date": "2026-12-31T08:35:00.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-129",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "SMHI varnar för plötslig ishalka",
-          "summary": "",
-          "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81690&utm_medium=rss",
-          "date": "2026-12-31T08:35:57.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-496",
+      "id": "k-aftonbladet-544",
       "sources": 2,
       "latest": "2026-12-31T08:31:21.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/fb59dce1-5563-396f-b6ad-9898e978619f?format=auto&w=1000&s=da05aaffc855bd8cbf93ed3f2eefa1d0f0326e4b",
       "versions": [
         {
-          "id": "aftonbladet-496",
+          "id": "aftonbladet-544",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Ny spionmyndighet på plats – blir Sveriges MI6",
@@ -625,7 +755,7 @@
           ]
         },
         {
-          "id": "svt-inrikes-132",
+          "id": "svt-inrikes-180",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Ny spionmyndighet ska bli ”Sveriges MI6”",
@@ -637,14 +767,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-182",
+      "id": "k-aftonbladet-230",
       "sources": 2,
       "latest": "2026-12-31T05:00:10.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/d129c16b-834c-3422-bb1e-ce05bf687448?format=auto&w=1000&s=5097c5a2c6db827a10bd913562ced61cabe7d318",
       "versions": [
         {
-          "id": "aftonbladet-182",
+          "id": "aftonbladet-230",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Åtta goda nyheter i världen från året som gått",
@@ -657,7 +787,7 @@
           ]
         },
         {
-          "id": "svd-181",
+          "id": "svd-229",
           "source": "SvD",
           "color": "#2b2b2b",
           "title": "Åtta goda nyheter från året som gått",
@@ -669,14 +799,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-213",
+      "id": "k-aftonbladet-261",
       "sources": 2,
       "latest": "2026-12-31T02:00:00.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/14ff94af-1deb-34dc-b1c3-cf0cf18a30e5?format=auto&w=1000&s=34ab5ed20d5e454f9b53c7516a44679bdbb62e2b",
       "versions": [
         {
-          "id": "aftonbladet-213",
+          "id": "aftonbladet-261",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Dödstalet stiger i Serbien",
@@ -689,7 +819,7 @@
           ]
         },
         {
-          "id": "ekot-201",
+          "id": "ekot-249",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Dödssiffran efter explosionen i Belgrad stiger",
@@ -701,14 +831,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-240",
+      "id": "k-aftonbladet-288",
       "sources": 2,
       "latest": "2026-12-30T20:45:48.000Z",
       "category": "Sverige",
       "image": "https://verifiedupload.ifragasatt.se/74c733d5-d231-4374-afdf-76431cfdf561.jpeg",
       "versions": [
         {
-          "id": "expressen-251",
+          "id": "expressen-299",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Radhus brinner",
@@ -718,7 +848,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-240",
+          "id": "aftonbladet-288",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Storbrand i Löddeköpinge – risk för spridning",
@@ -730,43 +860,14 @@
       ]
     },
     {
-      "id": "k-dn-343",
-      "sources": 2,
-      "latest": "2026-12-30T15:22:56.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/5a708050-af39-4709-a686-94c64d3a60c3.jpeg?crop=2557%2C1438%2Cx0%2Cy211",
-      "versions": [
-        {
-          "id": "expressen-559",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Pappa åtalades efter att ha skyddat sin son – frias",
-          "summary": "Pappan åtalades för misshandel och olaga hot efter att ha skyddat sin son från ett sexuellt övergrepp. Nu frias han av tingsrätten som menar att pappan agerade i nödvärn.",
-          "link": "https://www.expressen.se/nyheter/krim/pappa-atalades-efter-att-ha-skyddat-sin-son-frias/",
-          "date": "2026-12-29T20:37:21.000Z",
-          "paywall": false
-        },
-        {
-          "id": "dn-343",
-          "source": "DN",
-          "color": "#0f4c81",
-          "title": "Pappa ingrep för att skydda sin son – frias",
-          "summary": "En man i 50-årsåldern som åtalats för misshandel frias av Uddevalla tingsrätt. Enligt domen ingrep mannen med våld när sonen utsattes för ett påbörjat sexuellt övergrepp. Rätten konstaterar att mannen agerat i nödvärn.",
-          "link": "https://www.dn.se/sverige/pappa-ingrep-for-att-skydda-sin-son-frias/",
-          "date": "2026-12-30T15:22:56.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-ekot-398",
+      "id": "k-ekot-446",
       "sources": 2,
       "latest": "2026-12-30T15:08:26.000Z",
       "category": "Sverige",
       "image": "https://image-api.sr.se/v1/static/AA/83/c634e575-8a10-46d8-8a55-b63805f39449.jpg?w=1200&h=675&q=75",
       "versions": [
         {
-          "id": "ekot-398",
+          "id": "ekot-446",
           "source": "Ekot",
           "color": "#1d4e89",
           "title": "Smittspridningen av covid kan ta ny fart efter nyår",
@@ -776,7 +877,7 @@
           "paywall": false
         },
         {
-          "id": "svt-inrikes-344",
+          "id": "svt-inrikes-392",
           "source": "SVT Nyheter",
           "color": "#1a1a1a",
           "title": "Folkhälsomyndigheten om smittspridningen just nu: Tillfällig nedgång – lär öka i januari",
@@ -788,14 +889,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-373",
+      "id": "k-aftonbladet-421",
       "sources": 2,
       "latest": "2026-12-30T13:45:12.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/16039cb0-97ad-3d2e-8795-1a77674ffe1b?format=auto&w=1000&s=8c35246c9215c5a1fa062d9ad6f19df30fa0850b",
       "versions": [
         {
-          "id": "aftonbladet-373",
+          "id": "aftonbladet-421",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Flyttade hemlig försvarsplan inför AFD:s maktövertagande",
@@ -808,7 +909,7 @@
           ]
         },
         {
-          "id": "dn-367",
+          "id": "dn-415",
           "source": "DN",
           "color": "#0f4c81",
           "title": "Uppgifter: Tysk minister gömde försvarsplan från AFD",
@@ -820,14 +921,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-430",
+      "id": "k-aftonbladet-478",
       "sources": 2,
       "latest": "2026-12-30T10:33:18.000Z",
       "category": "Sverige",
       "image": "https://akamai.vgc.no/v2/images/129e9e5f-4a43-301e-82ff-1483b630fe6d?format=auto&w=1000&s=3a110ad2a414d713f3a209510d6a39061cd6f2a6",
       "versions": [
         {
-          "id": "aftonbladet-430",
+          "id": "aftonbladet-478",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Lurade jägare med falska polislegitimationer - 17 döms",
@@ -837,7 +938,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-418",
+          "id": "expressen-466",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "17 döms",
@@ -849,14 +950,14 @@
       ]
     },
     {
-      "id": "k-aftonbladet-426",
+      "id": "k-aftonbladet-474",
       "sources": 2,
       "latest": "2026-12-30T10:16:27.000Z",
       "category": "Sverige",
       "image": "https://static.bonniernews.se/ba/70ff42bb-6276-4558-a02a-e4baf1db71f8.jpeg?crop=440%2C247%2Cx0%2Cy1",
       "versions": [
         {
-          "id": "expressen-429",
+          "id": "expressen-477",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Steinar Wangen döms för självmordsuppmaningar",
@@ -866,7 +967,7 @@
           "paywall": false
         },
         {
-          "id": "aftonbladet-426",
+          "id": "aftonbladet-474",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Steinar Wangen döms efter självmordsuppmaningar",
@@ -878,14 +979,43 @@
       ]
     },
     {
-      "id": "k-aftonbladet-520",
+      "id": "k-aftonbladet-530",
+      "sources": 2,
+      "latest": "2026-12-30T05:56:47.000Z",
+      "category": "Sverige",
+      "image": "https://image-api.sr.se/v1/static/AA/83/6cebd438-8ce6-48a4-86fb-bc41810aaf7a.jpg?w=1200&h=675&q=75",
+      "versions": [
+        {
+          "id": "ekot-535",
+          "source": "Ekot",
+          "color": "#1d4e89",
+          "title": "Minst 200 gruvarbetare fast i gruva efter rysk attack",
+          "summary": "Över 200 gruvarbetare sitter fast under jord i den ukrainska staden Kryvyj Rih efter omfattande ryska luftangrepp under natten. Räddningsarbetet pågår för fullt. Nio regioner, utöver huvudstaden Kyjiv, är strömlösa efter nattens attacker.",
+          "link": "https://www.sverigesradio.se/artikel/9373272",
+          "date": "2026-12-30T05:38:00.000Z",
+          "paywall": false
+        },
+        {
+          "id": "aftonbladet-530",
+          "source": "Aftonbladet",
+          "color": "#c8102e",
+          "title": "Gruvarbetare fast under jord efter rysk attack",
+          "summary": "Zelenskyjs varning inför nyår",
+          "link": "https://www.aftonbladet.se/nyheter/a/vkOLrB/zelenskyj-varnar-for-storattack-innan-nyar?utm_medium=rss",
+          "date": "2026-12-30T05:56:47.000Z",
+          "paywall": false
+        }
+      ]
+    },
+    {
+      "id": "k-aftonbladet-568",
       "sources": 2,
       "latest": "2026-12-30T04:35:51.000Z",
       "category": "Sverige",
       "image": "https://aftonbladet.se/monorepo-api/og/53n2EE.png",
       "versions": [
         {
-          "id": "aftonbladet-520",
+          "id": "aftonbladet-568",
           "source": "Aftonbladet",
           "color": "#c8102e",
           "title": "Trump: Vi kommer att fortsätta",
@@ -895,7 +1025,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-511",
+          "id": "expressen-559",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "Nya utspelet om Kuba",
@@ -907,14 +1037,14 @@
       ]
     },
     {
-      "id": "k-expressen-529",
+      "id": "k-expressen-577",
       "sources": 2,
       "latest": "2026-12-29T23:51:37.000Z",
       "category": "Världen",
       "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
       "versions": [
         {
-          "id": "svt-utrikes-543",
+          "id": "svt-utrikes-591",
           "source": "SVT Utrikes",
           "color": "#1a1a1a",
           "title": "30-tal personer halshuggna i Moçambique",
@@ -924,7 +1054,7 @@
           "paywall": false
         },
         {
-          "id": "expressen-529",
+          "id": "expressen-577",
           "source": "Expressen",
           "color": "#d2232a",
           "title": "34 halshuggna i Moçambique",
@@ -932,93 +1062,6 @@
           "link": "https://www.expressen.se/nyheter/varlden/34-halshuggna-i-mocambique-/",
           "date": "2026-12-29T23:51:37.000Z",
           "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-579",
-      "sources": 2,
-      "latest": "2026-12-29T22:49:27.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/b68cf17c-76af-3bd7-8d0e-167b281f45fc?format=auto&w=1000&s=df6c941c16d24a13069e177d2e0ddb0025d3f527",
-      "versions": [
-        {
-          "id": "aftonbladet-579",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Man öppnade brev – flera till sjukhus",
-          "summary": "Utreds som försök till grov misshandel",
-          "link": "https://www.aftonbladet.se/nyheter/a/WmqVPK/man-oppnade-brev-ford-till-sjukhus?utm_medium=rss",
-          "date": "2026-12-29T19:26:49.000Z",
-          "paywall": false
-        },
-        {
-          "id": "expressen-541",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Man öppnade brev – flera skadade",
-          "summary": "Flera personer fick vård – efter att ha öppnat brev. Polisen utreder försök till grov misshandel.",
-          "link": "https://www.expressen.se/nyheter/sverige/man-oppnade-brev-flera-till-sjukhus/",
-          "date": "2026-12-29T22:49:27.000Z",
-          "paywall": false
-        }
-      ]
-    },
-    {
-      "id": "k-expressen-577",
-      "sources": 2,
-      "latest": "2026-12-29T20:21:06.000Z",
-      "category": "Sverige",
-      "image": "https://static.bonniernews.se/ba/b7edf7b9-f175-4e8d-9ee2-d5ff34aa0f3b.jpeg?crop=2557%2C1432%2Cx0%2Cy0",
-      "versions": [
-        {
-          "id": "expressen-577",
-          "source": "Expressen",
-          "color": "#d2232a",
-          "title": "Nationalmuseet anade spöken – anlitade healer",
-          "summary": "Det danska Nationalmuseet i Köpenhamn lät anlita en healer. Uppdraget var att driva ut onda andar ur museilokalerna.",
-          "link": "https://www.expressen.se/nyheter/varlden/nationalmuseet-anade-spoken-anlitade-healer/",
-          "date": "2026-12-29T19:29:35.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-562",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Spökade på museet – hyrde in healer",
-          "summary": "Det danska Nationalmuseet i Köpenhamn lät anlita en healer. Uppdraget var att driva ut onda andar ur…",
-          "link": "https://www.svd.se/a/4EzP2g/spokade-pa-museet-hyrde-in-healer?utm_medium=rss",
-          "date": "2026-12-29T20:21:06.000Z",
-          "paywall": true
-        }
-      ]
-    },
-    {
-      "id": "k-aftonbladet-569",
-      "sources": 2,
-      "latest": "2026-12-29T19:56:04.000Z",
-      "category": "Sverige",
-      "image": "https://akamai.vgc.no/v2/images/9d8a3710-9f63-3d4d-8d01-ba2da22d5708?format=auto&w=1000&s=80898641d50e2a8a66e36c4ebd775f8c2518957e",
-      "versions": [
-        {
-          "id": "aftonbladet-569",
-          "source": "Aftonbladet",
-          "color": "#c8102e",
-          "title": "Italien planerar pausa vapen till Ukraina",
-          "summary": "Italiens regering planerar att avstå från att fatta beslut om nya försändelser av vapen till Ukraina…",
-          "link": "https://www.aftonbladet.se/nyheter/a/0v4116/italien-planerar-pausa-vapen-till-ukraina?utm_medium=rss",
-          "date": "2026-12-29T19:56:04.000Z",
-          "paywall": false
-        },
-        {
-          "id": "svd-570",
-          "source": "SvD",
-          "color": "#2b2b2b",
-          "title": "Italien vill pausa vapen till Ukraina",
-          "summary": "Italiens regering planerar att avstå från att fatta beslut om nya försändelser av vapen till Ukraina…",
-          "link": "https://www.svd.se/a/wd8qqo/italien-planerar-pausa-vapen-till-ukraina?utm_medium=rss",
-          "date": "2026-12-29T19:56:04.000Z",
-          "paywall": true
         }
       ]
     }
